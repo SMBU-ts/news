@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Generate a single-file HTML AI daily dashboard from AI HOT's daily report API."""
+import gzip
 import json
 import urllib.request
 import html
 import datetime
 import sys
+import zlib
 from pathlib import Path
 
 from summary_lib import summarize, SUMMARY_FAIL, load_precomputed
@@ -36,17 +38,34 @@ SECTION_COLORS = {
 }
 
 
+# The AIHOT API/feeds only serve compressed responses: a request without
+# Accept-Encoding gets HTTP 406 "compression_required". urllib does not add
+# that header nor decompress automatically, so we do both here.
+HEADERS = {"User-Agent": UA, "Accept-Encoding": "gzip, deflate"}
+
+
+def read_json(resp):
+    """Read a response body as JSON, transparently undoing gzip/deflate."""
+    raw = resp.read()
+    enc = (resp.headers.get("Content-Encoding") or "").lower()
+    if "gzip" in enc:
+        raw = gzip.decompress(raw)
+    elif "deflate" in enc:
+        raw = zlib.decompress(raw)
+    return json.loads(raw.decode("utf-8"))
+
+
 def fetch(path):
-    req = urllib.request.Request(BASE + path, headers={"User-Agent": UA})
+    req = urllib.request.Request(BASE + path, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+        return read_json(r)
 
 
 def fetch_v1(path):
     """Fetch from the current AIHOT v1 API (response wraps the report)."""
-    req = urllib.request.Request(BASE_V1 + path, headers={"User-Agent": UA})
+    req = urllib.request.Request(BASE_V1 + path, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=30) as r:
-        data = json.loads(r.read().decode("utf-8"))
+        data = read_json(r)
     return data.get("report", data) if isinstance(data, dict) else data
 
 
@@ -214,6 +233,31 @@ def main():
             f'<div class="fallback">当日日报尚未生成，已回退展示最近一期（{used_date}）。</div>'
         )
 
+    # 上游偶发「安静日」：sections/flashes 均为空，仅 lead 说明当日无大事。
+    # 此时用 lead 渲染一段概览，避免出现 5 个空版块、页面看似故障。
+    if total == 0:
+        lead = data.get("lead") or {}
+        lead_title = html.escape((lead.get("title") or "今日暂无条目").strip())
+        lead_para = html.escape((lead.get("leadParagraph") or "").strip())
+        nav_html = '<a class="nav-link" href="#sec-quiet" style="--c:#64748b">今日概览</a>'
+        sections_html = f'''
+    <section id="sec-quiet" class="section">
+      <div class="quiet">
+        <h2 class="quiet-title">{lead_title}</h2>
+        {f'<p class="quiet-body">{lead_para}</p>' if lead_para else ''}
+        <p class="quiet-meta">数据覆盖 {data.get('windowStart','')[:10]} ~ {data.get('windowEnd','')[:10]}，本期日报未收录新条目。</p>
+      </div>
+    </section>'''
+
+    # Hero 统计块：安静日只保留总条数，避免一排 0 看起来像故障。
+    stats_html = f'<div class="stat"><div class="n">{total}</div><div class="l">今日总条数</div></div>'
+    if total > 0:
+        stats_html += '<div class="stat"><div class="n">5</div><div class="l">固定版块</div></div>'
+        stats_html += ''.join(
+            f'<div class="stat"><div class="n">{len(c)}</div><div class="l">{html.escape(lbl)}</div></div>'
+            for lbl, c in cards_by_section
+        )
+
     html_doc = f'''<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -336,6 +380,14 @@ def main():
     background:var(--card); border:1px dashed var(--line); border-radius:16px;
     padding:28px; text-align:center; color:var(--muted); font-size:14px;
   }}
+  /* 「安静日」：上游日报 sections 为空时展示 lead 概览 */
+  .quiet {{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:34px 30px; text-align:center;
+  }}
+  .quiet-title {{ font-size:20px; margin:0 0 12px; color:var(--ink); }}
+  .quiet-body {{ font-size:14.5px; color:var(--ink); line-height:1.85; margin:0 0 10px; }}
+  .quiet-meta {{ font-size:13px; color:var(--muted); margin:0; }}
 
   /* Footer */
   footer {{
@@ -356,9 +408,7 @@ def main():
       <h1>{date_human} · {weekday}</h1>
       <div class="sub">共 {total} 条 · 生成于 北京时间 {gen_human} · 数据覆盖 {data.get('windowStart','')[:10]} ~ {data.get('windowEnd','')[:10]}</div>
       <div class="stats">
-        <div class="stat"><div class="n">{total}</div><div class="l">今日总条数</div></div>
-        <div class="stat"><div class="n">5</div><div class="l">固定版块</div></div>
-        {''.join(f'<div class="stat"><div class="n">{len(c)}</div><div class="l">{html.escape(lbl)}</div></div>' for lbl,c in cards_by_section)}
+        {stats_html}
       </div>
       <div class="pills">
         {''.join(f'<span class="pill" style="--c:{SECTION_COLORS.get(lbl,"#64748b")}"><i style="background:{SECTION_COLORS.get(lbl,"#64748b")}"></i>{html.escape(lbl)} · {len(c)}</span>' for lbl,c in cards_by_section)}
