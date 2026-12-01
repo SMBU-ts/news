@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI HOT 日报 · 2026-12-01</title>
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --ink:#0f172a; --muted:#64748b;
+    --line:#e7e9f0; --brand:#6366f1;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",
+      system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6;
+  }
+  a { color:inherit; text-decoration:none; }
+
+  /* Hero */
+  .hero {
+    background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 45%,#ec4899 100%);
+    color:#fff; padding:46px 24px 40px;
+  }
+  .hero-inner { max-width:1080px; margin:0 auto; }
+  .kicker {
+    font-size:13px; letter-spacing:2px; opacity:.85; text-transform:uppercase;
+    font-weight:600;
+  }
+  .hero h1 {
+    margin:6px 0 4px; font-size:clamp(28px,5vw,42px); font-weight:800; line-height:1.2;
+  }
+  .hero .sub { opacity:.92; font-size:15px; }
+  .stats { display:flex; flex-wrap:wrap; gap:14px; margin-top:24px; }
+  .stat {
+    background:rgba(255,255,255,.15); backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.25); border-radius:14px;
+    padding:14px 18px; min-width:120px;
+  }
+  .stat .n { font-size:30px; font-weight:800; line-height:1; }
+  .stat .l { font-size:12.5px; opacity:.9; margin-top:6px; }
+  .pills { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .pill {
+    display:inline-flex; align-items:center; gap:8px;
+    background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:7px 14px; font-size:13.5px; font-weight:600;
+  }
+  .pill i { width:9px; height:9px; border-radius:50%; display:inline-block; }
+
+  .fallback {
+    max-width:1080px; margin:14px auto 0; background:#fef3c7; color:#92400e;
+    border:1px solid #fde68a; border-radius:10px; padding:10px 14px; font-size:13.5px;
+  }
+
+  /* Nav */
+  nav {
+    position:sticky; top:0; z-index:20; background:rgba(246,247,251,.92);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+    padding:10px 16px;
+  }
+  nav .nav-inner { max-width:1080px; margin:0 auto; display:flex; flex-wrap:wrap; gap:8px; }
+  .nav-link {
+    display:inline-flex; align-items:center; gap:7px; font-size:13.5px; font-weight:600;
+    color:var(--ink); background:var(--card); border:1px solid var(--line);
+    border-radius:999px; padding:7px 13px; transition:.15s;
+  }
+  .nav-link:hover { border-color:var(--c); color:var(--c); }
+  .nav-count {
+    background:var(--c); color:#fff; font-size:11.5px; font-weight:700;
+    border-radius:999px; padding:1px 8px;
+  }
+
+  /* Body */
+  main { max-width:1080px; margin:0 auto; padding:28px 16px 60px; }
+  .section { margin-bottom:38px; scroll-margin-top:64px; }
+  .section-title {
+    display:flex; align-items:center; gap:10px; font-size:20px; font-weight:800;
+    margin:0 0 16px; padding-bottom:10px; border-bottom:2px solid var(--line);
+  }
+  .section-title .dot { width:12px; height:12px; border-radius:4px; }
+  .section-count {
+    margin-left:auto; font-size:14px; font-weight:700; color:var(--muted);
+    background:#eef0f6; border-radius:999px; padding:2px 12px;
+  }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:18px; display:flex; flex-direction:column; gap:10px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04); transition:.18s;
+    border-top:3px solid var(--c);
+  }
+  .card:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(15,23,42,.10); }
+  .card-top { display:flex; align-items:center; gap:10px; }
+  .num {
+    color:#fff; font-weight:800; font-size:14px; min-width:26px; height:26px;
+    border-radius:8px; display:inline-flex; align-items:center; justify-content:center; padding:0 6px;
+  }
+  .chip {
+    font-size:12px; font-weight:600; color:var(--c); background:color-mix(in srgb,var(--c) 12%,#fff);
+    border:1px solid color-mix(in srgb,var(--c) 30%,#fff);
+    border-radius:999px; padding:3px 10px; overflow:hidden; text-overflow:ellipsis;
+    white-space:nowrap; max-width:100%;
+  }
+  .card-title { margin:0; font-size:16.5px; font-weight:700; line-height:1.4; }
+  .card-title a:hover { color:var(--c); text-decoration:underline; }
+  .card-sum { margin:0; color:var(--muted); font-size:14px; flex:1; }
+  .read {
+    align-self:flex-start; font-size:13.5px; font-weight:700; color:var(--c);
+    border:1px solid color-mix(in srgb,var(--c) 35%,#fff); border-radius:10px;
+    padding:6px 12px; transition:.15s;
+  }
+  .read:hover { background:var(--c); color:#fff; }
+  .card-actions { display:flex; gap:8px; flex-wrap:wrap; align-self:flex-start; margin-top:2px; }
+  .summary-btn { font-family:inherit; line-height:inherit; background:transparent; cursor:pointer; margin:0; appearance:none; -webkit-appearance:none; }
+  .summary-btn:focus-visible { outline:2px solid var(--c); outline-offset:2px; }
+  .summary { margin-top:10px; padding:12px 14px; background:#f8fafc;
+      border-left:3px solid var(--c); border-radius:0 10px 10px 0;
+      font-size:13.5px; color:var(--ink); line-height:1.7; }
+  .empty {
+    background:var(--card); border:1px dashed var(--line); border-radius:16px;
+    padding:28px; text-align:center; color:var(--muted); font-size:14px;
+  }
+  /* 「安静日」：上游日报 sections 为空时展示 lead 概览 */
+  .quiet {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:34px 30px; text-align:center;
+  }
+  .quiet-title { font-size:20px; margin:0 0 12px; color:var(--ink); }
+  .quiet-body { font-size:14.5px; color:var(--ink); line-height:1.85; margin:0 0 10px; }
+  .quiet-meta { font-size:13px; color:var(--muted); margin:0; }
+
+  /* Footer */
+  footer {
+    max-width:1080px; margin:0 auto; padding:22px 16px 50px; color:var(--muted);
+    font-size:13px; border-top:1px solid var(--line); text-align:center;
+  }
+  footer a { color:var(--brand); font-weight:600; }
+  @media (max-width:560px) {
+    .stat { min-width:calc(50% - 7px); }
+    .grid { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="kicker">AI HOT 日报</div>
+      <h1>2026 年 12 月 1 日 · 星期二</h1>
+      <div class="sub">共 12 条 · 生成于 北京时间 2026 年 12 月 01 日 08:00 · 数据覆盖 2026-11-30 ~ 2026-12-01</div>
+      <div class="stats">
+        <div class="stat"><div class="n">12</div><div class="l">今日总条数</div></div><div class="stat"><div class="n">5</div><div class="l">固定版块</div></div><div class="stat"><div class="n">3</div><div class="l">模型发布/更新</div></div><div class="stat"><div class="n">2</div><div class="l">产品发布/更新</div></div><div class="stat"><div class="n">3</div><div class="l">行业动态</div></div><div class="stat"><div class="n">1</div><div class="l">论文研究</div></div><div class="stat"><div class="n">3</div><div class="l">技巧与观点</div></div>
+      </div>
+      <div class="pills">
+        <span class="pill" style="--c:#3b82f6"><i style="background:#3b82f6"></i>模型发布/更新 · 3</span><span class="pill" style="--c:#10b981"><i style="background:#10b981"></i>产品发布/更新 · 2</span><span class="pill" style="--c:#f59e0b"><i style="background:#f59e0b"></i>行业动态 · 3</span><span class="pill" style="--c:#8b5cf6"><i style="background:#8b5cf6"></i>论文研究 · 1</span><span class="pill" style="--c:#ec4899"><i style="background:#ec4899"></i>技巧与观点 · 3</span>
+      </div>
+    </div>
+  </header>
+  
+  <nav>
+    <div class="nav-inner"><a class="nav-link" href="#sec-0" style="--c:#3b82f6">模型发布/更新<span class="nav-count">3</span></a><a class="nav-link" href="#sec-1" style="--c:#10b981">产品发布/更新<span class="nav-count">2</span></a><a class="nav-link" href="#sec-2" style="--c:#f59e0b">行业动态<span class="nav-count">3</span></a><a class="nav-link" href="#sec-3" style="--c:#8b5cf6">论文研究<span class="nav-count">1</span></a><a class="nav-link" href="#sec-4" style="--c:#ec4899">技巧与观点<span class="nav-count">3</span></a></div>
+  </nav>
+  <main>
+    <section id="sec-0" class="section">
+      <h2 class="section-title" style="--c:#3b82f6">
+        <span class="dot" style="background:#3b82f6"></span>模型发布/更新
+        <span class="section-count">3</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">1</span>
+            <span class="chip" style="--c:#3b82f6">字节 Seed：Research Feed（网页内嵌数据）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://seed.bytedance.com/zh/blog/%E4%BB%8E%E9%9F%B3%E9%A2%91%E5%88%9B%E4%BD%9C%E8%B5%B0%E5%90%91%E4%B8%93%E4%B8%9A%E7%94%9F%E4%BA%A7-seed-audio-1-5-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83" target="_blank" rel="noopener noreferrer">字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成</a>
+          </h3>
+          <p class="card-sum">字节 Seed 正式发布音频生成模型 Seed Audio 1.5，面向影视、广告、有声书等专业生产场景，已上线即梦、…</p>
+          <div class="card-actions">
+            <a class="read" href="https://seed.bytedance.com/zh/blog/%E4%BB%8E%E9%9F%B3%E9%A2%91%E5%88%9B%E4%BD%9C%E8%B5%B0%E5%90%91%E4%B8%93%E4%B8%9A%E7%94%9F%E4%BA%A7-seed-audio-1-5-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-1" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-1" hidden>字节 Seed 发布音频模型 Seed Audio 1.5，面向影视、广告、有声书等专业场景。新增视频模态参考，可依画面生成对白、音效与音乐，支持文本、音频、视频组合，并为视频语音做 30 多个语种的翻配；可分轨输出人声、音效、环境声并按角色拆分，单次生成时长由约 2 分钟延长至 6 分钟，时间戳控制扩展到全部音频要素。官方称纯人声分轨可用率超 96%，已上线即梦与剪映。</div>
+        </article>
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">2</span>
+            <span class="chip" style="--c:#3b82f6">Mistral AI：News（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener noreferrer">Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）</a>
+          </h3>
+          <p class="card-sum">Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参…</p>
+          <div class="card-actions">
+            <a class="read" href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-2" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-2" hidden>Mistral 发布开放权重多模态嵌入模型 Clipstral，参数 12.4 亿，由视觉、视频时空与文本三个编码器组成，把图像、视频与多语言文本映射到同一空间，图像视频按原生分辨率处理，文本不限长度。对比 14 个开放编码器、37 项基准，其称 40 亿参数以内图像与视频检索最强，图像检索平均 R@1 达 80.2%，权重以 Apache 2.0 开放。</div>
+        </article>
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">3</span>
+            <span class="chip" style="--c:#3b82f6">Ai2 / Allen Institute for AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://allenai.org/blog/olmicro" target="_blank" rel="noopener noreferrer">Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸</a>
+          </h3>
+          <p class="card-sum">Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated …</p>
+          <div class="card-actions">
+            <a class="read" href="https://allenai.org/blog/olmicro" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-3" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-3" hidden>Ai2 发布全开源模型套件 Olmicro，含 2.75 亿至 27 亿参数五档，1707 个中间检查点、训练数据与代码一并开放。架构为 80% 循环 Gated DeltaNet 加 20% 全注意力，支持 64K 上下文；2.7B 在 65536 token 时上下文内存约 1.55 GiB，同等全注意力模型需 7.50 GiB。基准均分 56.5，与 SmolLM3 3B 相当。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-1" class="section">
+      <h2 class="section-title" style="--c:#10b981">
+        <span class="dot" style="background:#10b981"></span>产品发布/更新
+        <span class="section-count">2</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">4</span>
+            <span class="chip" style="--c:#10b981">Claude：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://claude.com/blog/claude-projects-beta-on-team-and-enterprise" target="_blank" rel="noopener noreferrer">Claude projects 在 Team 和 Enterprise 套餐开启 beta</a>
+          </h3>
+          <p class="card-sum">Anthropic 将重新设计的 projects 体验以 beta 形式带到 Team 和 Enterprise 套…</p>
+          <div class="card-actions">
+            <a class="read" href="https://claude.com/blog/claude-projects-beta-on-team-and-enterprise" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-4" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-4" hidden>Anthropic 把重新设计的 projects 以 beta 开放给 Team 与 Enterprise 套餐。每个项目设 coordinator 主对话，Claude 将请求拆成线程并行推进，新线程继承项目指令与记忆，云端线程在合上电脑后仍继续运行。旧项目更名 classic projects 照常可用。Team 组织自 12 月 9 日起默认开启，Enterprise 需管理员启用。</div>
+        </article>
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">5</span>
+            <span class="chip" style="--c:#10b981">GitHub Blog</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener noreferrer">GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档</a>
+          </h3>
+          <p class="card-sum">GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced…</p>
+          <div class="card-actions">
+            <a class="read" href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-5" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-5" hidden>GitHub 用互补审查智能体重建 Copilot code review 的 Lite 与 Balanced 档，新增高风险 PR 专用 Max 档。依据是重复评审可叠加召回：单智能体 60% 命中率并行两次达 84%、三次 94%；每 PR 3 美元下混用 GPT-6.1 Sol 与 Claude Opus 5.5，关键缺陷捕获率从 61.3% 升至 66.2%。Max 中位 12 分钟。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-2" class="section">
+      <h2 class="section-title" style="--c:#f59e0b">
+        <span class="dot" style="background:#f59e0b"></span>行业动态
+        <span class="section-count">3</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">6</span>
+            <span class="chip" style="--c:#f59e0b">X：Cursor (@build)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/build/status/2127470306210312323" target="_blank" rel="noopener noreferrer">Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志</a>
+          </h3>
+          <p class="card-sum">Cursor 官方宣布将两个品牌统一为 Grok Build 名称，并保留 Cursor 标志。Cursor 桌面应用…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/build/status/2127470306210312323" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-6" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-6" hidden>SpaceX Super Intelligence 把 Cursor 与旗下编程工具统一为 Grok Build 品牌：桌面应用即日起更名但保留 Cursor 标志，原有 IDE、智能体会话与第三方模型支持不变；智能体窗口完全重写，速度提升 3 至 10 倍。12 月 7 日起 @Cursor 需改用 @Build。此举距其 600 亿美元收购 Anysphere 交割 108 天。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">7</span>
+            <span class="chip" style="--c:#f59e0b">Apple：Newsroom（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" target="_blank" rel="noopener noreferrer">Apple 与多家新闻机构合作扩展 Siri AI 回答中的新闻内容</a>
+          </h3>
+          <p class="card-sum">Apple 宣布与 Associated Press、BBC、CNN、The Guardian、The Washing…</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-7" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-7" hidden>Apple 宣布与美联社、BBC、CNN、卫报、华盛顿邮报等多家新闻机构达成商业合作，把选定出版方的历史与实时报道接入 Siri AI 的通用知识回答，回答附引用来源链接，用户可跳转出版方平台阅读。Apple 称将随 Siri AI 全球推开接入更多本地出版方。Siri AI 目前处于 beta，支持英、法、日、韩、葡、西六种语言；欧盟的 iPhone、iPad 与手表暂不可用。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">8</span>
+            <span class="chip" style="--c:#f59e0b">NVIDIA：Newsroom（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs" target="_blank" rel="noopener noreferrer">NVIDIA 扩大国家安全与出口管制合规计划</a>
+          </h3>
+          <p class="card-sum">NVIDIA 宣布扩大其国家安全与出口管制合规计划，加强对芯片销售、部署和访问的全球监管。</p>
+          <div class="card-actions">
+            <a class="read" href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-8" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-8" hidden>NVIDIA 宣布扩大国家安全与出口管制合规计划。公司要求非美国 Neocloud 服务商必须使用 Fleet Intelligence 核验产品身份与位置以供 BIS 审计，该工具已覆盖超 10 万台在役数据中心 GPU，并将继续在客户现场做出货后核查；同时全球落实美国商务部新的远程访问规则。组织上新设首席合规官向 CEO 与董事会汇报、首席安全官直属 CEO，并新增全球情报与国家安全副总裁。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-3" class="section">
+      <h2 class="section-title" style="--c:#8b5cf6">
+        <span class="dot" style="background:#8b5cf6"></span>论文研究
+        <span class="section-count">1</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#8b5cf6">
+          <div class="card-top">
+            <span class="num" style="background:#8b5cf6">9</span>
+            <span class="chip" style="--c:#8b5cf6">METR：Notes（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/" target="_blank" rel="noopener noreferrer">METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善</a>
+          </h3>
+          <p class="card-sum">METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8…</p>
+          <div class="card-actions">
+            <a class="read" href="https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-9" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-9" hidden>METR 试点测量 AI 提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时活跃工时内优化同一微调脚本。Fable 5 的人机协作组约 4.4 小时即达到 Opus 4.6 组 8 小时的水平，加速约 1.8 倍，八小时后脚本运行时间约为后者一半。但样本小，差异未达显著。自主智能体在低预算更划算，计入人力成本后混合组约需 1100 至 2100 美元才追平。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-4" class="section">
+      <h2 class="section-title" style="--c:#ec4899">
+        <span class="dot" style="background:#ec4899"></span>技巧与观点
+        <span class="section-count">3</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">10</span>
+            <span class="chip" style="--c:#ec4899">Dario Amodei：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动</a>
+          </h3>
+          <p class="card-sum">Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI …</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-10" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-10" hidden>Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项立法原则：训练或内部部署前须做风险评估；由政府或第三方强制测试审计并可阻止发布；允许具类员工权限的嵌入式评估员入驻；设 60 至 90 天等待期阻断完全递归自我改进；按能力阈值而非仅算力限制前沿速度。他强调立法应为下限而非上限。文中披露 Anthropic 已将下代模型预训练推迟至少六周。</div>
+        </article>
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">11</span>
+            <span class="chip" style="--c:#ec4899">OpenAI：官网动态（RSS · 排除企业/客户案例）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://openai.com/index/people-must-remain-in-control-of-the-future" target="_blank" rel="noopener noreferrer">OpenAI 提出超级智能控制原则：人必须掌握未来</a>
+          </h3>
+          <p class="card-sum">OpenAI 发文阐述核心立场，即 AI 应最大化人类赋能、确保人类掌控未来，并呼吁各前沿实验室共同制定超级智能的共享…</p>
+          <div class="card-actions">
+            <a class="read" href="https://openai.com/index/people-must-remain-in-control-of-the-future" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-11" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-11" hidden>OpenAI 由 Sam Altman、Greg Brockman 联合发文，主张 AI 应最大化人类赋能、确保人类掌控未来，并呼吁前沿实验室共同制定超级智能的共享标准。文章从商业、国家与人类三视角论证，反对单一公司取胜的竞赛，提出两条原则：对超级智能相对人类的智能水平设可演进上限；跨越能力阈值前须证明防护充分。OpenAI 认为 perplexity 是建立能力阈值标准最有希望的基础。</div>
+        </article>
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">12</span>
+            <span class="chip" style="--c:#ec4899">Google Blog：AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener noreferrer">Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程</a>
+          </h3>
+          <p class="card-sum">Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Anti…</p>
+          <div class="card-actions">
+            <a class="read" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-12" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-12" hidden>Google 专访 Antigravity 负责人 Varun Mohan。近期上线 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents：Orchestrator 可在同一任务内换模，Terminal-Bench 4.0 上成功率接近纯 Carbon，快 19%、配额少 24%；/swarm 在隔离工作区并行多智能体。</div>
+        </article>
+        </div>
+    </section>
+  </main>
+  <footer>
+    本日报共 <strong>12</strong> 条 · 数据来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener noreferrer">aihot.virxact.com</a>
+    
+  </footer>
+  <script>
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.summary-btn'); if(!b) return;
+    var el = document.getElementById(b.getAttribute('data-target')); if(!el) return;
+    var open = el.hasAttribute('hidden');
+    if(open){ el.removeAttribute('hidden'); } else { el.setAttribute('hidden',''); }
+    b.setAttribute('aria-expanded', String(open));
+  });
+  </script>
+</body>
+</html>

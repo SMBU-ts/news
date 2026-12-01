@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-01</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-01</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A05KWV00?scene=news-skill" target="_blank" rel="noopener">12月起，这些新规将影响你我生活！</a></div>
+                <div class="item-summary">监制丨王元主编丨杜显翰编辑丨杨惠珺2026中央广播电视总台版权所有。未经许可，请勿转载使用。</div>
+                <div class="item-meta">央视新闻 · 2026-11-30 08:40</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0DBVV00?scene=news-skill" target="_blank" rel="noopener">“医保定额报销”政策扩围：上海覆盖药品数量增至百种，江西更新超千个品规的医保支付标准</a></div>
+                <div class="item-summary">“医保定额报销”政策有了新进展。11月27日，上海医保局发布《关于本市做好第十二批国家组织药品集中带量采购有关工作的通知》（简称“通知”）。通知明确提到，第十二批国家组织药品集中带量采购中属于《国家基本医疗保险、生育保险和工伤保险药品目录》的药品，均纳入本次医保支付协同范围。根据药品类别，原则上以同通用...</div>
+                <div class="item-meta">澎湃新闻 · 2026-11-30 17:42</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A04J2300?scene=news-skill" target="_blank" rel="noopener">中国“粮”方惠及世界</a></div>
+                <div class="item-summary">本报记者 王慧琼 近日，江苏省宿迁市泗洪县半城镇高标准农田内，农民抢抓晴好天气，驾驶收割机收割水稻，确保颗粒归仓。 刘 烨摄(人民视觉) 日前，外媒记者在北大荒集团建三江分公司参观农业科技温室。 新华社记者 张曦月摄 今年是“十五五”开局之年。近期，中国粮食生产捷报频传：夏粮产量3014.9亿斤，首次突破3000亿斤，...</div>
+                <div class="item-meta">人民网 · 2026-11-30 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261201A04GOM00?scene=news-skill" target="_blank" rel="noopener">视频丨排队到2027年！这一行业非常缺人</a></div>
+                <div class="item-summary">近日，四部门出台《“一老一小”服务体系建设实施方案》，明确2030年托育养老建设硬指标。深圳探索“老幼共托”、园区托育、医育融合等新模式，社区老幼共托园开园即满员、排队至2027年。 国家重磅新政！明确2030年“一老一小”建设目标国家发展改革委等四部门印发《“一老一小”服务体系建设实施方案》提出，到2030年，3岁以下婴幼儿入托率较2025年提高6个百分点，打造“一刻钟托育服务圈”。明确鼓...</div>
+                <div class="item-meta">央视新闻 · 2026-12-01 07:12</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261201A04AB200?scene=news-skill" target="_blank" rel="noopener">中方呼吁尽快重振“两国方案” 实现真正全面停火</a></div>
+                <div class="item-summary">新华社联合国11月30日电 中国常驻联合国代表傅聪11月30日在安理会巴以问题公开会上发言，呼吁在加沙实现真正的全面停火。 傅聪说，去年11月安理会通过第2803号决议，要求各方秉持善意，毫不拖延地执行停火。一年过去了，加沙局势并未得到根本改善，和平愿景仍然遥不可及。中方敦促有关各方，特别是以色列展现政治意愿，全面...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-01 06:32</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261201A04E9G00?scene=news-skill" target="_blank" rel="noopener">新一轮国企改革，改什么？</a></div>
+                <div class="item-summary">原标题：新一轮国企改革，改什么（经济时评）聚焦“重难点”，啃下“硬骨头”，国资国企改革正迎来全面落子的关键一步11月27日，国务院国资委召开中央企业专业化整合推进会。去年以来，各央企共开展整合项目1100余个，涉及资产规模约6.8万亿元。其中，战略性新兴产业领域整合项目共380余个，占比35%。国务院国资委此前对外披露，截至目前，各地、各中央企业改革工作台账已基本编制完成，新一轮国资国企改革...</div>
+                <div class="item-meta">人民日报 · 2026-12-01 06:59</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0BSGL00?scene=news-skill" target="_blank" rel="noopener">“2026中国企业500强”名录公布，国家电网位列第1，京东第8</a></div>
+                <div class="item-summary">11月30日，中国企业联合会、中国企业家协会发布“2026中国企业500强”。其中，营业收入超千亿元企业275家，较上年增长8家。2026中国企业500强实现营业收入110.48万亿元，较上年增长0.30%；资产总额505.63万亿元，增长9.72%。值得关注的是，入围企业研发总费用达1.95万亿元，相当于2025年全社会研发投入的49.62%，研发投入总额占营业收入的2.02%，为2002...</div>
+                <div class="item-meta">红星新闻 · 2026-11-30 15:53</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0ER2B00?scene=news-skill" target="_blank" rel="noopener">学习快评丨让世界文明百花园更加生机盎然</a></div>
+                <div class="item-summary">国家主席习近平11月30日向联合国教科文组织第21届非遗大会致贺信。习近平主席站在传承中华文脉、推动文明互鉴的时代高度，深刻阐明非物质文化遗产的历史意义和时代价值，发出中国愿同联合国教科文组织密切合作、与各国携手践行全球文明倡议的郑重承诺，为推动人类文明发展进步注入正能量。 非物质文化遗产是文明绵延赓续的...</div>
+                <div class="item-meta">新华社新闻 · 2026-11-30 19:44</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261201A03XHB00?scene=news-skill" target="_blank" rel="noopener">流感高发季节来临 这些防控重点问题要知道</a></div>
+                <div class="item-summary">冬季是流感高发季节接种流感疫苗是预防流感、降低重症风险的重要手段当前正值流感防控关键期哪些重点防控问题需要注意？01目前我国使用的流感疫苗有哪些种类 2026—2027年度我国使用的流感疫苗包括三价灭活疫苗和三价减毒活疫苗。三价灭活疫苗包括裂解疫苗和亚单位疫苗，采用肌内注射方式接种，可用于6月龄及以上人群。三价减毒活疫苗的接种采用鼻内喷雾法，适用于3—17岁人群。今年的三价流感疫苗组分包括了...</div>
+                <div class="item-meta">央视新闻 · 2026-12-01 05:24</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0DPYC00?scene=news-skill" target="_blank" rel="noopener">“光伏板释放有害电磁辐射”没有科学依据（2026·11·30）</a></div>
+                <div class="item-summary">辟 谣 网传“重庆放3天雪假”不实详情：近日，有网民在短视频平台发布“全地区义务教育阶段学校2026年‘雪假’安排在12月16日(周三)至12月18日(周五)，共3天”的图文视频，定位显示在重庆。评论区有留言质疑“放假安排”，该账号回复“不一定”等误导性信息，引发关注。经重庆市教育主管部门核实，网传信息系谣言。重庆并未...</div>
+                <div class="item-meta">上海辟谣平台 · 2026-11-30 18:09</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0EJ7D00?scene=news-skill" target="_blank" rel="noopener">1分钟内被超7次，“龟速开车”，该不该罚？</a></div>
+                <div class="item-summary">快车道压车、无故缓行、并排慢行……这些糟心事，不少开车族都碰到过，这不是个例，而是影响道路通行效率、埋下安全隐患的共性问题。什么算“龟速车”，它为何出现，各地如何治理，在12月2日第十五个“全国交通安全日”到来之际，记者进行了采访。多慢才算“龟速” 今年8月10日凌晨2时10分许，二广高速山西忻州段发生一起追尾事故。交警赶到现场处置时，前车司机称“我正常行驶，他一下就顶上来了”。调查取证后发...</div>
+                <div class="item-meta">红星新闻 · 2026-11-30 19:24</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A09BB800?scene=news-skill" target="_blank" rel="noopener">高标准农田岂能成为 “唐僧肉”？</a></div>
+                <div class="item-summary">*本文为《半月谈》2026年第22期内容高标准农田，是群众眼中旱涝保收、高产稳产的“饭碗田”“丰收田”。但近年来，因其建设涉及面广、资金投入量大、监管链条长，一些腐败分子把高标准农田当成“唐僧肉”，堂而皇之蛀蚀其中、中饱私囊，损害粮食安全根基。半月谈记者在多个粮食主产区走访调研发现，要打破高标准农田腐败高...</div>
+                <div class="item-meta">半月谈网 · 2026-11-30 17:26</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0CX5A00?scene=news-skill" target="_blank" rel="noopener">“一元人民币上的贵州女子已经66岁”热搜第一，16岁赶集时被设计师发现并画下来，年轻时被誉为“寨花”</a></div>
+                <div class="item-summary">近日，一元人民币上的贵州女子来到从江侗族大歌节，16岁赶集时被设计师发现并画下来，如今已经66岁。随后，话题#一元人民币上的贵州女子已经66岁# 冲上热搜第一。她是来自从江县庆云乡佰你村的村民石奶引。1961年，石奶引出生于庆云镇寨锦村七组，原名石婢学。少年时代的石奶引是寨锦村的一朵花，留有一头飘逸的长发，处处表现出山村少女的活泼、健康、美丽。石奶引家共有六兄妹，三男三女，她是老大。由于家里...</div>
+                <div class="item-meta">红星新闻 · 2026-11-30 17:11</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0CK5Q00?scene=news-skill" target="_blank" rel="noopener">财政部：1-10月全国国有企业营业总收入同比下降3.2%，利润总额同比增长1.3%</a></div>
+                <div class="item-summary">财政部公布2026年1-10月全国国有及国有控股企业经济运行情况。 1-10月，全国国有及国有控股企业（以下称国有企业）营业总收入同比下降3.2%，利润总额同比增长1.3%。 一....</div>
+                <div class="item-meta">界面新闻 · 2026-11-30 16:47</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0AG1Y00?scene=news-skill" target="_blank" rel="noopener">中国汽车出口增五成，是日本车的近3倍，第一目的国换回来了</a></div>
+                <div class="item-summary">凤凰网科技讯（编辑/云飞） 11月30日，乘联分会最新数据显示，今年前10月中国汽车实现出口974万辆，同比增长49%，预计今年中国汽车出口达1200万辆。其中，10月中国汽车实现出口111万辆，同....</div>
+                <div class="item-meta">凤凰网 · 2026-11-30 14:24</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0B9CI00?scene=news-skill" target="_blank" rel="noopener">视频丨金正恩在10月访问丹东后再次访华 外交部介绍有关安排</a></div>
+                <div class="item-summary">11月30日，外交部发言人郭嘉昆主持例行记者会。有记者就朝鲜劳动党总书记、国务委员长金正恩将对中国进行国事访问一事提问。郭嘉昆表示，此次国事访问期间，习近平总书记和金正恩总书记将举行会谈，就中朝关系及共同关心的问题交换意见。习近平总书记还将为金正恩总书记举行欢迎仪式和欢迎宴会。具体情况中方将及时发布消息。郭嘉昆介绍，中朝是山水相连的社会主义友好邻邦，近年来，在习近平总书记和金正恩总书记的战略...</div>
+                <div class="item-meta">央视新闻 · 2026-11-30 15:17</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0ERAT00?scene=news-skill" target="_blank" rel="noopener">U17世界杯综述：16强已定8席！欧洲5队+南美双雄晋级 亚洲3队出局</a></div>
+                <div class="item-summary">北京时间12月1日，U17世界杯1/16决赛拉开战幕，16强已经确定了8个席位。分别是意大利、克罗地亚、巴西、比利时、爱尔兰、阿根廷、摩洛哥和西班牙。 5支出战的欧洲球队全部过关，南美双雄....</div>
+                <div class="item-meta">我爱英超 · 2026-12-01 01:23</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A08SVJ00?scene=news-skill" target="_blank" rel="noopener">贵州黎平县“猪屎坪”因名称低俗不雅而更名，村干部：自记事就这么叫，更名对村民影响不大</a></div>
+                <div class="item-summary">极目新闻记者 谢茂近日，贵州省民政厅官网公布了《关于黎平县43条地理实体命名的公告》，其中一处原名猪屎坪，因地名名称低俗不雅而更名为珠饰坪。根据公告内容，此次公布的命名地点多为当地的道路、市场、巷子或是小地名。其中，珠饰坪位于黎平县高屯街道古顿村，原名猪屎坪，因地名名称低俗不雅而更名。该地曾用于棉花种...</div>
+                <div class="item-meta">极目新闻 · 2026-11-30 12:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A0ATZA00?scene=news-skill" target="_blank" rel="noopener">无开机广告，不应有例外</a></div>
+                <div class="item-summary">打开电视，就能看电视——电视开机广告禁令正式实施并收获热烈反响，但一些观众发现，自家电视的开机广告还在，这又是怎么回事呢？据报道，这种情况与新规的覆盖范围有关。此次新规直接规范的是有线电视和IPTV运营服务，即大众理解的机顶盒电视；智能电视自带系统、独立OTT（互联网电视）盒子的开机广告，并不在本轮直接禁...</div>
+                <div class="item-meta">长安街知事 · 2026-11-30 14:46</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261130A09E9K00?scene=news-skill" target="_blank" rel="noopener">“AI六小虎”三年考，谁在领跑？谁在掉队的路上？</a></div>
+                <div class="item-summary">（本文作者为 AI价值官，钛媒体经授权发布）文 | AI价值官，作者丨月好 ，编辑丨美圻 11 月 24 日收盘，智谱（02513.HK）报 319 港元，对应总市值 1555 亿港元。四个月前，该股盘中触及 2980 港元高点，盘中市值一度达到 1.33 万亿港元，成为港股首只盘中市值突破万亿港元的未盈利 AI 公司。同样是 11 月，月之暗面尚未递交...</div>
+                <div class="item-meta">钛媒体APP · 2026-11-30 13:06</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-01 08:39</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>
