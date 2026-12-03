@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://allenai.org/blog/molmoweb2",
+    "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+    "source": "Ai2 / Allen Institute for AI（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "015.txt",
+    "ok": true,
+    "round": 3
+  },
+  {
+    "url": "https://x.com/GoogleAI/status/2128176366466093527",
+    "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+    "source": "X：Google AI (@GoogleAI)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+    "source": "OpenAI 官网动态",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "003.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://mistral.ai/news/glm-5-4/",
+    "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+    "source": "Mistral AI：News（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+    "title": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理",
+    "source": "LMSYS Blog",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "005.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://x.com/perplexity_ai/status/2128207233553186972",
+    "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+    "source": "X：Perplexity (@perplexity_ai)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "013.txt",
+    "ok": true,
+    "round": 2
+  },
+  {
+    "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+    "source": "Latent Space（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "007.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+    "source": "英国 AI Security Institute：Blog（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "008.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/",
+    "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+    "source": "BAIR：Berkeley AI Research Blog",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "009.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+    "title": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+    "source": "Anthropic：Research（发表成果 · 网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "010.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://x.com/rohanpaul_ai/status/2128186713512267863",
+    "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+    "source": "X：Rohan Paul (@rohanpaul_ai)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "014.txt",
+    "ok": true,
+    "round": 2
+  },
+  {
+    "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/",
+    "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+    "source": "OpenRouter：Announcements（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "012.txt",
+    "ok": true,
+    "round": 1
+  }
+]

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-03</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-03</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261203V03PH500?scene=news-skill" target="_blank" rel="noopener">高清视频首发，官方最新全阵容揭秘！30年首次！航母“全家桶”珠海集结</a></div>
+                <div class="item-summary">#媒体原创 高清视频首发，官方最新全阵容揭秘！30年首次！航母“全家桶”珠海集结 #2026中国航展</div>
+                <div class="item-meta">极目新闻 · 2026-12-03 04:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261203A055ZL00?scene=news-skill" target="_blank" rel="noopener">人民日报海外版丨从“尝鲜”走向“常用”数字人民币薪资发放场景持续扩容</a></div>
+                <div class="item-summary">数字人民币薪资发放场景持续扩容—— 从“尝鲜”走向“常用” 本报记者 张星冉 《人民日报海外版》(2026年12月3日第4版) 近日，扬州大学、南通大学、江苏师范大学等多所江苏高校陆续通知，11月起，教职工工资、绩效将逐步通过数字人民币钱包发放。 12月3日，《人民日报海外版》第4版版面。 从消费红包、交通出行到公共服务...</div>
+                <div class="item-meta">金台资讯 · 2026-12-03 07:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0B6QD00?scene=news-skill" target="_blank" rel="noopener">各显“神通”，中国游戏和动画电影走红海外市场</a></div>
+                <div class="item-summary">原标题：中国经济看“新”｜各显“神通”，中国游戏和动画电影走红海外市场 南派舞狮化作机械狮头，京剧身段、皮影元素融入数字叙事……当东方武侠文化的浪漫表达与象征数码科技的赛博朋克在游戏中相遇相融，又一款国产3A游戏在海外市场走红——由北京灵游坊网络科技有限公司自主研发的游戏《影之刃零》10月29日向全球发售...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-02 15:52</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261203A014FB00?scene=news-skill" target="_blank" rel="noopener">新闻1+1丨微短剧治理，划定了哪些红线？</a></div>
+                <div class="item-summary">坚决整治拜金炫富、不良婚恋等低俗内容，大幅降低“霸总、重生”等内容占比，防范对微短剧成瘾沉迷，1日，国家广播电视总局通报2026年微短剧专项治理成果，今年全网下线有害低俗微短剧19.5万部次，一起关注：微短剧治理，划定了哪些红线？《中国网络视听发展研究报告（2026）》显示，截至2025年12月，我国微短剧用户规模达...</div>
+                <div class="item-meta">央视新闻 · 2026-12-03 00:49</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261203A009FN00?scene=news-skill" target="_blank" rel="noopener">视频丨年夜饭预订提前火爆 部分饭店“一位难求”</a></div>
+                <div class="item-summary">虽然离春节还有两个多月，但在江苏无锡，年夜饭的预订已经相当火爆，部分饭店出现“一位难求”的现象，有饭店2027年年夜饭已全部订满。记者了解到，如今市民预订年夜饭更注重菜品价格和质量，菜品讲究少而精、有营养，少糖、少油、少盐。年夜饭“小桌化”成为新时尚。不少市民更倾向于私密性更好、环境更温馨的用餐方式。此外，不少饭店包括社区助老餐厅还推出了盒装年夜饭礼盒，价格在300至1000元不等，一般10...</div>
+                <div class="item-meta">央视新闻 · 2026-12-03 00:10</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261203A0525O00?scene=news-skill" target="_blank" rel="noopener">视频丨“暖”出圈！又一国产“神器”海外爆单</a></div>
+                <div class="item-summary">随着冬季来临，西班牙部分地区近期出现降温和霜冻天气，马德里周边山区也出现降雪。在刚刚结束的“黑色星期五”促销季，中国制造的保暖和取暖用品受到西班牙消费者的青睐。在马德里市中心的一家中国电商品牌的线下门店，店内专门设置了冬季取暖用品的陈列区，从便携式取暖器，到可以直接披在身上的加热毛毯，各类产品集中摆放，方便消费者的选购。不少西班牙消费者表示，这些来自中国的取暖产品好用、灵活、价格亲民，是吸引...</div>
+                <div class="item-meta">央视新闻 · 2026-12-03 06:49</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261203A0554Q00?scene=news-skill" target="_blank" rel="noopener">上门维修应明码标价</a></div>
+                <div class="item-summary">本报北京12月2日电 (记者齐志明)上门维修涵盖家电家具、管道疏通、防水补漏等服务品类，由于服务在消费者家中完成，存在事前难以比价、过程难以留证、事后难以追责的特点。近年来，上门维修领域消费纠纷呈上升趋势，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题突出。 中国消费者协会、中国市场监督管...</div>
+                <div class="item-meta">人民网 · 2026-12-03 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261203A041B000?scene=news-skill" target="_blank" rel="noopener">我国首艘全自主巡航AI探鱼无人艇正式发布</a></div>
+                <div class="item-summary">我国首艘适配极地、远洋复杂海域的高精自主导航人工智能（AI）探鱼无人艇日前正式发布。该装备把过去“广撒网式”捕捞转变为“精准定位、靶向作业”的智能化捕鱼模式，标志着我国远洋渔业在智能化、低碳化作业领域又迈出关键一步。AI探鱼无人艇由上海海洋大学与中国农业发展集团所属中水集团远洋股份有限公司（以下简称“中...</div>
+                <div class="item-meta">央视新闻 · 2026-12-03 04:43</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261203A02H0U00?scene=news-skill" target="_blank" rel="noopener">最多相差17厘米！这些罕见突变可以影响人的身高</a></div>
+                <div class="item-summary">成年人的身高大约有80%~90%受遗传因素影响，已经有许多研究分析了常见突变对身高的影响。但一项发表于《自然》（Nature）的研究分析了超过140万人编码蛋白的DNA，并鉴定出了数百个影响人们身高的基因。不同的是，这项研究关注的是罕见基因突变（在人群中发生率低于1%）对身高的影响。该分析在207个基因中发现了罕见突变，这...</div>
+                <div class="item-meta">央视新闻 · 2026-12-03 02:19</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0B24800?scene=news-skill" target="_blank" rel="noopener">洗浴中心一氧化碳中毒致34死？官方回应：系谣言！</a></div>
+                <div class="item-summary">据黑龙江网络举报发布，网上传播的所谓警情通报系谣言：2026中央广播电视总台版权所有。未经许可，请勿转载使用。...</div>
+                <div class="item-meta">央视新闻 · 2026-12-02 15:36</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0GGAQ00?scene=news-skill" target="_blank" rel="noopener">男子下楼散步，捡到50克金条，民警大海捞针找到失主，真相很乌龙：失主忘记金条藏在茶壶盒，茶壶送给朋友后，金条被当废品扔掉</a></div>
+                <div class="item-summary">大半夜在小区楼下散步，竟然在垃圾桶旁边捡到了一块50克的金条！这天上掉馅饼的事儿，真让张先生给碰上了。近日晚上10点多，张先生在小区散步时，发现垃圾桶边有个印着“中国银行”字样的红色绒布袋。他好奇捡起来打开一看，里面竟然躺着一块50克的金条，还附带一张购物发票。大半夜的，也没法找失主。为了安全起见，张先生先把它带回了家。第二天一大早，张先生的妻子刘女士第一时间拨通了鄞州福明派出所的电话，主动...</div>
+                <div class="item-meta">红星新闻 · 2026-12-03 07:33</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0C3DP00?scene=news-skill" target="_blank" rel="noopener">秦始皇陵重磅新发现</a></div>
+                <div class="item-summary">近日，秦始皇帝陵博物院，联合伦敦大学研究团队，在《古物》（Antiquity）杂志，对外公布了这项考古新成果。在秦始皇陵西侧 M1 号陪葬墓里，考古人员找到了国内目前年代最早的一领完整铁鳞甲。铁甲的甲片成堆堆积在墓室南侧。研究人员推测，墓顶发生坍塌后，这件铁甲从原先的置物架上掉落下来。经过复原测算，整套身甲，一...</div>
+                <div class="item-meta">陕西都市热线 · 2026-12-02 22:56</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0FEWX00?scene=news-skill" target="_blank" rel="noopener">男子婚内买彩票中千万元大奖瞒妻12年，前妻偶然得知后起诉分割奖金及利息，男子辩称离婚协议写“无财产争议”，法院判了</a></div>
+                <div class="item-summary">丈夫婚内买彩票中得千万大奖，却足足瞒了妻子12年。离婚后女方得知中奖一事，要求重新分割财产，法院会支持吗？近日从恩施土家族苗族自治州中级人民法院获悉，该院二审审结一起离婚后财产纠纷上诉案，依法支持女方财产分割诉求，维持“男方补偿女方500万元”的一审判决，以司法之力维护夫妻财产平等权益与民事诉讼诚信原则...</div>
+                <div class="item-meta">都市快报橙柿互动 · 2026-12-02 21:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0F5Z600?scene=news-skill" target="_blank" rel="noopener">高市亲自找马克龙交涉，法国还是说“不”</a></div>
+                <div class="item-summary">日本政府希望日本制造的电动汽车等产品也能被纳入欧盟拟议的本土产业优待政策，为此，日本首相高市早苗此前还亲自与法国总统马克龙通电话，表达日方担忧。然而，法国方面对此态度强硬。法国工业部长级代表塞巴斯蒂....</div>
+                <div class="item-meta">环球时报新媒体 · 2026-12-02 23:12</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0ALLL00?scene=news-skill" target="_blank" rel="noopener">中方宣布：贝泰尔将访华</a></div>
+                <div class="item-summary">12月2日，外交部发言人毛宁主持例行记者会。 毛宁宣布，应中方邀请，卢森堡副首相兼外交、外贸大臣贝泰尔将于12月3日至7日访华并出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛。 ....</div>
+                <div class="item-meta">政知见 · 2026-12-02 21:11</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0EZBS00?scene=news-skill" target="_blank" rel="noopener">父母给智力残疾女儿介绍对象，被女儿拒绝后，用木棍殴打致其身体大面积受伤，法院：已构成故意伤害罪</a></div>
+                <div class="item-summary">近日，天眼新闻记者从中国裁判文书网获悉一起故意伤害案件，被告人曾某、伍某，因用木棍殴打女儿致轻伤一级，分别获刑一年六个月，缓刑三年。判决书显示，曾某、伍某系夫妻，2025年12月1日至2日，曾某、伍某夫妻二人因给患有智力四级残疾的被害人某甲（曾某女儿）介绍对象，某甲不愿意一事，曾某与伍某二人使用木棍殴打某甲...</div>
+                <div class="item-meta">天眼新闻 · 2026-12-02 20:25</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0DOCH00?scene=news-skill" target="_blank" rel="noopener">明年起中国最大税种申报表有变化，事关几千万户纳税人</a></div>
+                <div class="item-summary">明年起中国最大税种增值税及其附加税费申报将有新变化。 12月2日，国家税务总局公开《关于发布《增值税及附加税费申报表》及有关征管事项的公告》（下称《公告》），对此前《增值税及附加税费申报表》进行了修订。修订后的新表相较于旧表，在保持此前相关申报表整体结构不变的同时，增设《增值税及附加税费申报表业务信息表...</div>
+                <div class="item-meta">第一财经 · 2026-12-02 23:15</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0F9DW00?scene=news-skill" target="_blank" rel="noopener">广西百色一网红发布“刨坟”视频引争议 当地回应：当事人为博取流量编造虚假内容</a></div>
+                <div class="item-summary">大皖新闻讯 连日来，广西百色一网红发布多段视频称，有人私自将逝者葬在他家山上，沟通无果后，他将坟墓刨开。此事引发热议，也有人质疑事件的真实性。对此，12月2日，当地有关部门回应大皖新闻记者称，经核实，该视频系网民为博取流量编造的虚假内容，公安部门已经介入处置。近期，该网红发布了多段“刨坟”视频。网红发布...</div>
+                <div class="item-meta">大皖新闻 · 2026-12-02 20:51</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A09X0Z00?scene=news-skill" target="_blank" rel="noopener">这个消息何以震动欧洲</a></div>
+                <div class="item-summary">西班牙议会选举结束，“变天”的消息震动欧洲——执政8年的首相桑切斯承认败选，众议院350席中，桑切斯领导的中左翼工人社会党仅获116席，费霍领导的中右翼人民党获132席，极右翼呼声党获52席，右翼阵营所获席位超过组阁所需绝对多数。右翼阵营拿下过半席位，是西班牙自2011年以来头回。若右翼阵营组阁成功，极右翼力量进入...</div>
+                <div class="item-meta">海外网 · 2026-12-02 22:55</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261202A0E4PV00?scene=news-skill" target="_blank" rel="noopener">“高铁第一大省”，又要易主了！</a></div>
+                <div class="item-summary">图源：中国铁路文/段修健高铁格局，又有大变化。日前，新建天津至潍坊高速铁路济南联络线（简称“济滨高铁”）正式进入试运行阶段，全线开通运营进入倒计时。图源：中国铁路这将使得，山东的高铁运营里程超过广东，再次成为“高铁第一大省”。山东或将实现逆转“高铁第一大省”，竞争愈发激烈。2025年，山东高铁运营里程为3055公里。广东时速200公里及以上的高铁运营里程达到3411公里，跃居全国第一。今年9...</div>
+                <div class="item-meta">国是直通车 · 2026-12-02 22:55</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-03 08:47</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>
