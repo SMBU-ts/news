@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI HOT 日报 · 2026-12-04</title>
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --ink:#0f172a; --muted:#64748b;
+    --line:#e7e9f0; --brand:#6366f1;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",
+      system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6;
+  }
+  a { color:inherit; text-decoration:none; }
+
+  /* Hero */
+  .hero {
+    background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 45%,#ec4899 100%);
+    color:#fff; padding:46px 24px 40px;
+  }
+  .hero-inner { max-width:1080px; margin:0 auto; }
+  .kicker {
+    font-size:13px; letter-spacing:2px; opacity:.85; text-transform:uppercase;
+    font-weight:600;
+  }
+  .hero h1 {
+    margin:6px 0 4px; font-size:clamp(28px,5vw,42px); font-weight:800; line-height:1.2;
+  }
+  .hero .sub { opacity:.92; font-size:15px; }
+  .stats { display:flex; flex-wrap:wrap; gap:14px; margin-top:24px; }
+  .stat {
+    background:rgba(255,255,255,.15); backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.25); border-radius:14px;
+    padding:14px 18px; min-width:120px;
+  }
+  .stat .n { font-size:30px; font-weight:800; line-height:1; }
+  .stat .l { font-size:12.5px; opacity:.9; margin-top:6px; }
+  .pills { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .pill {
+    display:inline-flex; align-items:center; gap:8px;
+    background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:7px 14px; font-size:13.5px; font-weight:600;
+  }
+  .pill i { width:9px; height:9px; border-radius:50%; display:inline-block; }
+
+  .fallback {
+    max-width:1080px; margin:14px auto 0; background:#fef3c7; color:#92400e;
+    border:1px solid #fde68a; border-radius:10px; padding:10px 14px; font-size:13.5px;
+  }
+
+  /* Nav */
+  nav {
+    position:sticky; top:0; z-index:20; background:rgba(246,247,251,.92);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+    padding:10px 16px;
+  }
+  nav .nav-inner { max-width:1080px; margin:0 auto; display:flex; flex-wrap:wrap; gap:8px; }
+  .nav-link {
+    display:inline-flex; align-items:center; gap:7px; font-size:13.5px; font-weight:600;
+    color:var(--ink); background:var(--card); border:1px solid var(--line);
+    border-radius:999px; padding:7px 13px; transition:.15s;
+  }
+  .nav-link:hover { border-color:var(--c); color:var(--c); }
+  .nav-count {
+    background:var(--c); color:#fff; font-size:11.5px; font-weight:700;
+    border-radius:999px; padding:1px 8px;
+  }
+
+  /* Body */
+  main { max-width:1080px; margin:0 auto; padding:28px 16px 60px; }
+  .section { margin-bottom:38px; scroll-margin-top:64px; }
+  .section-title {
+    display:flex; align-items:center; gap:10px; font-size:20px; font-weight:800;
+    margin:0 0 16px; padding-bottom:10px; border-bottom:2px solid var(--line);
+  }
+  .section-title .dot { width:12px; height:12px; border-radius:4px; }
+  .section-count {
+    margin-left:auto; font-size:14px; font-weight:700; color:var(--muted);
+    background:#eef0f6; border-radius:999px; padding:2px 12px;
+  }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:18px; display:flex; flex-direction:column; gap:10px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04); transition:.18s;
+    border-top:3px solid var(--c);
+  }
+  .card:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(15,23,42,.10); }
+  .card-top { display:flex; align-items:center; gap:10px; }
+  .num {
+    color:#fff; font-weight:800; font-size:14px; min-width:26px; height:26px;
+    border-radius:8px; display:inline-flex; align-items:center; justify-content:center; padding:0 6px;
+  }
+  .chip {
+    font-size:12px; font-weight:600; color:var(--c); background:color-mix(in srgb,var(--c) 12%,#fff);
+    border:1px solid color-mix(in srgb,var(--c) 30%,#fff);
+    border-radius:999px; padding:3px 10px; overflow:hidden; text-overflow:ellipsis;
+    white-space:nowrap; max-width:100%;
+  }
+  .card-title { margin:0; font-size:16.5px; font-weight:700; line-height:1.4; }
+  .card-title a:hover { color:var(--c); text-decoration:underline; }
+  .card-sum { margin:0; color:var(--muted); font-size:14px; flex:1; }
+  .read {
+    align-self:flex-start; font-size:13.5px; font-weight:700; color:var(--c);
+    border:1px solid color-mix(in srgb,var(--c) 35%,#fff); border-radius:10px;
+    padding:6px 12px; transition:.15s;
+  }
+  .read:hover { background:var(--c); color:#fff; }
+  .card-actions { display:flex; gap:8px; flex-wrap:wrap; align-self:flex-start; margin-top:2px; }
+  .summary-btn { font-family:inherit; line-height:inherit; background:transparent; cursor:pointer; margin:0; appearance:none; -webkit-appearance:none; }
+  .summary-btn:focus-visible { outline:2px solid var(--c); outline-offset:2px; }
+  .summary { margin-top:10px; padding:12px 14px; background:#f8fafc;
+      border-left:3px solid var(--c); border-radius:0 10px 10px 0;
+      font-size:13.5px; color:var(--ink); line-height:1.7; }
+  .empty {
+    background:var(--card); border:1px dashed var(--line); border-radius:16px;
+    padding:28px; text-align:center; color:var(--muted); font-size:14px;
+  }
+  /* 「安静日」：上游日报 sections 为空时展示 lead 概览 */
+  .quiet {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:34px 30px; text-align:center;
+  }
+  .quiet-title { font-size:20px; margin:0 0 12px; color:var(--ink); }
+  .quiet-body { font-size:14.5px; color:var(--ink); line-height:1.85; margin:0 0 10px; }
+  .quiet-meta { font-size:13px; color:var(--muted); margin:0; }
+
+  /* Footer */
+  footer {
+    max-width:1080px; margin:0 auto; padding:22px 16px 50px; color:var(--muted);
+    font-size:13px; border-top:1px solid var(--line); text-align:center;
+  }
+  footer a { color:var(--brand); font-weight:600; }
+  @media (max-width:560px) {
+    .stat { min-width:calc(50% - 7px); }
+    .grid { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="kicker">AI HOT 日报</div>
+      <h1>2026 年 12 月 4 日 · 星期五</h1>
+      <div class="sub">共 12 条 · 生成于 北京时间 2026 年 12 月 04 日 08:00 · 数据覆盖 2026-12-03 ~ 2026-12-04</div>
+      <div class="stats">
+        <div class="stat"><div class="n">12</div><div class="l">今日总条数</div></div><div class="stat"><div class="n">5</div><div class="l">固定版块</div></div><div class="stat"><div class="n">5</div><div class="l">模型发布/更新</div></div><div class="stat"><div class="n">0</div><div class="l">产品发布/更新</div></div><div class="stat"><div class="n">3</div><div class="l">行业动态</div></div><div class="stat"><div class="n">3</div><div class="l">论文研究</div></div><div class="stat"><div class="n">1</div><div class="l">技巧与观点</div></div>
+      </div>
+      <div class="pills">
+        <span class="pill" style="--c:#3b82f6"><i style="background:#3b82f6"></i>模型发布/更新 · 5</span><span class="pill" style="--c:#10b981"><i style="background:#10b981"></i>产品发布/更新 · 0</span><span class="pill" style="--c:#f59e0b"><i style="background:#f59e0b"></i>行业动态 · 3</span><span class="pill" style="--c:#8b5cf6"><i style="background:#8b5cf6"></i>论文研究 · 3</span><span class="pill" style="--c:#ec4899"><i style="background:#ec4899"></i>技巧与观点 · 1</span>
+      </div>
+    </div>
+  </header>
+  
+  <nav>
+    <div class="nav-inner"><a class="nav-link" href="#sec-0" style="--c:#3b82f6">模型发布/更新<span class="nav-count">5</span></a><a class="nav-link" href="#sec-1" style="--c:#10b981">产品发布/更新<span class="nav-count">0</span></a><a class="nav-link" href="#sec-2" style="--c:#f59e0b">行业动态<span class="nav-count">3</span></a><a class="nav-link" href="#sec-3" style="--c:#8b5cf6">论文研究<span class="nav-count">3</span></a><a class="nav-link" href="#sec-4" style="--c:#ec4899">技巧与观点<span class="nav-count">1</span></a></div>
+  </nav>
+  <main>
+    <section id="sec-0" class="section">
+      <h2 class="section-title" style="--c:#3b82f6">
+        <span class="dot" style="background:#3b82f6"></span>模型发布/更新
+        <span class="section-count">5</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">1</span>
+            <span class="chip" style="--c:#3b82f6">MiniMax GitHub</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文</a>
+          </h3>
+          <p class="card-sum">MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66…</p>
+          <div class="card-actions">
+            <a class="read" href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-1" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-1" hidden>MiniMax 在 GitHub 发布 MiniMax-M4 技术报告：原生多模态 MoE，总参数 2.74T、每 token 激活 66B、上下文 1M。为突破 HBM 限制，引入稀疏注意力 MSA2 与 MFlashKV，把运行时 KV cache 卸载到 SSD 而不损延迟；RL 先多集群并行训练专家模型，再用多教师同策略蒸馏合一。昇腾 950DT 上吞吐延迟优于跑在 GB300 的小模型。</div>
+        </article>
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">2</span>
+            <span class="chip" style="--c:#3b82f6">Black Forest Labs：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener noreferrer">Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型</a>
+          </h3>
+          <p class="card-sum">Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 …</p>
+          <div class="card-actions">
+            <a class="read" href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-2" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-2" hidden>Black Forest Labs 发布 FLUX 3.1 Image，主打近实时速度：1MP 约 3 秒出图，16MP 不到 15 秒，第三方 Elo 排名比 FLUX 3 Image 上升 14 位、超过 Nano Banana 2.1。擅长多参考图一致性与像素级精修，面向电商商品目录、虚拟试穿、影视概念图等高频场景，并允许企业授权权重、用自有数据微调后部署在自有基础设施上。</div>
+        </article>
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">3</span>
+            <span class="chip" style="--c:#3b82f6">Google Research：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" target="_blank" rel="noopener noreferrer">Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用</a>
+          </h3>
+          <p class="card-sum">Google 宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，将链式推理与…</p>
+          <div class="card-actions">
+            <a class="read" href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-3" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-3" hidden>Google 开放医疗模型 MedGemma 2 正式可用，基于 Gemma 4，分 26B MoE（每 token 激活 4B）与端侧 E4B 两版，原生支持工具调用：可生成 SQL、FHIR 查询病历，写沙箱 Python 算临床评分。相对 Gemma 4，MedAgentBench 准确率提升 6% 与 9%，AgentEHR 的 F1 提升 31%。谷歌强调它不是医疗器械，需临床监督。</div>
+        </article>
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">4</span>
+            <span class="chip" style="--c:#3b82f6">Microsoft AI：官方博客（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank" rel="noopener noreferrer">Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言</a>
+          </h3>
+          <p class="card-sum">Microsoft 发布语音识别模型 MAI Transcribe 2.5，支持 65 种语言、最多 10,000 个…</p>
+          <div class="card-actions">
+            <a class="read" href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-4" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-4" hidden>微软发布语音识别模型 MAI Transcribe 2.5：覆盖 65 种语言，支持最多 1 万个关键词偏置，价格每音频小时 0.10 美元，一小时音频 6 秒内转写完成。相较上代，60 种语言词错率相对下降 23%，复杂会议的说话人分离错误率下降 66%；在 FLEURS 64 种语言上平均词错率 4.5% 居首，速度比 Scribe v3 快 7.5 倍。</div>
+        </article>
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">5</span>
+            <span class="chip" style="--c:#3b82f6">X：面壁智能 OpenBMB (@OpenBMB)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/OpenBMB/status/2128481966773452987" target="_blank" rel="noopener noreferrer">面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型</a>
+          </h3>
+          <p class="card-sum">面壁智能 OpenBMB 发布开源基础模型 MiniCPM5-15B-A2.5B，面向端侧智能体，总参数 15B、激活…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/OpenBMB/status/2128481966773452987" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-5" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-5" hidden>面壁智能与清华 NLP 开源 MiniCPM5-15B-A2.5B：15B 总参数、2.5B 激活的 MoE，上下文 512K，面向端侧智能体。在 iPhone 18 Pro Max 上 52 tokens/s，占约 3GB 内存时 30 tokens/s；AA-Index 得 11 分，20B 以下第一。SWE-bench Verified 68.4 略胜 Qwen3.6-35B-A3B。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-1" class="section">
+      <h2 class="section-title" style="--c:#10b981">
+        <span class="dot" style="background:#10b981"></span>产品发布/更新
+        <span class="section-count">0</span>
+      </h2>
+      <div class="empty">本版块今日暂无条目</div>
+    </section>
+    <section id="sec-2" class="section">
+      <h2 class="section-title" style="--c:#f59e0b">
+        <span class="dot" style="background:#f59e0b"></span>行业动态
+        <span class="section-count">3</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">6</span>
+            <span class="chip" style="--c:#f59e0b">Cognition 模型 / Devin 博客（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://cognition.com/blog/cognition-at-78b" target="_blank" rel="noopener noreferrer">Cognition 完成 30 亿美元融资，估值达 780 亿美元</a>
+          </h3>
+          <p class="card-sum">Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General C…</p>
+          <div class="card-actions">
+            <a class="read" href="https://cognition.com/blog/cognition-at-78b" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-6" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-6" hidden>Cognition 以 780 亿美元估值完成超 30 亿美元融资，由 Founders Fund、General Catalyst、Lightspeed、Khosla、Avenir 领投。9 月以来每日合并的 Devin PR 增长 95%，年化收入从近 9 亿美元增至逾 14 亿美元。约两成 Devin 会话涉及安全工作，安全扫描两个月增 5 倍；花旗在 1.4 万名工程师中部署。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">7</span>
+            <span class="chip" style="--c:#f59e0b">IT之家·人工智能</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.ithome.com/1/036/607.htm" target="_blank" rel="noopener noreferrer">国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变</a>
+          </h3>
+          <p class="card-sum">国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四…</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.ithome.com/1/036/607.htm" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-7" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-7" hidden>国内首起 AI 服务提供者涉黄案 12 月 3 日在上海一中院二审宣判：两名被告人刑期维持四年与一年半，罪名由一审的「制作」改为「制作、传播」淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat，法院查明开发者通过编写、修改系统提示词突破大模型道德限制，使其连续输出淫秽内容；App 注册用户 11.6 万、付费 2.4 万，充值费共 363 万余元。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">8</span>
+            <span class="chip" style="--c:#f59e0b">Latent Space（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/" target="_blank" rel="noopener noreferrer">NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实</a>
+          </h3>
+          <p class="card-sum">Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由…</p>
+          <div class="card-actions">
+            <a class="read" href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-8" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-8" hidden>NSA 向美国国家安全系统的所有者与供应商发出警告，要求「立即」加速迁移到后量子密码，理由是前沿 AI 实验室私下披露了针对现行密码学的发现。亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文联合表态支持尽快转向 NIST 后量子标准；Cloudflare 称 73% 人类流量已用后量子加密。受影响算法未点名，多认为尚非完整破解 RSA 与 ECDSA。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-3" class="section">
+      <h2 class="section-title" style="--c:#8b5cf6">
+        <span class="dot" style="background:#8b5cf6"></span>论文研究
+        <span class="section-count">3</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#8b5cf6">
+          <div class="card-top">
+            <span class="num" style="background:#8b5cf6">9</span>
+            <span class="chip" style="--c:#8b5cf6">Meta Engineering Blog（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/" target="_blank" rel="noopener noreferrer">Meta 用 AI 改进 AEGIS-128L 密码安全边际分析</a>
+          </h3>
+          <p class="card-sum">Meta 发布 AI 辅助密码分析结果，在 AEGIS-128L 弱化版本上两项指标超越已发表最佳成果：可观测 key…</p>
+          <div class="card-actions">
+            <a class="read" href="https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-9" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-9" hidden>Meta 公布 AI 辅助密码分析成果：对 IETF RFC 10032 标准的高速认证加密算法 AEGIS-128L，AI 构造的区分器从既往 2 轮推进到可观测输出 4 轮，数据需求从 2 的 128 次方降到 2 的 16 次方。研究让多个模型互相校验——一个提假设、另一个被奖励去证伪，再由独立评审复现。全强度算法仍未被攻破。</div>
+        </article>
+        <article class="card" style="--c:#8b5cf6">
+          <div class="card-top">
+            <span class="num" style="background:#8b5cf6">10</span>
+            <span class="chip" style="--c:#8b5cf6">Fireworks AI（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/" target="_blank" rel="noopener noreferrer">Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现</a>
+          </h3>
+          <p class="card-sum">Fireworks AI 宣布 Specialized Intelligence Index 扩展，Zoom、Serv…</p>
+          <div class="card-actions">
+            <a class="read" href="https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-10" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-10" hidden>Fireworks AI 的 Specialized Intelligence Index 扩容：Zoom、ServiceNow 等 45 家伙伴新增 68 项基准，总量达 87 家伙伴、134 项评测。多数领域开源模型已能与最强闭源模型竞争。安全场景中三次 DeepSeek V4.1 Flash 花 38 美元找出 75.5% 漏洞，单次 Opus 5 花约 200 美元找出 64.8%。</div>
+        </article>
+        <article class="card" style="--c:#8b5cf6">
+          <div class="card-top">
+            <span class="num" style="background:#8b5cf6">11</span>
+            <span class="chip" style="--c:#8b5cf6">Apple Machine Learning Research（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://machinelearning.apple.com/research/fastframes-video-generation" target="_blank" rel="noopener noreferrer">Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟</a>
+          </h3>
+          <p class="card-sum">Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。…</p>
+          <div class="card-actions">
+            <a class="read" href="https://machinelearning.apple.com/research/fastframes-video-generation" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-11" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-11" hidden>苹果机器学习团队发布 FastFrames 系列自回归视频扩散模型，在不牺牲画质的前提下做到交互级延迟。研究发现 VAE 解码与 KV cache 更新等被视为固定实现的环节占端到端延迟一半以上，遂以轻量方案替换。1.3B 版在单张 B200 上每帧 36 毫秒、每秒 28 次响应，画质对标慢近 8 倍的现有最好模型；14B 版在 8 卡节点上每帧 45 毫秒。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-4" class="section">
+      <h2 class="section-title" style="--c:#ec4899">
+        <span class="dot" style="background:#ec4899"></span>技巧与观点
+        <span class="section-count">1</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">12</span>
+            <span class="chip" style="--c:#ec4899">Factory 研究 / 产品（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://factory.com/news/migrate-post-quantum" target="_blank" rel="noopener noreferrer">Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码</a>
+          </h3>
+          <p class="card-sum">Factory 发布开源技能 migrate-post-quantum，指导 AI Agent 盘点系统中使用 RSA…</p>
+          <div class="card-actions">
+            <a class="read" href="https://factory.com/news/migrate-post-quantum" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-12" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-12" hidden>Factory 开源智能体技能 migrate-post-quantum：让它盘点系统中使用 RSA、椭圆曲线与 Diffie-Hellman 的位置，按紧迫度排序并提交修复的 pull request，兼容 Droid 及任何支持 Agent Skills 格式的智能体。在四个开源代码库上实测，留作终测的那个里带技能找到 90.0% 的参考项，不带技能为 74.6%。</div>
+        </article>
+        </div>
+    </section>
+  </main>
+  <footer>
+    本日报共 <strong>12</strong> 条 · 数据来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener noreferrer">aihot.virxact.com</a>
+    
+  </footer>
+  <script>
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.summary-btn'); if(!b) return;
+    var el = document.getElementById(b.getAttribute('data-target')); if(!el) return;
+    var open = el.hasAttribute('hidden');
+    if(open){ el.removeAttribute('hidden'); } else { el.setAttribute('hidden',''); }
+    b.setAttribute('aria-expanded', String(open));
+  });
+  </script>
+</body>
+</html>
