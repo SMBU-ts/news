@@ -1,0 +1,5 @@
+{
+  "https://www.anthropic.com/news/joint-statement-cryptography": "Anthropic 与 OpenAI 12 月 5 日发表联合声明，称两家在测试未发布模型时各自独立发现部分保护互联网的密码学存在弱点。弱点出在底层数学，一直存在，不影响 NIST 后量子标准，对公众无即时威胁。两家已向美国政府报告，美政府 12 月 2 日公告提及此事。两家支持加快向后量子密码迁移，并把自身系统迁移提前至 2027 年上半年；同时收紧对最先进模型的访问，不公开方法与时间线。",
+  "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/": "英伟达 12 月 4 日错过向 SEC 提交 10-Q 季报的期限，CFO Kress 提交延迟申报通知，拟 12 月 9 日前补齐。通知称董事会仍在调查 CEO 黄仁勋与新加坡客户 Megaspeed 前高管的婚外情，并复查出口管制合规、重估中国台湾地区受控产品出货。通知还承认财务报告内控存在重大缺陷，因高管未营造适当的高层基调。公司称既往财报无误，但投资者不应再依赖内控有效的旧结论。",
+  "https://replit.com/blog/encryption-y2k-moment": "Replit CTO Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能把量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 上周末已把平台全部发布应用切换为后量子加密的混合密钥交换，用户无需操作，安全扫描器也会自动修复所建应用里的弱加密。混合握手把 X25519 与 ML-KEM-768 结合，代价是握手体积增加数 KB。"
+}

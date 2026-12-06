@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+    "source": "Anthropic：Newsroom（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "001.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+    "source": "TechCrunch：AI（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "002.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://replit.com/blog/encryption-y2k-moment",
+    "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+    "source": "Replit：Blog（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "003.txt",
+    "ok": true,
+    "round": 1
+  }
+]

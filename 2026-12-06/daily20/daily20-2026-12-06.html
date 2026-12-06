@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-06</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-06</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A03HX100?scene=news-skill" target="_blank" rel="noopener">视频丨公开！第一届中国航展珍贵影像</a></div>
+                <div class="item-summary">今年中国航展创办30周年现代航空展览的世界版图从1909年人类历史上第一届航展巴黎航展起步1996年之前代表人类工业水平的版图上始终没有中国的坐标如今从边缘看客到舞台主角中国航展已站在世界航展版图之上国产真机首次亮相巴黎航展停在角落，没有升空 1987年巴黎布尔歇机场一架中国制造的歼教-7停在展位角落这是国产真机首次亮相巴黎航展但它没有升空时任航空工业总公司常务副总经理王昂回忆：“那个时候他...</div>
+                <div class="item-meta">央视新闻 · 2026-12-06 04:12</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A02KDG00?scene=news-skill" target="_blank" rel="noopener">视频丨路上快、订单多、田间新！多角度感知中国活力</a></div>
+                <div class="item-summary">近期，交通出行速度提升、外贸跑出订单“加速度”、科技赋能新农景，多角度感知中国活力。 CR450动车组完成设计定型近日，由国铁集团承担的国家“十四五”规划重大工程项目之一，CR450动车组经全面评审，完成设计定型。速度、安全、智能等主要技术国际领先动车组设计定型，是指按规定对动车组产品的设计方案、技术指标、性能状态、使用适应性，进行全面验证、考核和评审，确保动车组产品符合研制目标。CR450...</div>
+                <div class="item-meta">央视新闻 · 2026-12-06 02:38</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A0A3YP00?scene=news-skill" target="_blank" rel="noopener">前10个月我国服务贸易保持较快增长</a></div>
+                <div class="item-summary">央视网消息（新闻联播）：商务部最新数据显示，今年前10个月，我国服务进出口总额63993.9亿元，同比增长8.7%，保持较快增长。其中，服务出口同比增长14%，服务出口竞争力持续提升。从结构看，受机电产品、“新三样”等产品出口需求带动，运输服务进出口同比增长36.9%，规模超过其他商业服务，成为仅次于旅行服务的第二大服务贸易领域。与此同时，得益于数字文化产品加快出海和人工智能技术赋能，知识密...</div>
+                <div class="item-meta">央视网 · 2026-12-05 16:04</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A04ROF00?scene=news-skill" target="_blank" rel="noopener">视频丨国产9000公斤级涡扇发动机亮相中国航展</a></div>
+                <div class="item-summary">第十六届中国航展即将开幕，在现场，记者发现了一款首次亮相的航空发动机，它有哪些新本领？跟随记者一起先睹为快。总台央视记者 金晓曦：这款发动机就是首次在中国航展亮相的9000公斤级中等推力涡扇发动机，也是中国航空发动机集团此次展出的又一强劲“中国心”。它由我国自主研制，具备完全自主知识产权，是我国航空发动机自主创新和系列化发展的最新成果之一。这款发动机动力强劲，性能出众，既能够适应不同地域和复...</div>
+                <div class="item-meta">央视新闻 · 2026-12-06 06:44</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A04KXM00?scene=news-skill" target="_blank" rel="noopener">每个中国人，每天都在传承</a></div>
+                <div class="item-summary">联合国教科文组织保护非物质文化遗产政府间委员会第21届常会12月5日在厦门闭幕，首次落地中国的非遗大会圆满成功。本次会议上令人印象最深刻的一幕，便是在“中餐——中国人关于食物烹饪及享用的知识和实践”进行审议的3分多钟，全程无异议、无反对。随着议事槌敲响，掌声瞬间响彻会场。联合国教科文组织文化助理总干事法耶...</div>
+                <div class="item-meta">长安街知事 · 2026-12-06 06:16</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A04DTS00?scene=news-skill" target="_blank" rel="noopener">高端访谈丨加蓬总统：这四点使中国成为强大的发展引擎</a></div>
+                <div class="item-summary">近日， 加蓬总统恩圭马接受总台《高端访谈》栏目专访。恩圭马在采访中表示，四点特质使中国成为强大的发展引擎：历史悠久、文化认同深厚、人民勤劳、眼光长远。加蓬总统 恩圭马：在这次国事访问中，我看到了中国的四点特质——中国是一个历史悠久的文明古国，中国有深厚的文化认同，中国有勤劳的人民，中国还有着眼未来的长...</div>
+                <div class="item-meta">央视新闻 · 2026-12-06 05:54</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A04FI200?scene=news-skill" target="_blank" rel="noopener">打开我的门 征服你的胃 非遗中餐拉动“中国游”已到next level</a></div>
+                <div class="item-summary">12月1日外交部例行记者会上发言人毛宁表示中方决定将对法国等49国单方面免签政策延长至2028年12月31日 从中国游到中国购“中国味”再出圈外国游客寻找地道的“中国味”12月1日，“中餐”申遗成功，“为一顿饭出发”正在成为外国游客来华的新理由。免签政策打开了门，而真正让他们留下来、走进巷子里的，是一口地道的“中国...</div>
+                <div class="item-meta">央视新闻 · 2026-12-06 06:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A040DG00?scene=news-skill" target="_blank" rel="noopener">视频丨磨损1克释放650万个微塑料？“魔力擦”还能用来洗碗吗</a></div>
+                <div class="item-summary">很多家庭的厨房里，或许都有一款名为“魔力擦”或“魔术擦”的清洁用品，它的主体是一种被称作纳米海绵的塑料泡沫。这种清洁用品因去污方便，受到不少消费者青睐。然而近日，“纳米海绵每磨损1克释放650万个微塑料”引发热议，让网友直呼“爱用魔力擦洗碗的人天塌了”。纳米海绵的清洁“超能力”与微塑料释放有何关联？作为...</div>
+                <div class="item-meta">央视新闻 · 2026-12-06 05:08</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A0D4OV00?scene=news-skill" target="_blank" rel="noopener">“南天门计划”最新进展曝光</a></div>
+                <div class="item-summary">央视新闻12月5日消息，日前，科幻IP“南天门计划”新机型“寒光”乙型概念战机模型，在第16届中国航展首次亮相。科幻IP“南天门计划”主力装备包括10万吨级“鸾鸟”空天母舰，搭载粒子加速炮的“玄女”无人机，以及可全频隐身、有人无人飞行模式，自由切换的“白帝”战机。“寒光”乙型是“南天门计划”科幻设定中“寒光”...</div>
+                <div class="item-meta">政事儿 · 2026-12-06 08:10</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A067TD00?scene=news-skill" target="_blank" rel="noopener">有甲状腺疾病的人，不能吃西兰花、菜花等十字花科蔬菜？</a></div>
+                <div class="item-summary">流“甲状腺有问题，不能吃十字花科蔬菜，会危害甲状腺健康。”关于甲状腺饮食，一直流传着这样的说法：甲状腺患者不能吃西兰花等十字花科的蔬菜，因为十字花科蔬菜含有硫代葡萄糖苷，这种物质会阻止碘进入甲状腺，会导致甲状腺肿大。言流言分析这种说法过分夸大。十字花科蔬菜并非甲状腺疾病的敌人，关键在于适量食用。虽然...</div>
+                <div class="item-meta">科学辟谣 · 2026-12-05 10:04</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A055MR00?scene=news-skill" target="_blank" rel="noopener">新华社：三连胜零失球，中国女足“变”了！</a></div>
+                <div class="item-summary">永川国际锦标赛4日晚落幕，中国女足以三战全胜、零失球的成绩夺冠。此时距离常卫魏接替米利西奇出任主帅，仅仅过去21天。三场热身赛的比分说明不了太多——从泰国、阿尔巴尼亚到马拉维，对手整体实力不强，强度虽逐级提升，但终究不是大赛级别的考验。真正值得关注的是，这支在名古屋亚运会表现未达预期的球队，短时间内呈现三处变化。12月4日，中国队庆祝夺冠。新华社记者 陈诚 摄最显著的变化，是年轻球员终于顶上...</div>
+                <div class="item-meta">红星新闻 · 2026-12-06 07:32</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A0C99400?scene=news-skill" target="_blank" rel="noopener">内塔尼亚胡，态度“180度大转弯”</a></div>
+                <div class="item-summary">获以色列总统授权组阁的正直党领导人艾森科特4日表示，希望能在最近几天向以色列民众“宣布好消息”。如果无法组建广泛的执政联盟，他将组建少数派“紧急政府”并接受议会投票表决。当天早些时候，以色列看守政府总理、利库德集团领导人内塔尼亚胡发表声明，再次呼吁竞争对手与其组建联合政府，并表示同意成立国家调查委员...</div>
+                <div class="item-meta">政事儿 · 2026-12-06 00:06</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A09VU200?scene=news-skill" target="_blank" rel="noopener">特朗普宣布了一个“突发消息”</a></div>
+                <div class="item-summary">“你们听到了突发消息”，特朗普宣布：美国常驻联合国代表华尔兹可能将调任新职 美国有线电视新闻网（CNN）等媒体报道，美国总统特朗普当地时间4日在里根国防论坛宣布了一个“突发消息”，透露美国....</div>
+                <div class="item-meta">环球时报新媒体 · 2026-12-06 00:06</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A0C6ZO00?scene=news-skill" target="_blank" rel="noopener">罕见！外交部长官、统一部长官、国情院院长、行政安全部长官同时换人</a></div>
+                <div class="item-summary">2026年12月1日，韩国国会情报委员会的执政党、在野党成员达成一致，确定将于12月11日召开新任国家情报院院长提名听证会。 此前，韩国总统李在明已正式提名执政党共同民主党资深议员、曾任卢....</div>
+                <div class="item-meta">中国新闻周刊 · 2026-12-06 00:05</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A05V9200?scene=news-skill" target="_blank" rel="noopener">茅台，主动降价了</a></div>
+                <div class="item-summary">作者｜周琦 编辑｜吕栋茅台的大单品，降价了。12月1日，i茅台上的茅台王子酒（酱香经典）（2026版）换了价签，53%vol、500ml产品零售价变为218元/瓶，比此前的258元低40元，这款产品今年4月15日才改款上架，这是其上架以来首次下调官方零售价。这是一款面向大众市场的系列酒，它的终端表现，更容易反映宴席、自饮等日常消费...</div>
+                <div class="item-meta">观察者网 · 2026-12-05 09:30</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205V05GSG00?scene=news-skill" target="_blank" rel="noopener">“到哪去了？像不见了一样……”歼-35A当着全场记者的镜头隐身消失</a></div>
+                <div class="item-summary">“到哪去了？像不见了一样……”歼-35A当着全场记者的镜头隐身消失</div>
+                <div class="item-meta">海客军事 · 2026-12-05 08:51</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A0D8ZV00?scene=news-skill" target="_blank" rel="noopener">山西险胜福建豪取4连胜：威金顿36+12 迪亚洛29+10黎伊扬23分</a></div>
+                <div class="item-summary">北京时间12月5日，CBA常规赛山西客场对阵福建，淡厚然并未进入大名单。山西在威金顿36+12与迪亚洛29+10出色表现引领下，疯狂拉锯战缠斗笑到最后，最终山西107-102战胜福建收获4连胜，福建....</div>
+                <div class="item-meta">醉卧浮生 · 2026-12-05 22:04</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A0CK9I00?scene=news-skill" target="_blank" rel="noopener">城区初中在校生5年增加超3成，全国高中2029年迎来入学高峰</a></div>
+                <div class="item-summary">近年来，人口结构变化对教育领域产生较大影响。 当前，我国人口发展出现了新特征：小学在校生规模在2023年达峰，初中阶段在2026年达峰，高中阶段将在2029年达峰，高等教育学龄人口将在2032年达峰。 从初中在校生数量来看，近年来，我国初中在校生数量中，城镇在校生占比不断提升，乡村在校生占比不断降低。 2025年，全国初...</div>
+                <div class="item-meta">第一财经 · 2026-12-05 20:33</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A0BUMK00?scene=news-skill" target="_blank" rel="noopener">“有人说我化妆技术差、衣品不好”，高市早苗长文回应高额化妆费争议</a></div>
+                <div class="item-summary">日本首相高市早苗因被曝使用政治资金支付高额化妆费，遭到日本舆论抨击。12月5日，她在社交平台发长文回应此事，称相关费用是在去年竞选自民党总裁期间产生的，自己日常及履行首相公务时的化妆费和服装费均为自费。新华社1日报道，日本总务省发布的一份报告显示，高市早苗担任代表的政治团体利用所筹政治资金，为其支付化妆...</div>
+                <div class="item-meta">观察者网 · 2026-12-05 18:48</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261205A0C8U000?scene=news-skill" target="_blank" rel="noopener">12月南北方上演“雷雪同台”，首席预报员详解</a></div>
+                <div class="item-summary">根据中央气象台预报，12月5日至8日，中东部将出现一次影响范围广、降水相态复杂、冷暖转换剧烈的天气过程。监测数据显示，12月1日至4日，全国有346个国家气象站的日最高气温打破历史同期极值或月极值，广东、海南等地气温突破30℃，但这股暖意即将告一段落。北方雨雪将进一步增强。6日至8日，随着冷空气南下，陕西、华北、...</div>
+                <div class="item-meta">北京日报客户端 · 2026-12-05 19:44</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-06 08:37</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>
