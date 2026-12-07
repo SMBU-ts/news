@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-07</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-07</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261207A03XWL00?scene=news-skill" target="_blank" rel="noopener">视频丨中国航展今日开幕！“首秀”打卡指南来了</a></div>
+                <div class="item-summary">第十六届中国航展今日开幕今年航展“首展”“首飞”密集登上万吨大驱走进运-20B的货舱……这些“第一次”值得你一个一个打卡！ 空军展区 歼-20全面升级歼-20A首展首飞本届航展上歼-20A首次参展并迎来中国航展首飞歼-20A是歼-20的升级版本座舱后部机身修形隆起优化气动更适合超音速飞行歼-20A换装国产发动机同时升级航电感知系统态势感知、制空突击能力更强飞行员直接评价：坐进去就不想下来！ ...</div>
+                <div class="item-meta">央视新闻 · 2026-12-07 06:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261207A041YJ00?scene=news-skill" target="_blank" rel="noopener">寒潮+强对流+暴雪+大雾 中央气象台四预警齐发</a></div>
+                <div class="item-summary">12月6日晚到7日，中央气象台发布四预警。 寒潮黄色预警受强冷空气影响，预计，12月6日20时至12月9日08时，我国中东部大部地区有6～10℃降温，内蒙古中部、东北地区东南部、西北地区东部、华北北部及江淮、江汉、江南大部、华南北部、贵州东部等地降温10～14℃，其中，吉林东部及江西中北部、湖南东部和中南部、贵州东部、广...</div>
+                <div class="item-meta">央视新闻 · 2026-12-07 06:28</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A093YV00?scene=news-skill" target="_blank" rel="noopener">中国航展三十年的变与不变</a></div>
+                <div class="item-summary">中新社广东珠海12月6日电 (李纯 刘梦青)第十六届中国国际航空航天博览会开幕在即，一场全球共赴的空天盛宴即将上演。今年是中国航展创办三十周年。三十载弹指一挥，中国航展什么变了？什么没变？2026年12月2日，运油-20A在珠海进行场地适应性训练。第十六届中国国际航空航天博览会将于12月7日至13日在广东珠海举办。 中新社...</div>
+                <div class="item-meta">中国新闻网 · 2026-12-06 14:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A0EDDE00?scene=news-skill" target="_blank" rel="noopener">国乒11战全胜实现混团世界杯四连冠</a></div>
+                <div class="item-summary">新华社成都12月6日电（记者陈地）6日晚，在四川成都举行的2026年国际乒联混合团体世界杯迎来最终决战。中国队在决赛中以8:1战胜劲敌日本队，以11战全胜的战绩收获四连冠。 本届混团世界杯中、日两队分处两个小组，均以九连胜晋级半决赛。之后，日本队险胜韩国队，中国队则轻松战胜德国队。 决赛首场混双比赛，中国队由蒯曼...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-06 23:04</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A0E71W00?scene=news-skill" target="_blank" rel="noopener">这片红树林，为何长在高楼大厦间？</a></div>
+                <div class="item-summary">‍‍‍‌‍‍‌一边是繁华楼宇，一边是潮起潮落的湿地，这片红树林为何扎根在城市中心？美丽中国行，走进深圳，带你感受一座城市守护生态的温度。（人民日报客户端原创新闻作品）(来源:人民日报客户端)...</div>
+                <div class="item-meta">人民日报 · 2026-12-06 22:40</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261207A04AWF00?scene=news-skill" target="_blank" rel="noopener">职工带薪错峰休假，校内外公益托管……“雪假”这样放 家长更踏实</a></div>
+                <div class="item-summary">近日，北方多地公布今年“雪假”安排。消息一出，不少家长犯了难：孩子放假了，家长还要上班，谁来照看？研学活动花费高不高？会不会挤占学习时间？“孩子一放假，家长先发愁”，成为特色假期落地绕不开的现实问题。把冰雪世界变成“育人课堂”，初衷是引导学生亲近自然、强健体魄、拓展视野。但暖心的好政策，既要有实实在...</div>
+                <div class="item-meta">新华网 · 2026-12-07 07:38</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261207A048OR00?scene=news-skill" target="_blank" rel="noopener">朝“问”健康丨靠维生素“续命”？长期猛补小心中毒</a></div>
+                <div class="item-summary">维生素是人体必需的微量有机营养素。不少人担忧自己维生素摄入量不足，把每天补充维生素当成固定习惯。不过您知道吗？长期超量服用维生素补充剂，可能会导致中毒，严重的甚至危及生命。医生建议，日常补充维生素要遵循中国居民膳食营养素参考摄入量。以维生素D为例，11岁以上人群每日可耐受最高摄入量为2000国际单位，而日...</div>
+                <div class="item-meta">央视新闻 · 2026-12-07 07:25</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261207A046WU00?scene=news-skill" target="_blank" rel="noopener">视频丨对准市场需求 两款国产民机新品将在中国航展首发</a></div>
+                <div class="item-summary">第十六届中国航展今天起至13日在广东珠海举办。本届航展上，将迎来两款国产民用飞机新品的首发。其中一款瞄准快递物流，一款瞄准海上搜救，都是根据日常生活和市场需求来造的飞机，它们到底有什么奥秘？一起先睹为快。负责人告诉记者，重明100大型货运无人机瞄准快递“次日达”“当日达”的时效需求，具备短距起降能力。在...</div>
+                <div class="item-meta">央视新闻 · 2026-12-07 07:09</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261207A047IM00?scene=news-skill" target="_blank" rel="noopener">大雪至 寒冬始！养生牢记“藏、暖、补”</a></div>
+                <div class="item-summary">大雪至，寒冬始12月7日，迎来大雪节气标志着仲冬时节的开始此时节，我国北方大部分地区最低气温会降至零摄氏度以下大雪时节如何科学养生大雪养生牢记3个字“藏”“暖”“补”1“藏”冬季是“收藏”的季节，要注意养精蓄锐，为春天积攒能量。大雪节气，做好这几点藏身体：尽量减少户外活动，避免消耗过多阳气，同时做到早睡晚起，最好晚上10点左右入睡。一方面，充足的睡眠有利于阳气潜藏；另一方面，晚上10点左右入...</div>
+                <div class="item-meta">红星新闻 · 2026-12-07 07:15</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A06PJM00?scene=news-skill" target="_blank" rel="noopener">吃柚子能减肥？</a></div>
+                <div class="item-summary">谣言举报点击底部“阅读原文”进入举报入口点亮“推荐”一起涨知识！...</div>
+                <div class="item-meta">科学辟谣 · 2026-12-06 10:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261207A036E100?scene=news-skill" target="_blank" rel="noopener">辽宁阜新、河北唐山、山西闻喜、湖南零陵连夜成立联合调查组</a></div>
+                <div class="item-summary">12月6日，总台《财经调查》栏目曝光了钢渣、脱硫灰这类工业固废，被一些无良商家违规售卖、无序流转。部分工业固废未经合规处置，还被擅自当作建材原料流入了基建工程当中。节目播出后，相关各地高度重视，第一时间组织有关部门成立联合调查组，对工业固废违规流转等问题开展调查核查，推进整改整治。辽宁阜新市第一时间成...</div>
+                <div class="item-meta">大河报 · 2026-12-07 07:07</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261207A0454F00?scene=news-skill" target="_blank" rel="noopener">内塔尼亚胡即将下台！埃森科特宣布已成功组阁</a></div>
+                <div class="item-summary">当地时间12月6日晚间，以色列正直党领导人埃森科特在与总统赫尔佐格的通话中宣布已成功组建政府，并决定将新一届政府提交议会批准。此举将意味着该国标志性右翼政治人物内塔尼亚胡被赶下总理的位置。今年77岁的内塔尼亚胡已累计执政近20年，是以色列建国以来主导军事冲突最多的总理。据央视新闻报道，议会须在通报后7天内就...</div>
+                <div class="item-meta">界面新闻 · 2026-12-07 06:58</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A0EML000?scene=news-skill" target="_blank" rel="noopener">证监会重拳出击，释放大信号</a></div>
+                <div class="item-summary">记者丨崔文静编辑丨包芳鸣,江佩霞,张程12月6日，证监会发布《中国证监会有关部门负责人就公司治理专项行动进展情况答记者问》。 11月27日，国务院常务会议强调，要通过深化改革增强资本市场高质量发展的内生动力，依法强化资本市场全链条监管。数据显示，各项重点任务取得积极进展：截至11月底，沪深北交易所已有495家原董...</div>
+                <div class="item-meta">21世纪经济报道 · 2026-12-07 07:54</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A0AYNX00?scene=news-skill" target="_blank" rel="noopener">不看BBC也得交钱？英国民众炸锅，有人怒斥BBC是“寄生虫”和“吸血鬼”</a></div>
+                <div class="item-summary">“我订阅的是奈飞，凭什么给英国广播公司（BBC）交钱？”这是英国不少流媒体付费用户的共同疑问。为缓解BBC面临的资金压力，英国政府正考虑调整公共广播电视牌照费制度，将奈飞、Disney+等流媒体订阅....</div>
+                <div class="item-meta">环球时报新媒体 · 2026-12-07 00:56</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A0CP3Z00?scene=news-skill" target="_blank" rel="noopener">美国FBI与泰国警方联合打击缅甸电诈：直接切断40个诈骗中心互联网、电话线路，冻结约2.31亿泰铢数字货币，逮捕50人</a></div>
+                <div class="item-summary">据缅甸媒体报道，为打击跨境网络诈骗，泰国警方与美国联邦调查局（FBI）、Meta以及国际合作伙伴组织在12月2日至4日展开联合行动，切断了缅甸境内40个诈骗中心非法接入的互联网和电话线路。泰方表示，此次合作重点关注四大目标，包括共享有关诈骗中心和业务迁移的情报，瓦解犯罪网络的互联网基础设施，促进政府与私营部门在搜查、资产扣押控制和网络切断方面的合作并制定长期合作框架等。泰方还打击了向边境另一...</div>
+                <div class="item-meta">红星新闻 · 2026-12-06 23:04</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A0C0CC00?scene=news-skill" target="_blank" rel="noopener">新央企发布严正声明，并向有关部门举报</a></div>
+                <div class="item-summary">国家数据集团有限公司12月6日发布严正声明：近期，国家数据集团有限公司（以下简称“国家数据集团”）接到多名群众反映，有不法分子假冒国家数据集团名义开发App、网页等，谎称向国家数据集团移交数据领域业务，或宣称可通过相关App、网页签到领取积分，兑换礼品。为维护社会公众合法权益和我司声誉，现声明如下：一、国家...</div>
+                <div class="item-meta">政事儿 · 2026-12-07 00:54</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A0C5PD00?scene=news-skill" target="_blank" rel="noopener">伊朗：特种部队、装甲部队、空降部队及机动部队已被部署至各边境地区，地面部队在所有边境沿线均处于全面战备状态</a></div>
+                <div class="item-summary">伊朗军队地面部队司令贾汉沙希今天（12月6日）表示，地面部队在伊朗所有边境沿线均处于全面战备状态。他强调，特种部队、装甲部队、空降部队及机动部队已被部署至各边境地区，通过持续监测局势动态并保持作战就绪状态，伊朗军队地面部队正致力于捍卫国家安全，同时抵御任何针对国家领土完整的威胁。来源：CCTV国际时讯</div>
+                <div class="item-meta">红星新闻 · 2026-12-07 00:54</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A0C9FQ00?scene=news-skill" target="_blank" rel="noopener">4台豪车出租后突然失联，西安警方：车辆曾被迅速拆分处置，藏匿国内3省，7名犯罪嫌疑人已被刑拘</a></div>
+                <div class="item-summary">正常签订租赁合同、足额支付首期租金、顺利提取车辆，看似一笔常规的汽车租赁交易，背后却暗藏骗局。短短二十余天，4台总价值300余万元的高端豪车GPS信号莫名集体中断，承租人一句 “车辆已抵押”后便彻底失联。近日，西安市公安局新城分局经侦大队成功侦破一起“以租代骗”系列诈骗案，民警跨省奔波 3500余公里、辗转三省追赃挽损，成功抓获7名犯罪嫌疑人，将4台涉案豪车全部追回并返还受害企业。豪车集体失...</div>
+                <div class="item-meta">红星新闻 · 2026-12-06 19:11</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A09G6900?scene=news-skill" target="_blank" rel="noopener">泽连斯基：特朗普邀请普京参加迈阿密G20峰会，但普京不去，我愿意去，可他们却没有邀请我</a></div>
+                <div class="item-summary">近日，泽连斯基接受美国媒体NEWSMAX采访。主持人问泽连斯基：“你提到了G20和俄罗斯总统普京。俄罗斯是G20成员，他本月收到了特朗普的正式邀请，邀请他前往迈阿密参会，你收到正式邀请了吗？”泽连斯基回答：“没有，我没有收到。”主持人问：“我想如果你被邀请了，我们听说你会去的。”泽连斯基不假思索：“是的，我当然...</div>
+                <div class="item-meta">大河报 · 2026-12-06 19:58</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261206A0BWS500?scene=news-skill" target="_blank" rel="noopener">俄首都再遭大规模无人机袭击</a></div>
+                <div class="item-summary">俄罗斯首都莫斯科市市长索比亚宁12月6日在社交媒体上说，当地时间5日14时至6日8时30分，484架无人机飞往莫斯科地区，其中大部分在远距离被摧毁，91架无人机在靠近莫斯科市时被拦截。俄罗斯国防部6日通报说，过去一夜，俄防空部队在别尔哥罗德州、布良斯克州、图拉州、库尔斯克州、梁赞州、莫斯科地区等地拦截并摧毁417架乌...</div>
+                <div class="item-meta">界面新闻 · 2026-12-06 18:28</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-07 08:43</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>

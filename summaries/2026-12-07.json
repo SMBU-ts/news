@@ -1,0 +1,9 @@
+{
+  "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/": "克雷数学研究所 12 月 6 日回应 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明，称其是「具有巨大历史意义的时刻」，但仅靠机器验证不足以拿到 100 万美元千禧年大奖：数学家还须真正理解证明，并获学界广泛接受。研究所承认千禧年奖规则制定时计算机能力远不如今天，仍坚持原有原则，称理解过程或很艰辛，但「不慌不忙的审阅」本身有价值。",
+  "https://www.ithome.com/1/037/798.htm": "路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制：从业者须持政府核发的安全许可，商用 AI 用户搜寻加密漏洞的能力将受限，重大破解发现须先交 NSA 审阅。谷歌已于 11 月实质叫停相关工作，Anthropic 自 10 月起搁置。OpenAI 与 Anthropic 6 日发表联合声明，称延缓合规研究并不能阻止对手取得同类发现。",
+  "https://x.com/ClementDelangue/status/2129624519023469036": "Hugging Face CEO Clément Delangue 转发其 12 月 6 日 CBS《Face the Nation》采访视频，称访谈太短、没能聊到开源 AI 等话题。他把 OpenAI 与 Anthropic 的密码学警报称为「相当危险、有点吓人」，认为风险过度集中于两家前沿实验室，呼吁提高透明度，并称仍信任正以 130 亿美元收购 Hugging Face 的英伟达。",
+  "https://x.com/fchollet/status/2129285542634570186": "François Chollet 转引 Anthropic 与 OpenAI 的联合声明，称 ECC 已被削弱，256 bit 及以下强度应视为不安全。按流传参数推算，新方法把 N 位椭圆曲线强度从 N/2 位压到 N/3 位，P-256 由 128 位降至约 85 位；RSA 未受影响。Chrome 与 Edge 已宣布 2027 年 3 月起不再信任 P-256 证书机构。",
+  "https://x.com/mustafasuleyman/status/2129628585657094295": "YouTube CEO Neal Mohan 宣布，平台正逐步把「完全由 AI 生成」的曲目排除在音乐订阅分成之外，让收益真正流向真人创作者；同时向参与的艺人及其代表推出歌声相似性检测工具，可查找并申请移除模仿本人嗓音的 AI 歌曲，并在推荐中优先人类音乐、减少低质 AI 曲目。全 AI 曲目仍可留在平台，广告分成规则暂未涉及。Mustafa Suleyman 转发了该公告。",
+  "https://x.com/adocomplete/status/2129653467438624817": "Anthropic 开发者关系员工 Ado Kukic 实测 Claude Code 的 /goal 命令：其底层是会话级 Stop hook，主模型准备收尾时，运行时会先把目标条件与截至当下的对话记录交给一个快速小模型（默认 Haiku）评判；未达标就不许停，并把继续下一轮的理由写回上下文。相比在提示词里写一句「一直做到完成为止」，这种外部判定更难被主模型自行「收工」绕过。",
+  "https://x.com/adocomplete/status/2129365260142551501": "Anthropic 在 Advent of Claude 2026 第 5 天演示：HTML Artifact 可通过内置的 window.claude.complete() 直接调用 Claude，无需 API key，也无需托管。用户只要说想要一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整。演示强调分工：库存、分数、回合写在页面代码里，对白交给 Claude，并把分工写进提示词。"
+}

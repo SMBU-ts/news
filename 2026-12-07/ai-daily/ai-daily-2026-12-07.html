@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI HOT 日报 · 2026-12-07</title>
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --ink:#0f172a; --muted:#64748b;
+    --line:#e7e9f0; --brand:#6366f1;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",
+      system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6;
+  }
+  a { color:inherit; text-decoration:none; }
+
+  /* Hero */
+  .hero {
+    background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 45%,#ec4899 100%);
+    color:#fff; padding:46px 24px 40px;
+  }
+  .hero-inner { max-width:1080px; margin:0 auto; }
+  .kicker {
+    font-size:13px; letter-spacing:2px; opacity:.85; text-transform:uppercase;
+    font-weight:600;
+  }
+  .hero h1 {
+    margin:6px 0 4px; font-size:clamp(28px,5vw,42px); font-weight:800; line-height:1.2;
+  }
+  .hero .sub { opacity:.92; font-size:15px; }
+  .stats { display:flex; flex-wrap:wrap; gap:14px; margin-top:24px; }
+  .stat {
+    background:rgba(255,255,255,.15); backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.25); border-radius:14px;
+    padding:14px 18px; min-width:120px;
+  }
+  .stat .n { font-size:30px; font-weight:800; line-height:1; }
+  .stat .l { font-size:12.5px; opacity:.9; margin-top:6px; }
+  .pills { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .pill {
+    display:inline-flex; align-items:center; gap:8px;
+    background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:7px 14px; font-size:13.5px; font-weight:600;
+  }
+  .pill i { width:9px; height:9px; border-radius:50%; display:inline-block; }
+
+  .fallback {
+    max-width:1080px; margin:14px auto 0; background:#fef3c7; color:#92400e;
+    border:1px solid #fde68a; border-radius:10px; padding:10px 14px; font-size:13.5px;
+  }
+
+  /* Nav */
+  nav {
+    position:sticky; top:0; z-index:20; background:rgba(246,247,251,.92);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+    padding:10px 16px;
+  }
+  nav .nav-inner { max-width:1080px; margin:0 auto; display:flex; flex-wrap:wrap; gap:8px; }
+  .nav-link {
+    display:inline-flex; align-items:center; gap:7px; font-size:13.5px; font-weight:600;
+    color:var(--ink); background:var(--card); border:1px solid var(--line);
+    border-radius:999px; padding:7px 13px; transition:.15s;
+  }
+  .nav-link:hover { border-color:var(--c); color:var(--c); }
+  .nav-count {
+    background:var(--c); color:#fff; font-size:11.5px; font-weight:700;
+    border-radius:999px; padding:1px 8px;
+  }
+
+  /* Body */
+  main { max-width:1080px; margin:0 auto; padding:28px 16px 60px; }
+  .section { margin-bottom:38px; scroll-margin-top:64px; }
+  .section-title {
+    display:flex; align-items:center; gap:10px; font-size:20px; font-weight:800;
+    margin:0 0 16px; padding-bottom:10px; border-bottom:2px solid var(--line);
+  }
+  .section-title .dot { width:12px; height:12px; border-radius:4px; }
+  .section-count {
+    margin-left:auto; font-size:14px; font-weight:700; color:var(--muted);
+    background:#eef0f6; border-radius:999px; padding:2px 12px;
+  }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:18px; display:flex; flex-direction:column; gap:10px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04); transition:.18s;
+    border-top:3px solid var(--c);
+  }
+  .card:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(15,23,42,.10); }
+  .card-top { display:flex; align-items:center; gap:10px; }
+  .num {
+    color:#fff; font-weight:800; font-size:14px; min-width:26px; height:26px;
+    border-radius:8px; display:inline-flex; align-items:center; justify-content:center; padding:0 6px;
+  }
+  .chip {
+    font-size:12px; font-weight:600; color:var(--c); background:color-mix(in srgb,var(--c) 12%,#fff);
+    border:1px solid color-mix(in srgb,var(--c) 30%,#fff);
+    border-radius:999px; padding:3px 10px; overflow:hidden; text-overflow:ellipsis;
+    white-space:nowrap; max-width:100%;
+  }
+  .card-title { margin:0; font-size:16.5px; font-weight:700; line-height:1.4; }
+  .card-title a:hover { color:var(--c); text-decoration:underline; }
+  .card-sum { margin:0; color:var(--muted); font-size:14px; flex:1; }
+  .read {
+    align-self:flex-start; font-size:13.5px; font-weight:700; color:var(--c);
+    border:1px solid color-mix(in srgb,var(--c) 35%,#fff); border-radius:10px;
+    padding:6px 12px; transition:.15s;
+  }
+  .read:hover { background:var(--c); color:#fff; }
+  .card-actions { display:flex; gap:8px; flex-wrap:wrap; align-self:flex-start; margin-top:2px; }
+  .summary-btn { font-family:inherit; line-height:inherit; background:transparent; cursor:pointer; margin:0; appearance:none; -webkit-appearance:none; }
+  .summary-btn:focus-visible { outline:2px solid var(--c); outline-offset:2px; }
+  .summary { margin-top:10px; padding:12px 14px; background:#f8fafc;
+      border-left:3px solid var(--c); border-radius:0 10px 10px 0;
+      font-size:13.5px; color:var(--ink); line-height:1.7; }
+  .empty {
+    background:var(--card); border:1px dashed var(--line); border-radius:16px;
+    padding:28px; text-align:center; color:var(--muted); font-size:14px;
+  }
+  /* 「安静日」：上游日报 sections 为空时展示 lead 概览 */
+  .quiet {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:34px 30px; text-align:center;
+  }
+  .quiet-title { font-size:20px; margin:0 0 12px; color:var(--ink); }
+  .quiet-body { font-size:14.5px; color:var(--ink); line-height:1.85; margin:0 0 10px; }
+  .quiet-meta { font-size:13px; color:var(--muted); margin:0; }
+
+  /* Footer */
+  footer {
+    max-width:1080px; margin:0 auto; padding:22px 16px 50px; color:var(--muted);
+    font-size:13px; border-top:1px solid var(--line); text-align:center;
+  }
+  footer a { color:var(--brand); font-weight:600; }
+  @media (max-width:560px) {
+    .stat { min-width:calc(50% - 7px); }
+    .grid { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="kicker">AI HOT 日报</div>
+      <h1>2026 年 12 月 7 日 · 星期一</h1>
+      <div class="sub">共 7 条 · 生成于 北京时间 2026 年 12 月 07 日 08:00 · 数据覆盖 2026-12-06 ~ 2026-12-07</div>
+      <div class="stats">
+        <div class="stat"><div class="n">7</div><div class="l">今日总条数</div></div><div class="stat"><div class="n">5</div><div class="l">固定版块</div></div><div class="stat"><div class="n">0</div><div class="l">模型发布/更新</div></div><div class="stat"><div class="n">0</div><div class="l">产品发布/更新</div></div><div class="stat"><div class="n">5</div><div class="l">行业动态</div></div><div class="stat"><div class="n">0</div><div class="l">论文研究</div></div><div class="stat"><div class="n">2</div><div class="l">技巧与观点</div></div>
+      </div>
+      <div class="pills">
+        <span class="pill" style="--c:#3b82f6"><i style="background:#3b82f6"></i>模型发布/更新 · 0</span><span class="pill" style="--c:#10b981"><i style="background:#10b981"></i>产品发布/更新 · 0</span><span class="pill" style="--c:#f59e0b"><i style="background:#f59e0b"></i>行业动态 · 5</span><span class="pill" style="--c:#8b5cf6"><i style="background:#8b5cf6"></i>论文研究 · 0</span><span class="pill" style="--c:#ec4899"><i style="background:#ec4899"></i>技巧与观点 · 2</span>
+      </div>
+    </div>
+  </header>
+  
+  <nav>
+    <div class="nav-inner"><a class="nav-link" href="#sec-0" style="--c:#3b82f6">模型发布/更新<span class="nav-count">0</span></a><a class="nav-link" href="#sec-1" style="--c:#10b981">产品发布/更新<span class="nav-count">0</span></a><a class="nav-link" href="#sec-2" style="--c:#f59e0b">行业动态<span class="nav-count">5</span></a><a class="nav-link" href="#sec-3" style="--c:#8b5cf6">论文研究<span class="nav-count">0</span></a><a class="nav-link" href="#sec-4" style="--c:#ec4899">技巧与观点<span class="nav-count">2</span></a></div>
+  </nav>
+  <main>
+    <section id="sec-0" class="section">
+      <h2 class="section-title" style="--c:#3b82f6">
+        <span class="dot" style="background:#3b82f6"></span>模型发布/更新
+        <span class="section-count">0</span>
+      </h2>
+      <div class="empty">本版块今日暂无条目</div>
+    </section>
+    <section id="sec-1" class="section">
+      <h2 class="section-title" style="--c:#10b981">
+        <span class="dot" style="background:#10b981"></span>产品发布/更新
+        <span class="section-count">0</span>
+      </h2>
+      <div class="empty">本版块今日暂无条目</div>
+    </section>
+    <section id="sec-2" class="section">
+      <h2 class="section-title" style="--c:#f59e0b">
+        <span class="dot" style="background:#f59e0b"></span>行业动态
+        <span class="section-count">5</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">1</span>
+            <span class="chip" style="--c:#f59e0b">The Decoder：AI News（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/" target="_blank" rel="noopener noreferrer">Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金</a>
+          </h3>
+          <p class="card-sum">Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历…</p>
+          <div class="card-actions">
+            <a class="read" href="https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-1" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-1" hidden>克雷数学研究所 12 月 6 日回应 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明，称其是「具有巨大历史意义的时刻」，但仅靠机器验证不足以拿到 100 万美元千禧年大奖：数学家还须真正理解证明，并获学界广泛接受。研究所承认千禧年奖规则制定时计算机能力远不如今天，仍坚持原有原则，称理解过程或很艰辛，但「不慌不忙的审阅」本身有价值。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">2</span>
+            <span class="chip" style="--c:#f59e0b">IT之家·人工智能</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.ithome.com/1/037/798.htm" target="_blank" rel="noopener noreferrer">消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究</a>
+          </h3>
+          <p class="card-sum">据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全…</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.ithome.com/1/037/798.htm" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-2" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-2" hidden>路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制：从业者须持政府核发的安全许可，商用 AI 用户搜寻加密漏洞的能力将受限，重大破解发现须先交 NSA 审阅。谷歌已于 11 月实质叫停相关工作，Anthropic 自 10 月起搁置。OpenAI 与 Anthropic 6 日发表联合声明，称延缓合规研究并不能阻止对手取得同类发现。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">3</span>
+            <span class="chip" style="--c:#f59e0b">X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/ClementDelangue/status/2129624519023469036" target="_blank" rel="noopener noreferrer">Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频</a>
+          </h3>
+          <p class="card-sum">Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/ClementDelangue/status/2129624519023469036" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-3" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-3" hidden>Hugging Face CEO Clément Delangue 转发其 12 月 6 日 CBS《Face the Nation》采访视频，称访谈太短、没能聊到开源 AI 等话题。他把 OpenAI 与 Anthropic 的密码学警报称为「相当危险、有点吓人」，认为风险过度集中于两家前沿实验室，呼吁提高透明度，并称仍信任正以 130 亿美元收购 Hugging Face 的英伟达。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">4</span>
+            <span class="chip" style="--c:#f59e0b">X：Francois Chollet (@fchollet)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/fchollet/status/2129285542634570186" target="_blank" rel="noopener noreferrer">François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全</a>
+          </h3>
+          <p class="card-sum">François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/fchollet/status/2129285542634570186" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-4" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-4" hidden>François Chollet 转引 Anthropic 与 OpenAI 的联合声明，称 ECC 已被削弱，256 bit 及以下强度应视为不安全。按流传参数推算，新方法把 N 位椭圆曲线强度从 N/2 位压到 N/3 位，P-256 由 128 位降至约 85 位；RSA 未受影响。Chrome 与 Edge 已宣布 2027 年 3 月起不再信任 P-256 证书机构。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">5</span>
+            <span class="chip" style="--c:#f59e0b">X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/mustafasuleyman/status/2129628585657094295" target="_blank" rel="noopener noreferrer">YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成</a>
+          </h3>
+          <p class="card-sum">Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/mustafasuleyman/status/2129628585657094295" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-5" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-5" hidden>YouTube CEO Neal Mohan 宣布，平台正逐步把「完全由 AI 生成」的曲目排除在音乐订阅分成之外，让收益真正流向真人创作者；同时向参与的艺人及其代表推出歌声相似性检测工具，可查找并申请移除模仿本人嗓音的 AI 歌曲，并在推荐中优先人类音乐、减少低质 AI 曲目。全 AI 曲目仍可留在平台，广告分成规则暂未涉及。Mustafa Suleyman 转发了该公告。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-3" class="section">
+      <h2 class="section-title" style="--c:#8b5cf6">
+        <span class="dot" style="background:#8b5cf6"></span>论文研究
+        <span class="section-count">0</span>
+      </h2>
+      <div class="empty">本版块今日暂无条目</div>
+    </section>
+    <section id="sec-4" class="section">
+      <h2 class="section-title" style="--c:#ec4899">
+        <span class="dot" style="background:#ec4899"></span>技巧与观点
+        <span class="section-count">2</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">6</span>
+            <span class="chip" style="--c:#ec4899">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/adocomplete/status/2129653467438624817" target="_blank" rel="noopener noreferrer">Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成</a>
+          </h3>
+          <p class="card-sum">Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/adocomplete/status/2129653467438624817" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-6" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-6" hidden>Anthropic 开发者关系员工 Ado Kukic 实测 Claude Code 的 /goal 命令：其底层是会话级 Stop hook，主模型准备收尾时，运行时会先把目标条件与截至当下的对话记录交给一个快速小模型（默认 Haiku）评判；未达标就不许停，并把继续下一轮的理由写回上下文。相比在提示词里写一句「一直做到完成为止」，这种外部判定更难被主模型自行「收工」绕过。</div>
+        </article>
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">7</span>
+            <span class="chip" style="--c:#ec4899">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/adocomplete/status/2129365260142551501" target="_blank" rel="noopener noreferrer">Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude</a>
+          </h3>
+          <p class="card-sum">Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/adocomplete/status/2129365260142551501" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-7" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-7" hidden>Anthropic 在 Advent of Claude 2026 第 5 天演示：HTML Artifact 可通过内置的 window.claude.complete() 直接调用 Claude，无需 API key，也无需托管。用户只要说想要一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整。演示强调分工：库存、分数、回合写在页面代码里，对白交给 Claude，并把分工写进提示词。</div>
+        </article>
+        </div>
+    </section>
+  </main>
+  <footer>
+    本日报共 <strong>7</strong> 条 · 数据来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener noreferrer">aihot.virxact.com</a>
+    
+  </footer>
+  <script>
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.summary-btn'); if(!b) return;
+    var el = document.getElementById(b.getAttribute('data-target')); if(!el) return;
+    var open = el.hasAttribute('hidden');
+    if(open){ el.removeAttribute('hidden'); } else { el.setAttribute('hidden',''); }
+    b.setAttribute('aria-expanded', String(open));
+  });
+  </script>
+</body>
+</html>
