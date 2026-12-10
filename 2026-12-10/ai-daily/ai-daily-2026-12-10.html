@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI HOT 日报 · 2026-12-10</title>
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --ink:#0f172a; --muted:#64748b;
+    --line:#e7e9f0; --brand:#6366f1;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",
+      system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6;
+  }
+  a { color:inherit; text-decoration:none; }
+
+  /* Hero */
+  .hero {
+    background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 45%,#ec4899 100%);
+    color:#fff; padding:46px 24px 40px;
+  }
+  .hero-inner { max-width:1080px; margin:0 auto; }
+  .kicker {
+    font-size:13px; letter-spacing:2px; opacity:.85; text-transform:uppercase;
+    font-weight:600;
+  }
+  .hero h1 {
+    margin:6px 0 4px; font-size:clamp(28px,5vw,42px); font-weight:800; line-height:1.2;
+  }
+  .hero .sub { opacity:.92; font-size:15px; }
+  .stats { display:flex; flex-wrap:wrap; gap:14px; margin-top:24px; }
+  .stat {
+    background:rgba(255,255,255,.15); backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.25); border-radius:14px;
+    padding:14px 18px; min-width:120px;
+  }
+  .stat .n { font-size:30px; font-weight:800; line-height:1; }
+  .stat .l { font-size:12.5px; opacity:.9; margin-top:6px; }
+  .pills { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .pill {
+    display:inline-flex; align-items:center; gap:8px;
+    background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:7px 14px; font-size:13.5px; font-weight:600;
+  }
+  .pill i { width:9px; height:9px; border-radius:50%; display:inline-block; }
+
+  .fallback {
+    max-width:1080px; margin:14px auto 0; background:#fef3c7; color:#92400e;
+    border:1px solid #fde68a; border-radius:10px; padding:10px 14px; font-size:13.5px;
+  }
+
+  /* Nav */
+  nav {
+    position:sticky; top:0; z-index:20; background:rgba(246,247,251,.92);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+    padding:10px 16px;
+  }
+  nav .nav-inner { max-width:1080px; margin:0 auto; display:flex; flex-wrap:wrap; gap:8px; }
+  .nav-link {
+    display:inline-flex; align-items:center; gap:7px; font-size:13.5px; font-weight:600;
+    color:var(--ink); background:var(--card); border:1px solid var(--line);
+    border-radius:999px; padding:7px 13px; transition:.15s;
+  }
+  .nav-link:hover { border-color:var(--c); color:var(--c); }
+  .nav-count {
+    background:var(--c); color:#fff; font-size:11.5px; font-weight:700;
+    border-radius:999px; padding:1px 8px;
+  }
+
+  /* Body */
+  main { max-width:1080px; margin:0 auto; padding:28px 16px 60px; }
+  .section { margin-bottom:38px; scroll-margin-top:64px; }
+  .section-title {
+    display:flex; align-items:center; gap:10px; font-size:20px; font-weight:800;
+    margin:0 0 16px; padding-bottom:10px; border-bottom:2px solid var(--line);
+  }
+  .section-title .dot { width:12px; height:12px; border-radius:4px; }
+  .section-count {
+    margin-left:auto; font-size:14px; font-weight:700; color:var(--muted);
+    background:#eef0f6; border-radius:999px; padding:2px 12px;
+  }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:18px; display:flex; flex-direction:column; gap:10px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04); transition:.18s;
+    border-top:3px solid var(--c);
+  }
+  .card:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(15,23,42,.10); }
+  .card-top { display:flex; align-items:center; gap:10px; }
+  .num {
+    color:#fff; font-weight:800; font-size:14px; min-width:26px; height:26px;
+    border-radius:8px; display:inline-flex; align-items:center; justify-content:center; padding:0 6px;
+  }
+  .chip {
+    font-size:12px; font-weight:600; color:var(--c); background:color-mix(in srgb,var(--c) 12%,#fff);
+    border:1px solid color-mix(in srgb,var(--c) 30%,#fff);
+    border-radius:999px; padding:3px 10px; overflow:hidden; text-overflow:ellipsis;
+    white-space:nowrap; max-width:100%;
+  }
+  .card-title { margin:0; font-size:16.5px; font-weight:700; line-height:1.4; }
+  .card-title a:hover { color:var(--c); text-decoration:underline; }
+  .card-sum { margin:0; color:var(--muted); font-size:14px; flex:1; }
+  .read {
+    align-self:flex-start; font-size:13.5px; font-weight:700; color:var(--c);
+    border:1px solid color-mix(in srgb,var(--c) 35%,#fff); border-radius:10px;
+    padding:6px 12px; transition:.15s;
+  }
+  .read:hover { background:var(--c); color:#fff; }
+  .card-actions { display:flex; gap:8px; flex-wrap:wrap; align-self:flex-start; margin-top:2px; }
+  .summary-btn { font-family:inherit; line-height:inherit; background:transparent; cursor:pointer; margin:0; appearance:none; -webkit-appearance:none; }
+  .summary-btn:focus-visible { outline:2px solid var(--c); outline-offset:2px; }
+  .summary { margin-top:10px; padding:12px 14px; background:#f8fafc;
+      border-left:3px solid var(--c); border-radius:0 10px 10px 0;
+      font-size:13.5px; color:var(--ink); line-height:1.7; }
+  .empty {
+    background:var(--card); border:1px dashed var(--line); border-radius:16px;
+    padding:28px; text-align:center; color:var(--muted); font-size:14px;
+  }
+  /* 「安静日」：上游日报 sections 为空时展示 lead 概览 */
+  .quiet {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:34px 30px; text-align:center;
+  }
+  .quiet-title { font-size:20px; margin:0 0 12px; color:var(--ink); }
+  .quiet-body { font-size:14.5px; color:var(--ink); line-height:1.85; margin:0 0 10px; }
+  .quiet-meta { font-size:13px; color:var(--muted); margin:0; }
+
+  /* Footer */
+  footer {
+    max-width:1080px; margin:0 auto; padding:22px 16px 50px; color:var(--muted);
+    font-size:13px; border-top:1px solid var(--line); text-align:center;
+  }
+  footer a { color:var(--brand); font-weight:600; }
+  @media (max-width:560px) {
+    .stat { min-width:calc(50% - 7px); }
+    .grid { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="kicker">AI HOT 日报</div>
+      <h1>2026 年 12 月 10 日 · 星期四</h1>
+      <div class="sub">共 12 条 · 生成于 北京时间 2026 年 12 月 10 日 08:00 · 数据覆盖 2026-12-09 ~ 2026-12-10</div>
+      <div class="stats">
+        <div class="stat"><div class="n">12</div><div class="l">今日总条数</div></div><div class="stat"><div class="n">5</div><div class="l">固定版块</div></div><div class="stat"><div class="n">2</div><div class="l">模型发布/更新</div></div><div class="stat"><div class="n">4</div><div class="l">产品发布/更新</div></div><div class="stat"><div class="n">2</div><div class="l">行业动态</div></div><div class="stat"><div class="n">1</div><div class="l">论文研究</div></div><div class="stat"><div class="n">3</div><div class="l">技巧与观点</div></div>
+      </div>
+      <div class="pills">
+        <span class="pill" style="--c:#3b82f6"><i style="background:#3b82f6"></i>模型发布/更新 · 2</span><span class="pill" style="--c:#10b981"><i style="background:#10b981"></i>产品发布/更新 · 4</span><span class="pill" style="--c:#f59e0b"><i style="background:#f59e0b"></i>行业动态 · 2</span><span class="pill" style="--c:#8b5cf6"><i style="background:#8b5cf6"></i>论文研究 · 1</span><span class="pill" style="--c:#ec4899"><i style="background:#ec4899"></i>技巧与观点 · 3</span>
+      </div>
+    </div>
+  </header>
+  
+  <nav>
+    <div class="nav-inner"><a class="nav-link" href="#sec-0" style="--c:#3b82f6">模型发布/更新<span class="nav-count">2</span></a><a class="nav-link" href="#sec-1" style="--c:#10b981">产品发布/更新<span class="nav-count">4</span></a><a class="nav-link" href="#sec-2" style="--c:#f59e0b">行业动态<span class="nav-count">2</span></a><a class="nav-link" href="#sec-3" style="--c:#8b5cf6">论文研究<span class="nav-count">1</span></a><a class="nav-link" href="#sec-4" style="--c:#ec4899">技巧与观点<span class="nav-count">3</span></a></div>
+  </nav>
+  <main>
+    <section id="sec-0" class="section">
+      <h2 class="section-title" style="--c:#3b82f6">
+        <span class="dot" style="background:#3b82f6"></span>模型发布/更新
+        <span class="section-count">2</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">1</span>
+            <span class="chip" style="--c:#3b82f6">X：Midjourney (@midjourney)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/midjourney/status/2130759354194518145" target="_blank" rel="noopener noreferrer">Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode</a>
+          </h3>
+          <p class="card-sum">Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/midjourney/status/2130759354194518145" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-1" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-1" hidden>Midjourney 发布 V9 图像模型，图像细节、提示词理解与文字渲染均有升级。新增输入提示词时的实时预览、4K 放大工具、全新编辑模型与 thinking mode；后者 10 月起测试，可自查物体错误、布局偏差、人体结构与文字错误后重绘。文字渲染可生成段落级文本与简单示意图，网页端界面重做，用户仍可切回 V8.2。</div>
+        </article>
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">2</span>
+            <span class="chip" style="--c:#3b82f6">Black Forest Labs：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://bfl.ai/blog/flux-3-1-video" target="_blank" rel="noopener noreferrer">Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型</a>
+          </h3>
+          <p class="card-sum">Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声…</p>
+          <div class="card-actions">
+            <a class="read" href="https://bfl.ai/blog/flux-3-1-video" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-2" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-2" hidden>Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段与音频，生成带声音的视频，并保持人物脸部与产品细节跨镜头一致。在 Design Arena 两个参考图生视频榜单位列第一，生成一段 5 秒 720p 视频约 28.1 秒，比平均模型快 2.4 倍以上。支持虚拟试穿、角色替换与分镜预演，企业可授权权重并用自有数据微调。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-1" class="section">
+      <h2 class="section-title" style="--c:#10b981">
+        <span class="dot" style="background:#10b981"></span>产品发布/更新
+        <span class="section-count">4</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">3</span>
+            <span class="chip" style="--c:#10b981">X：Sundar Pichai (@sundarpichai)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/sundarpichai/status/2130707563381694577" target="_blank" rel="noopener noreferrer">Google 宣布 Gemini agent for business 今日起全球推出</a>
+          </h3>
+          <p class="card-sum">Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/sundarpichai/status/2130707563381694577" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-3" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-3" hidden>Google 宣布 Gemini agent for business 今日起全球分阶段推送。该通用智能体可回答问题、生图并编写运行代码，可在网页、移动端、CLI 与 Workspace 调用，并打通 Microsoft 365 与 Slack。同步预览个人与团队两种 minis。基于 Gemini 4 Neon 打造，管理员今日可选 Claude Opus 5.5，OpenAI 模型下周进预览。</div>
+        </article>
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">4</span>
+            <span class="chip" style="--c:#10b981">Cloudflare AI 博客</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://blog.cloudflare.com/new-security-audit-skill/" target="_blank" rel="noopener noreferrer">Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个</a>
+          </h3>
+          <p class="card-sum">Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，…</p>
+          <div class="card-actions">
+            <a class="read" href="https://blog.cloudflare.com/new-security-audit-skill/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-4" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-4" hidden>Cloudflare 开源新版 security-audit-skill，把审计编排从提示词搬进代码：脚本负责规划与切分，模型只做只读评审与核查，无需专用安全模型。盲测 10 个自家已修复漏洞，找到 7 个并锁定第 8 个的关键环节，漏掉的 2 个均在三方库代码。10 个仓库共花 190 美元，同代码两次运行一致率近 90%，所测开源工具最高约 50%。</div>
+        </article>
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">5</span>
+            <span class="chip" style="--c:#10b981">Google Blog：AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener noreferrer">Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4</a>
+          </h3>
+          <p class="card-sum">Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Verce…</p>
+          <div class="card-actions">
+            <a class="read" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-5" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-5" hidden>Google 推出试点，AI Ultra 订阅者可将个人套餐接入第三方编码 Agent 使用 Gemini 4，首批支持 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 与 Pi，持续到 2027 年 1 月 9 日。额度独立，不占用 Antigravity 等既有上限，在 Agent 设置中连接 Ultra 套餐即可启用。</div>
+        </article>
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">6</span>
+            <span class="chip" style="--c:#10b981">Claude：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://claude.com/blog/explore-artifacts" target="_blank" rel="noopener noreferrer">Claude 推出 Explore 页面，可查找并基于同事共享的 Artifacts 再创作</a>
+          </h3>
+          <p class="card-sum">Anthropic 推出 Claude Explore 页面（beta），同事用 Claude 做的 artifact…</p>
+          <div class="card-actions">
+            <a class="read" href="https://claude.com/blog/explore-artifacts" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-6" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-6" hidden>Anthropic 推出 Claude Explore 页面（beta），同事用 Claude 做的 artifact 可被检索并直接使用，或通过 Make your own 生成私有副本再改，无需写代码。管理员可把新人必看的常用件置顶，页面只展示你有权打开的内容。Klaviyo 团队今年已做出 7000 多个 artifact，公开版首批作品由 Anthropic 挑选。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-2" class="section">
+      <h2 class="section-title" style="--c:#f59e0b">
+        <span class="dot" style="background:#f59e0b"></span>行业动态
+        <span class="section-count">2</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">7</span>
+            <span class="chip" style="--c:#f59e0b">Ars Technica：AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/" target="_blank" rel="noopener noreferrer">美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人</a>
+          </h3>
+          <p class="card-sum">美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nv…</p>
+          <div class="card-actions">
+            <a class="read" href="https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-7" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-7" hidden>纽约南区联邦检察官解封补充起诉书，指控邵书伟、廖义贤、张瑞藏三人合谋，通过空壳公司与虚假最终用户，把价值约 25 亿美元、搭载英伟达 B200 与 H200 的 Supermicro 服务器转运给 Megaspeed 等中国客户。英伟达 2025 年 2 月已将 Megaspeed 列入暂停名单。解封短信显示其高管爱丽丝·黄疑似居中协调，但未被列为被告。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">8</span>
+            <span class="chip" style="--c:#f59e0b">Vercel AI 动态</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener noreferrer">Vercel 发布 AI Gateway 2026 年度生产 AI 报告</a>
+          </h3>
+          <p class="card-sum">Vercel 发布 AI Gateway Production Index 2026 年度报告，基于 2025 年 1…</p>
+          <div class="card-actions">
+            <a class="read" href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-8" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-8" hidden>Vercel 发布 AI Gateway 2026 年度报告，基于过去一年付费团队流量。Anthropic 支出增 8 倍但份额从 69% 降到 40%；OpenAI 增 21 倍、份额 9% 升至 13%；Google 增 7.5 倍、份额降至 8%。三家合计占 11 月网关支出五分之三。Z.ai 与 Moonshot 合计从不足 2% 升至 25%，开放权重模型年底占 62% token。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-3" class="section">
+      <h2 class="section-title" style="--c:#8b5cf6">
+        <span class="dot" style="background:#8b5cf6"></span>论文研究
+        <span class="section-count">1</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#8b5cf6">
+          <div class="card-top">
+            <span class="num" style="background:#8b5cf6">9</span>
+            <span class="chip" style="--c:#8b5cf6">OpenAI 官网动态</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" target="_blank" rel="noopener noreferrer">OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告</a>
+          </h3>
+          <p class="card-sum">OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询…</p>
+          <div class="card-actions">
+            <a class="read" href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-9" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-9" hidden>OpenAI 发布基于 2026 年 7 月真实请求的研究，首次同时统计数据中心用水与发电用水。典型查询用电 0.33 瓦时、平均 2.9 瓦时；数据中心用水中位数 0.002 毫升、平均 0.97 毫升，发电环节中位数 0.91 毫升、平均 11 毫升，中位排放 0.15 克二氧化碳当量。样本约占其推理容量四分之一，未含训练与 API 流量；3 至 7 月单次查询用电降 27%。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-4" class="section">
+      <h2 class="section-title" style="--c:#ec4899">
+        <span class="dot" style="background:#ec4899"></span>技巧与观点
+        <span class="section-count">3</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">10</span>
+            <span class="chip" style="--c:#ec4899">Timothy B. Lee：Understanding AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.understandingai.org/p/the-ai-encryption-scare-explained" target="_blank" rel="noopener noreferrer">AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破</a>
+          </h3>
+          <p class="card-sum">Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的…</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.understandingai.org/p/the-ai-encryption-scare-explained" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-10" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-10" hidden>Understanding AI 梳理近期加密风波：Anthropic 公布针对 ML-KEM 的新攻击，理论更快但所需算力超过可观测宇宙；NSA 随后建议加速向后量子密码迁移，Cloudflare CEO Matthew Prince 称已听取简报、事情重大。纽约时报称 OpenAI 与 Anthropic 各自独立发现针对椭圆曲线密码的攻击，有推测认为破解成本可从千万亿量级降至数千万美元。</div>
+        </article>
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">11</span>
+            <span class="chip" style="--c:#ec4899">OpenRouter：Announcements（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://openrouter.ai/blog/insights/what-are-claude-skills/" target="_blank" rel="noopener noreferrer">OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token</a>
+          </h3>
+          <p class="card-sum">OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSe…</p>
+          <div class="card-actions">
+            <a class="read" href="https://openrouter.ai/blog/insights/what-are-claude-skills/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-11" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-11" hidden>OpenRouter 实测 Claude Skills 按需加载：技能是打包指令与素材的文件夹，仅在任务匹配时载入，此前模型只看到名称与简短描述。用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 与 DeepSeek V4.1 Flash 上跑 180 次，相比把全部技能塞进系统提示，输入 token 减少 91% 至 94%。格式已成开放标准。</div>
+        </article>
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">12</span>
+            <span class="chip" style="--c:#ec4899">OpenAI 官网动态</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener noreferrer">OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计</a>
+          </h3>
+          <p class="card-sum">OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数…</p>
+          <div class="card-actions">
+            <a class="read" href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-12" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-12" hidden>OpenAI 介绍与 Mazda 用 Astra 智能体做汽车工程设计：碰撞吸能盒经数十次迭代，吸能提升近一倍且更轻；前脸上部面板优化中，Astra 自主改形、跑 OpenFOAM 仿真并分析气流，约 24 小时测试数十个方案，局部压力损失降 12.8%。但整车高保真仿真显示总风阻反而上升：车头气流能量更高，绕到车尾扰乱尾流。随后转向多智能体协同的整车优化。</div>
+        </article>
+        </div>
+    </section>
+  </main>
+  <footer>
+    本日报共 <strong>12</strong> 条 · 数据来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener noreferrer">aihot.virxact.com</a>
+    
+  </footer>
+  <script>
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.summary-btn'); if(!b) return;
+    var el = document.getElementById(b.getAttribute('data-target')); if(!el) return;
+    var open = el.hasAttribute('hidden');
+    if(open){ el.removeAttribute('hidden'); } else { el.setAttribute('hidden',''); }
+    b.setAttribute('aria-expanded', String(open));
+  });
+  </script>
+</body>
+</html>

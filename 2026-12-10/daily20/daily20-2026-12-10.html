@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-10</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-10</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A01VEV00?scene=news-skill" target="_blank" rel="noopener">视频丨新装备扎堆首展首飞！珠海航展看见航空新高度</a></div>
+                <div class="item-summary">12月7日，第十六届中国国际航空航天博览会在珠海开幕。一大批航空航天装备迎来首次展出，多款新机实现首飞，成为本届航展最大看点。回望30年前首届航展，国外战机是全场焦点；三十年后，同一片土地上，国产飞机从看台飞到了舞台中央。空中盛宴多型新机迎来航展首秀 今年航展来自近50个国家和地区的1100多家企业，带来3000多...</div>
+                <div class="item-meta">央视新闻 · 2026-12-10 01:56</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A04OWJ00?scene=news-skill" target="_blank" rel="noopener">全国铁路12月28日起实行新的列车运行图</a></div>
+                <div class="item-summary">本报北京12月9日电(记者严冰)记者从中国国家铁路集团有限公司获悉，12月28日零时起，全国铁路将实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系，列车将于调图当日同步变为新车次。 此次调图，铁路部门将优化主要干线高铁列车开行方案，在出行需求旺盛的区间扩充运能，增加中间站...</div>
+                <div class="item-meta">人民网 · 2026-12-10 07:01</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0D9BC00?scene=news-skill" target="_blank" rel="noopener">前11个月我国货物贸易进出口增长20.8%</a></div>
+                <div class="item-summary">新华社北京12月9日电 《中国证券报》9日刊发文章《前11个月我国货物贸易进出口增长20.8%》。文章称，“今年以来，公司出口业务延续了较好的增长态势。”合肥泰禾智能科技集团股份有限公司海外销售中心工作人员肖勇12月8日接受中国证券报记者采访时表示。 这家扎根合肥、主打AI智能装备的高新技术企业，海外订单快速增长，正...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-09 17:15</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A04TMW00?scene=news-skill" target="_blank" rel="noopener">视频丨两股冷空气接踵而来 降温有多强？</a></div>
+                <div class="item-summary">受这轮寒潮的影响，昨天，从贵州到长江中下游一带，最高气温普遍只有5℃上下，再加上一直下雨，湿冷的感觉特别明显。虽然南方气温会缓慢回升，但是维持接近常年或者偏低的水平。此外，要特别注意的是，今后10天还有两股冷空气活动。这两股冷空气什么时候来、会影响哪些地方、降温有多强？ 北方多地最高不足零下10℃ 保暖别大意中国气象局气象分析师 胡啸：今后10天的冷空气活动依然相对较为活跃，首先是要做好保暖...</div>
+                <div class="item-meta">央视新闻 · 2026-12-10 07:19</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A01WQ400?scene=news-skill" target="_blank" rel="noopener">完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知</a></div>
+                <div class="item-summary">长久以来，人们普遍认为银河是带有清晰旋臂的圆盘。近日，我国科研团队依托郭守敬望远镜、欧空局盖亚望远镜的海量高精度观测数据，完成太阳周边星际空间三维“CT”扫描，成功破解银河系大型神秘结构“拉德克利夫波”的起源难题，刷新了人类对银河系结构的认知。相关成果12月10日在国际学术期刊《自然》发表。以往认知中，银...</div>
+                <div class="item-meta">央视新闻 · 2026-12-10 02:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A02HCI00?scene=news-skill" target="_blank" rel="noopener">出口飙涨超1300%！国产爆款，全球下单</a></div>
+                <div class="item-summary">今年前10个月，深圳各类单独列名的机器人出口总额达151.5亿元，同比增长13倍以上，产品销往全球120余个国家和地区，产业出海跑出加速度。针对机器人产品多为异形大件、技术含量高、出口申报专业性强的特点，深圳海关聚焦高端制造企业国际化经营需求，依托中国海关AEO实训基地（深圳），指导企业完善合规管理体系，提升内部...</div>
+                <div class="item-meta">央视新闻 · 2026-12-10 02:45</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210V00TQL00?scene=news-skill" target="_blank" rel="noopener">猎户座、双子座同框亮相！邂逅冬日星河盛宴</a></div>
+                <div class="item-summary">近日，在云南省临沧市耿马傣族佤族自治县萱龙湖，摄影爱好者拍下绝美星空。猎户座、双子座、冬季大三角、火星、木星、轩辕十四同框亮相。这里远离城市光污染，静谧旷野间群星次第闪耀，明亮行星与经典星座交相辉映，勾勒出震撼的冬日星图。（总台记者 李健飞 赵鹏 耿马融媒）2026中央广播电视总台版权所有。未经许可，请勿转载使用。</div>
+                <div class="item-meta">央视新闻 · 2026-12-10 00:49</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A04LB700?scene=news-skill" target="_blank" rel="noopener">视频丨中华鲟首次天然水域自然繁殖试验成功</a></div>
+                <div class="item-summary">记者从农业农村部了解到，中华鲟自然繁殖试验日前取得重要突破，首次在天然水域繁殖并成功孵化仔鱼。近日，农业农村部组织中国水产科学研究院长江水产研究所等单位，在赤水河天然水域开展中华鲟自然繁殖试验。科研团队利用中华鲟适宜繁殖窗口期，营造适宜产卵生境，投放人工强化培育的中华鲟亲鱼15尾，共产出受精卵6.86万粒，并孵出仔鱼1.3万尾。中华鲟是国家一级重点保护水生野生动物，受人为因素和自然水文节律改...</div>
+                <div class="item-meta">央视新闻 · 2026-12-10 06:49</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A04BCA00?scene=news-skill" target="_blank" rel="noopener">口袋百科丨放“雪假”啦！这份最全滑雪安全指南赶紧收好</a></div>
+                <div class="item-summary">放“雪假”啦~~12月起 吉林、内蒙古、新疆等多地中小学陆续放“雪假”雪场一下子热闹起来在享受滑雪乐趣的同时如何保障自身安全？不慎受伤 现场怎么处理？听听专家怎么说高速滑行时摔倒，如果出现急性损伤，最重要的是先排除是否存在骨折风险。中国中医科学院望京医院运动医学科主任医师展嘉文表示，如果出现肿痛...</div>
+                <div class="item-meta">央视新闻 · 2026-12-10 06:10</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A050S000?scene=news-skill" target="_blank" rel="noopener">保温杯装咖啡会析出有害金属？其实，最大的风险是很多人把杯子变成细菌培养皿</a></div>
+                <div class="item-summary">上海气温跳水，保温杯成为很多市民的必需品：装热水、装养生茶、装牛奶……很多咖啡店倡导环保，还向自带杯消费者提供立减优惠，更让不少咖啡爱好者选择用保温杯装咖啡。但是，“保温杯析出有害金属”的帖子在社交平台热传。这些帖子称，保温杯只适合装白水，不建议装饮品，因为大多数饮品呈酸性，还有少数饮品呈碱性，“装...</div>
+                <div class="item-meta">上海辟谣平台 · 2026-12-10 07:42</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0GU5100?scene=news-skill" target="_blank" rel="noopener">警示约谈会现场，成某某、冯某某被当场刑事拘留，带离会场</a></div>
+                <div class="item-summary">为做好道路交通事故预防“减量控大”工作，压实运输企业安全生产主体责任，12月8日，成都公安交管六分局联合高新区道路交通安全治理指挥部办公室及相关成员单位，组织召开高新区渣土运输企业、建筑工地集中警示约谈会。会上，参会人员观看“12·4”沈海高速隧道事故警示教育片，民警结合案例开展交通安全警示教育，督促企业...</div>
+                <div class="item-meta">观察者网 · 2026-12-09 23:54</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0E67S00?scene=news-skill" target="_blank" rel="noopener">中纪委连打三虎</a></div>
+                <div class="item-summary">12月9日，中央纪委国家监委网站连发三则“打虎”消息。国家国防科工局原党组成员、副局长卞志刚严重违纪违法被开除党籍和公职经中共中央批准，中央纪委国家监委对国家国防科技工业局原党组成员、副局长卞志刚严重违纪违法问题进行了立案审查调查。经查，卞志刚丧失理想信念，背弃初心使命，违反中央八项规定精神，违规收受...</div>
+                <div class="item-meta">中国新闻网 · 2026-12-10 00:02</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0D0M800?scene=news-skill" target="_blank" rel="noopener">视频丨涉案金额超22亿 南京经济技术开发区管委会原常务副主任杨有林被执行死刑</a></div>
+                <div class="item-summary">经最高人民法院核准，2026年12月9日上午，江苏省常州市中级人民法院依法对罪犯杨有林执行了死刑。2026年7月6日，常州市中级人民法院对被告人杨有林以受贿罪判处死刑，剥夺政治权利终身，并处没收个人全部财产，与贪污罪、行贿罪、挪用公款罪、滥用职权罪、洗钱罪并罚，决定执行死刑，剥夺政治权利终身，并处没收个人全部财产。杨有林上诉后，江苏省高级人民法院经公开开庭审理，于2026年9月24日裁定驳回...</div>
+                <div class="item-meta">央视新闻 · 2026-12-09 17:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0EACI00?scene=news-skill" target="_blank" rel="noopener">极目深度 | “这是我爸！”陌生老汉在湖南一小村吃百家饭生活38年，远在安徽的儿子网上刷到，接他回家团圆</a></div>
+                <div class="item-summary">极目新闻记者 肖名远12月9日中午，76岁的刘文良回到了他的老家——安徽省颍上县耿棚镇新店村。村里的景象让他有些陌生，前来打招呼的老人们，则让他感到似曾相识。他在努力寻找38年前的回忆。1988年，刘文良在河南洛阳走失，此后音信全无，家人们寻找无果，都认定他已不在人世。直到近日，多位家人在短视频平台刷到一则寻亲信息，并很快认出了他。原来，精神略有异常的刘文良当年坐错了车，流浪到湖南湘潭的一个...</div>
+                <div class="item-meta">极目新闻 · 2026-12-09 18:24</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0F3GZ00?scene=news-skill" target="_blank" rel="noopener">卫青墓园开放缘何引来当代青年致敬？</a></div>
+                <div class="item-summary">新华社西安12月9日电（记者陈钢、杨一苗、吴鸿波）一束束鲜花静静摆放在墓碑之前，卡片上写满滚烫的心里话。近期，位于陕西兴平茂陵的卫青墓园试运行开放。全国各地不少年轻人专程奔赴而来，以献花、留信的方式，完成一场跨越两千余年的古今对话。 冬日里，千年古陵寒雾氤氲，卫青墓前摆满了花束。有学子专程从外地赶来躬身...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-09 19:27</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0EJA200?scene=news-skill" target="_blank" rel="noopener">北大团队，拿下国际大奖</a></div>
+                <div class="item-summary">细胞内部藏着一个微观世界，有些变化转瞬即逝，有些过程则要数小时才能看清全貌。科学家想实现活细胞动态成像，需要一台拍得快又拍得久，对活细胞产生的光损伤较小的显微镜。然而，这三者往往难以兼得。长安街知事（微信ID：Capitalnews）从北京大学获悉，未来技术学院教授席鹏团队自主研发的三角光束干涉结构光照明显微镜...</div>
+                <div class="item-meta">长安街知事 · 2026-12-10 00:01</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0GUDL00?scene=news-skill" target="_blank" rel="noopener">北京发布供暖“升温令”</a></div>
+                <div class="item-summary">新京报记者 王景曦 编辑 刘梦婕 校对 穆祥桐今天（12月9日）早晨，北京大部分地区气温创入冬以来新低。预计今天后半夜至明天中午，北京还将有小雪飘落。据北京市气象台预计，本周北京气温将继续下跌，寒意明显加重。12月9日，北京市城市管理委发布调度令，要求供热单位加大供热负荷，提升建筑整体温度。▲图/北京市气象台北...</div>
+                <div class="item-meta">新京报 · 2026-12-09 22:01</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0EQZO00?scene=news-skill" target="_blank" rel="noopener">千亿电子布龙头首次回购股份，拟全部注销</a></div>
+                <div class="item-summary">据21财经雷达，12月9日晚间，A股千亿电子布龙头中国巨石（600176.SH）公告称，公司于2026年12月9日以集中竞价交易方式首次回购股份62.32万股，占总股本比例0.0156%，回购价格区间27.73元/股至28.00元/股，支付总金额1739.94万元。本次回购方案拟回购金额为1.5亿元至2.5亿元，回购股份将用于维护公司价值及股东权益，并在披...</div>
+                <div class="item-meta">21世纪经济报道 · 2026-12-09 19:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0GYD200?scene=news-skill" target="_blank" rel="noopener">外媒独家：世界杯64队扩军方案寻求亚洲支持，消息人士以中国为例</a></div>
+                <div class="item-summary">卡塔尔体育媒体winwin对外披露了一则独家消息，一项将男足世界杯参赛规模从48队扩容至64队的倡议，正在非洲与阿拉伯足坛核心群体的推动下逐步落地。这一提案的发起方涵盖多名非洲出身的国际足联理事会成....</div>
+                <div class="item-meta">足球新闻工厂 · 2026-12-09 23:55</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261209A0GGRX00?scene=news-skill" target="_blank" rel="noopener">俞敏洪开始“卖课”了</a></div>
+                <div class="item-summary">俞敏洪又盯上了培训生意，不过这一次教的不是英语，而是电商。 12月8日，新东方创始人、东方甄选董事长俞敏洪宣布成立“新东方电商学堂”，计划结合新东方的教育教学经验与东方甄选的电商实战经验，陆续推出线上课程和线下实训营，面向电商主播、运营人员、创业者及有意进入这一行业的年轻人。 俞敏洪表示，从直播带货、短...</div>
+                <div class="item-meta">第一财经 · 2026-12-09 21:23</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-10 08:33</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>

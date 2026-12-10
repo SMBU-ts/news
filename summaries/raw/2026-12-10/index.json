@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://x.com/midjourney/status/2130759354194518145",
+    "title": "Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode",
+    "source": "X：Midjourney (@midjourney)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://bfl.ai/blog/flux-3-1-video",
+    "title": "Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型",
+    "source": "Black Forest Labs：Blog（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "002.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://x.com/sundarpichai/status/2130707563381694577",
+    "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+    "source": "X：Sundar Pichai (@sundarpichai)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
+    "source": "Cloudflare AI 博客",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "004.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "title": "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
+    "source": "Google Blog：AI（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "013.txt",
+    "ok": true,
+    "round": 2
+  },
+  {
+    "url": "https://claude.com/blog/explore-artifacts",
+    "title": "Claude 推出 Explore 页面，可查找并基于同事共享的 Artifacts 再创作",
+    "source": "Claude：Blog（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "006.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+    "title": "美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人",
+    "source": "Ars Technica：AI（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "015.txt",
+    "ok": true,
+    "round": 3
+  },
+  {
+    "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+    "title": "Vercel 发布 AI Gateway 2026 年度生产 AI 报告",
+    "source": "Vercel AI 动态",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "014.txt",
+    "ok": true,
+    "round": 2
+  },
+  {
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
+    "source": "OpenAI 官网动态",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "009.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+    "title": "AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破",
+    "source": "Timothy B. Lee：Understanding AI（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "010.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://openrouter.ai/blog/insights/what-are-claude-skills/",
+    "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
+    "source": "OpenRouter：Announcements（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "011.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "title": "OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计",
+    "source": "OpenAI 官网动态",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "012.txt",
+    "ok": true,
+    "round": 1
+  }
+]
