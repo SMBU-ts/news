@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-11</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-11</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211A04QI400?scene=news-skill" target="_blank" rel="noopener">入世25年，中国经济总量增长11倍多</a></div>
+                <div class="item-summary">本报记者 张星冉 近日，山东港口烟台港国际集装箱码头一派繁忙景象。 唐 克摄(人民视觉) 今年是中国加入世贸组织25周年。2001年12月11日，中国正式成为世界贸易组织第143个成员。12月10日，国新办举行新闻发布会，介绍中国加入世贸组织25周年有关情况。中华人民共和国国际贸易谈判代表兼商务部副部长李成钢在会上表示，25年...</div>
+                <div class="item-meta">人民网 · 2026-12-11 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211A04QI000?scene=news-skill" target="_blank" rel="noopener">中国航展上的大国重器</a></div>
+                <div class="item-summary">王恺祺 中国空军八一飞行表演队进行飞行表演。 新华社记者 卢汉欣摄 轰鸣声响彻长空，战机冲破云层，在天际勾勒出红、黄、蓝三色彩带。90度侧飞、大坡度转弯、水平8字……一项项飞行表演引得观众惊呼赞叹，手中的镜头跟着战机摇移。 这里是广东珠海。12月7日，第16届中国国际航空航天博览会(以下简称“中国航展”)开幕。今...</div>
+                <div class="item-meta">人民网 · 2026-12-11 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A04ZU100?scene=news-skill" target="_blank" rel="noopener">2026中国经济特别报道：开局之年，新场景里看活力</a></div>
+                <div class="item-summary">原标题：2026中国经济特别报道开局之年，新场景里看活力 ‍‍‍‌‍‍‌ 老街区月月都“上新”本报记者 潘俊强午后，北京市东城区隆福寺街区，人流不断。百年义利的快闪店里，阵阵现烤面包的香味飘来，店长周梦倩的叫卖声引来不少游客。通过更新改造，重塑空间肌理、创新文化体验，隆福寺街区成为热门消费打卡地。“我们大力引入首店、特色店，主题市集、非遗展示、戏剧表演、特色巡游等内容持续上新，构筑文商旅体展...</div>
+                <div class="item-meta">人民日报 · 2026-12-10 07:40</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211A04QH800?scene=news-skill" target="_blank" rel="noopener">一张成绩单映射全球中文热</a></div>
+                <div class="item-summary">本报记者 赵晓霞 日前，在印度尼西亚雅加达，观众在2026印度尼西亚HSK留学中国与就业展上参观。 新华社发 4年前，越南北江省北江市，已是深夜，正读高三的黎文大仍在背诵中文单词。距离高考越来越近，学校的课业已经排得满满当当，他只能挤出时间学习中文——深夜背词、天亮前练中文听力。 黎文大的中文全靠自学，没有老师...</div>
+                <div class="item-meta">人民网 · 2026-12-11 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211A0002Z00?scene=news-skill" target="_blank" rel="noopener">鄂州长江大桥今天通车运营</a></div>
+                <div class="item-summary">11日，连接湖北省黄冈市与鄂州市的鄂州长江大桥建成通车，大桥是国内首次采用不同垂度四主缆建设的悬索桥，上层是高速公路，下层是普通公路。大桥作为鄂州花湖国际机场的配套工程，实现了空港与陆港功能整合。鄂州长江大桥是大广高速公路通道的重要组成部分，与长江黄金水道、京九铁路以及沪渝、福银、汉鄂等多条高速有机衔接，既是区域交通大通道，也是武汉都市圈一体化发展的重要城际快速通道。（总台央视记者 陈晰 董...</div>
+                <div class="item-meta">央视新闻 · 2026-12-11 00:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211A00QM000?scene=news-skill" target="_blank" rel="noopener">我国首个饮用水水源地水质国标发布</a></div>
+                <div class="item-summary">生态环境部与国家市场监督管理总局近日联合发布《饮用水水源地水环境质量标准》。这是我国第一个针对饮用水水源功能单独制定的水环境质量标准，也是《地表水环境质量标准》颁布实施24年来，首次对其中关于集中式饮用水水源地水质项目开展的系统性修订。饮水安全事关人民群众身体健康和生命安全。现行的《地表水环境质量标准...</div>
+                <div class="item-meta">央视新闻 · 2026-12-11 00:01</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211A032FL00?scene=news-skill" target="_blank" rel="noopener">太阳能无人机上新！看国产装备背后的硬核实力</a></div>
+                <div class="item-summary">2026年12月7日至13日，第十六届中国国际航空航天博览会在珠海举行，这也是中国航展举办的第三十年。来自近50个国家和地区的超1100家企业来到珠海，共赴蓝天之约。一件件装备如何从首秀走向应用？不断上新的装备背后，又隐藏着中国制造怎样的硬核实力？ 无人机飞行数月依靠阳光提供动力在航展现场，两架机翼上铺满了深色光伏...</div>
+                <div class="item-meta">央视新闻 · 2026-12-11 03:51</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211A04FIH00?scene=news-skill" target="_blank" rel="noopener">中国汽车年出口跃上一千万辆新台阶</a></div>
+                <div class="item-summary">本报北京12月10日电 (记者刘温馨、中国汽车报记者张奕雯)记者10日从中国汽车工业协会获悉：今年1—11月，中国汽车累计出口1030.3万辆，同比增长62.4%。中国汽车年出口首次跃上1000万辆新台阶。 数据显示：11月，中国汽车出口103.2万辆，同比增长41.8%。1—11月，乘用车出口898.5万辆，商用车出口131.8万辆。 长期以来，中国...</div>
+                <div class="item-meta">金台资讯 · 2026-12-11 06:19</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211V04PCJ00?scene=news-skill" target="_blank" rel="noopener">公交车遇险 如何逃生？</a></div>
+                <div class="item-summary">公交车遇险，如何逃生？记住这个顺序关键时候能救命！希望用不到，但你一定要知道。</div>
+                <div class="item-meta">央视新闻 · 2026-12-11 06:56</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211A00JH400?scene=news-skill" target="_blank" rel="noopener">【辟谣】食材混搭煮水就是“降糖神水”？警惕这些食疗偏方</a></div>
+                <div class="item-summary">健康类谣言之所以能反复传播，往往不是因为说得多有道理，而是因为踩中了慢病人群“想少吃药、想靠食材调理”的心理。 近日，抖音平台公布过一组处置数据：共清理健康类谣言内容2.1万条，其中“食材煮水降糖 ” 这一类就有865条——同一套脚本，换一两种食材就重发。今天发“芹菜+花生+绿豆+醋煮水”，明天把芹菜换成苦瓜，...</div>
+                <div class="item-meta">武汉辟谣 · 2026-12-11 00:32</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261211A03NH000?scene=news-skill" target="_blank" rel="noopener">日本正式在北海道部署远程导弹</a></div>
+                <div class="item-summary">新华社东京12月11日电（记者李子越 梁晨）据日本共同社报道，日本防卫省11日起正式将“25式高速滑翔弹”部署在北海道上富良野驻屯地。当地成为日本国内第二处部署该型远程导弹的地点。 据悉，该型导弹为陆基发射型导弹，射程可达数百公里，能以超音速飞行，难以被拦截。日本防卫省此前称，该型导弹可用于紧急情况下攻击敌方...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-11 04:46</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A0FACY00?scene=news-skill" target="_blank" rel="noopener">汽车置换补贴延后收官 2027年如何优化已摆上桌面</a></div>
+                <div class="item-summary">记者 刘晓林10月刚置换一辆新车的胡先生日前关注到一条消息：汽车新旧置换补贴申领截止日从原定的11月30日延长至2027年1月10日，年度补贴资金使用完毕除外。这让他很意外，因为无论是4S店销售员，还是身边关注汽车政策的朋友，都认为按照2025年的情况推算，不到11月底补贴就会发放完。正是由于担心领不到补贴，胡先生才放弃排队等新车，直接买了店里的展车。12月4日前后，全国多个省市的商务部门发...</div>
+                <div class="item-meta">经济观察报 · 2026-12-10 22:14</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A0E41400?scene=news-skill" target="_blank" rel="noopener">万架飞机大生意，搅动中西部</a></div>
+                <div class="item-summary">标价约6.5亿元一架的国产大飞机，正在热销。12月7日，第十六届中国国际航空航天博览会开幕首日，国产大飞机C919就签下210架订单。六个签约方，清一色是中国买家，珠海航展上的这轮热销，折射出的是国内对客机的庞大需求。事实是中国的客机远远没有买够。同日，中国商飞预测到2045年，中国客机机队规模将达到10306架，占全球...</div>
+                <div class="item-meta">九派新闻 · 2026-12-11 09:08</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A0E9ZD00?scene=news-skill" target="_blank" rel="noopener">中央定调生育政策，促进人口长期均衡可持续发展</a></div>
+                <div class="item-summary">中央经济工作会议12月9日至10日在北京举行。会议在部署明年经济工作时提出，落实养老和生育支持政策。会议还强调，促进人口长期均衡可持续发展。 今年10月23日，国务院总理李强主持召开国务院常务会议，研究统筹人口与经济社会发展有关工作，会议指出，人口是经济社会发展的基础条件，要更好统筹人口与经济社会、资源环境的...</div>
+                <div class="item-meta">第一财经 · 2026-12-10 20:33</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A0BTI500?scene=news-skill" target="_blank" rel="noopener">河北前首富，重整1680亿债务</a></div>
+                <div class="item-summary">记者丨张敏编辑丨陈晓平 吴抒颖河北前首富，准备交出其地产王国。12月9日，华夏幸福公布重整计划（草案）之经营方案，据现有方案，在未来9人董事会中，重整方将提名或推荐6名董事。创始人王文学，将失去对华夏幸福的控制权。这家产业新城开发商，账面资产仍然高达2500亿元，却已“严重资不抵债”。王文学 图/华夏幸福据披露...</div>
+                <div class="item-meta">21世纪经济报道 · 2026-12-10 22:07</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210V06UAY00?scene=news-skill" target="_blank" rel="noopener">退伍军人1小时4224个俯卧撑破世界纪录！两年累计118万个丨奇闻</a></div>
+                <div class="item-summary">退伍军人1小时4224个俯卧撑破世界纪录！两年累计118万个丨奇闻</div>
+                <div class="item-meta">体坛杂说 · 2026-12-10 10:23</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210V0E48J00?scene=news-skill" target="_blank" rel="noopener">国家医保局上线“连续用药管理”功能，用药记录一键可查</a></div>
+                <div class="item-summary">国家医保局上线“连续用药管理”功能 用药记录一键可查</div>
+                <div class="item-meta">央视网 · 2026-12-10 20:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A0FARC00?scene=news-skill" target="_blank" rel="noopener">8年跌势后连续两年回升，韩国人又开始生孩子了</a></div>
+                <div class="item-summary">生育率长期“吊车尾”的韩国，情况似乎正在变化。2024年和2025年，韩国总和生育率连续两年回升，时隔4年再次回到0.80以上；2026年，回暖势头仍在延续，预计全年有望达到0.9左右，是自2019....</div>
+                <div class="item-meta">环球时报新媒体 · 2026-12-10 22:08</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210A0ARL400?scene=news-skill" target="_blank" rel="noopener">美众院通过禁止所有中国汽车进口的法案，外交部：损害的是美国消费者利益</a></div>
+                <div class="item-summary">12月10日，外交部发言人毛宁主持例行记者会。法新社记者提问，美国众议院昨天通过一项法案，将禁止所有中国汽车进口到美国。请问中方对此有何回应？毛宁表示，这种保护主义措施损害的是美国消费者的利益，将经贸问题政治化、泛安全化，也无助于美国产业的发展，只会破坏全球产供链的稳定。...</div>
+                <div class="item-meta">澎湃新闻 · 2026-12-10 15:23</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261210V06RA200?scene=news-skill" target="_blank" rel="noopener">被称九三阅兵“最帅女机长”，谭红梅在珠海航展上做出回应</a></div>
+                <div class="item-summary">12月9日，“最帅女机长”谭红梅在中国航展接受新京报记者采访。九三阅兵中，运油-20A女机长谭红梅因驾驶舱内沉稳专注的画面被网友称为“最帅女机长”。作为我国第七批女飞行员、首批改装运-20的飞行员，她驾驶过多种机型，却在采访中婉拒个人赞誉，她表示“最帅代表的是整个机组、空中梯队和人民军队的风采”。</div>
+                <div class="item-meta">紧急呼叫 · 2026-12-10 20:23</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-11 09:28</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>
