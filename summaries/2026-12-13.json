@@ -1,0 +1,7 @@
+{
+ "https://x.com/arena/status/2131844174781845787": "Arena 转引 OpenAI 的 GPT-6.3 Astra 发布公告：该模型能端到端做出此前任何模型都做不到的东西，官方演示视频也由它生成；在编码、视觉设计与专业工作上同时确立新前沿，协作体验同样更好。即日起陆续推送，Plus、Pro、Business 同档位的可用量是 GPT-6.2 Astra 的 3 倍。",
+ "https://x.com/adocomplete/status/2131826423690109002": "Anthropic 开发者关系团队的 Ado Kukic 演示 Claude Code 新增的 Learn by Doing 输出风格：Claude 给出包含 Context、Your Task、Guidance 的提示后主动暂停，等用户写完代码并确认，先点评一条关键见解再继续下一步。该风格面向边写边学，需在 v2.1.269 及以上版本运行 /output-style learning 开启。",
+ "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": "《华尔街日报》称 OpenAI 11 月多数营收目标落空，企业产品销售额比目标低 42%，面向大广告主的支出增长也乏力；企业客户销售环比仅增 1%，消费者业务增 6%，GitHub、Jane Street、OpenRouter 等大客户支出明显下滑。11 月底年化营收约 500 亿美元，增长已停滞两个月，公司寄望刚上线的 GPT-6.3 Astra 扭转局面。",
+ "https://posthog.com/blog/posthog-attack-dec-2026": "PostHog 披露 12 月 6 日至 8 日遭链式攻击：攻击者读公开源码找漏洞，先用 MCP 服务器缺陷打入内部服务，再借废弃接口的 SQL 注入提权，共窃取 329 个第三方 AI 提供商密钥（OpenAI、Anthropic、Google 等），并查看 321 名客户的姓名与邮箱。攻击目标是免费蹭他人额度跑模型，影响不足 0.5% 的组织，已知漏洞均已修复。",
+ "https://x.com/aiwarts/status/2131591452425912595": "作者为 GPT-6.3 Astra 的持久模式写了一套自我打分提示语：开工前先复述对任务的理解，确认红线、及格线与止损线；随后进入自我打回循环，逐项核查，不通过就改到通过为止；最后按成品、自检证据、待人工复核事项三部分交卷，让长时间自主运行的过程可追踪、可验收。"
+}
