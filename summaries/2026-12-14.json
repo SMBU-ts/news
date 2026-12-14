@@ -1,0 +1,4 @@
+{
+  "https://x.com/adocomplete/status/2132219006992142626": "Anthropic 的 Ado Kukic 在 Advent of Claude 第 13 天演示：在 Messages 请求的 container.skills 中加载 Agent Skills，直接索要幻灯片即可拿回 .pptx 文件。预置的 pptx、xlsx、docx、pdf 四项技能与用户自上传技能都能这样调用，产物在容器内生成后用 Files API 按 file_id 下载。",
+  "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/": "OpenAI 公布 12 篇数学论文，其中约 150 页的黎曼猜想扩展版证明引发争议。数学教授 Abhishek Saha 指出，该证明依赖另两篇 AI 生成的长文，几乎不复用人类数论框架，更像建立在模型自创的新理论上，是超人类 AI 的迷幻梦境。MIT 数学家 Sutherland 用 Claude Code 核查 Lean 形式化证明，称该猜想与多个 abc 猜想版本均通过全部检查。"
+}

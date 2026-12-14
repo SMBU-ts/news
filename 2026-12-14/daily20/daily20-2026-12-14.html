@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-14</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-14</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A00NZG00?scene=news-skill" target="_blank" rel="noopener">近镜头 | 习近平主席抵达迈阿密</a></div>
+                <div class="item-summary">当地时间12月13日上午，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第二十一次峰会。习近平抵达迈阿密国际机场时，礼兵分列红毯两侧，美国政府高级官员热情迎接。（记者：谢环驰、殷博古、张可任、马峥；视频：王沛、操兰漪、董亚雷）...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-14 00:56</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A02NTH00?scene=news-skill" target="_blank" rel="noopener">硬核浪漫！第十六届中国航展高清图集来了</a></div>
+                <div class="item-summary">人民海军官方出图第十六届中国航展现场高清图集来了镜头定格战鹰掠空的凌厉战舰破浪的雄姿陆战队员破袭的飒爽身影每一帧都是大国重器的硬核浪漫没能亲临现场的朋友这份独家视觉大礼包请收好高清大图一次看个够▲海军陆战队员风采 万全 摄▲海军陆战队员风采 万全 摄▲海军陆战队员风采 万全 摄▲海军陆战队员风采 万...</div>
+                <div class="item-meta">央视新闻 · 2026-12-14 04:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A08HXF00?scene=news-skill" target="_blank" rel="noopener">点“经”之笔丨中央经济工作会议：五个不可忽略的深意</a></div>
+                <div class="item-summary">今年的中央经济工作会议精神里，有很多耐人寻味、不可忽略的深意。 深意之一：坚持问题导向从以往常讲的“抓好以下重点任务”，到这次强调“把握好几个重大问题”，变化深处，是更鲜明的问题导向。六个重大问题——内需、转型、安全、开放、民生与统筹近中远，不是六个散点式的问题，而是有着紧密内在联系的一套问题体系，...</div>
+                <div class="item-meta">央视新闻 · 2026-12-13 12:19</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A04FCZ00?scene=news-skill" target="_blank" rel="noopener">南北方气温将大面积创下半年来新低</a></div>
+                <div class="item-summary">在京藏高速宁夏中卫段，车辆在雪中行驶。近日，宁夏迎来大范围降温降雪天气。 新华社发 12月9日，冷空气携降雨抵达广州，气温下降9～10℃。 南方日报记者 张令 摄12月13日，中央气象台预计，未来三天，中东部降雪还将持续。14日至15日将迎来最强时段，雪线将继续南压，可至湖南中部至贵州东部，局地降雪量同期罕见，具有一...</div>
+                <div class="item-meta">南方都市报 · 2026-12-14 07:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A045UK00?scene=news-skill" target="_blank" rel="noopener">冰雪热带火“冷装备”，国产滑雪手套订单已排至2027年</a></div>
+                <div class="item-summary">随着新雪季到来，冰雪运动热度持续走高。滑雪手套是雪场上必不可少的防护装备。山东嘉祥是国内主要手套生产基地之一，年产各类手套约8000万双，其中滑雪手套占国内市场份额六成以上，出口量接近全国八成，目前当地正迎来生产旺季。在山东嘉祥手套产业园一处生产车间，生产线满负荷运转，工人们正在加紧赶制一批发往欧洲的滑...</div>
+                <div class="item-meta">北京日报客户端 · 2026-12-14 06:39</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A043K300?scene=news-skill" target="_blank" rel="noopener">不熬夜也能看？双子座流星雨今晚迎来极大，一分钟可能有两颗！</a></div>
+                <div class="item-summary">2026年双子座流星雨将于12月14日22时前后迎来极大，天顶流量约每小时150颗。双子座流星速度不快、亮流星多，是北半球三大流星雨之一。据悉，14日当晚月落较早，后半夜天空干净。若天气晴朗，非常适合观赏流星。...</div>
+                <div class="item-meta">上观新闻 · 2026-12-14 06:31</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A04BDK00?scene=news-skill" target="_blank" rel="noopener">二手房交易上升趋势明显</a></div>
+                <div class="item-summary">住房和城乡建设部数据显示，今年1月份至11月份，全国二手房交易网签面积74689万平方米，同比增长11.7%。截至11月份，二手房交易网签面积已连续8个月同比增长超过10%。1月份至10月份，21个省（区、市）二手住宅网签交易量超过新建商品住宅。中国城市规划设计研究院住房与住区研究所副所长张璐认为，越来越多二三线城市二手房...</div>
+                <div class="item-meta">中国经济网 · 2026-12-14 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A09PY300?scene=news-skill" target="_blank" rel="noopener">各地重大工程扎实推进</a></div>
+                <div class="item-summary">央视网消息（新闻联播）：眼下，各地一批重大工程项目建设扎实推进，助力高质量发展。 一批国家重大水利工程迎来新节点。12月12日，位于长江中下游的华阳河蓄滞洪区望江标段，首个金属结构顺利安装到位，这扇退洪孔弧形闸门总重量超24吨，每秒退洪能力达240立方米。华阳河蓄滞洪区地跨安徽、湖北两省，共有穿堤闸站72座，将构建起进洪、退洪、排水等一体化防洪调度体系，整体工程预计2027年全面建成。 环北...</div>
+                <div class="item-meta">央视网 · 2026-12-13 15:20</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0328100?scene=news-skill" target="_blank" rel="noopener">新规实施后开机广告并未消失，“一键看电视”还有哪些门槛？</a></div>
+                <div class="item-summary">日前，国家广播电视总局《有线广播电视运营服务管理规定》《交互式网络电视运营服务管理暂行规定》正式施行。两部新规对有线广播电视运营服务和交互式网络电视运营服务提出要求，明确坚持直播优先原则，实现开机看全屏直播功能，设置频道回看入口，不得播放开机广告。然而，新规实施半个多月后，有不少用户反馈，“开机广告...</div>
+                <div class="item-meta">央视新闻 · 2026-12-14 04:35</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A06WN000?scene=news-skill" target="_blank" rel="noopener">健康真知丨胃癌早期一定有胃痛?</a></div>
+                <div class="item-summary">“健康真知”栏目由科学辟谣与人民日报健康客户端共同打造，栏目聚焦常见疾病误区、流言、谣言，邀请公立三甲医院医生解析健康真相，助力疾病教育。目前，人民日报健康客户端查疾病已搭建1400+种疾病知识库，通过文字、视频、直播、问答等多媒体形式，给用户提供权威科学、通俗易懂的疾病防治科普知识，提供医学科普知识权...</div>
+                <div class="item-meta">科学辟谣 · 2026-12-13 10:04</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A0C4LC00?scene=news-skill" target="_blank" rel="noopener">中央财大人力资本报告：本科与专科回报率差距扩大</a></div>
+                <div class="item-summary">中国受教育程度日渐提升，但教育回报的分化也在加剧，不同文凭之间的差距，正在越拉越大。 12月13日，中央财经大学创新发展学院人力资本与劳动经济研究中心发布《中国人力资本报告2026》（下称《报告》）。《报告》称：本科及以上学历的教育回报率持续上升，且与专科学历的差距明显扩大。1992~2021年，本科及以上学历的工资...</div>
+                <div class="item-meta">第一财经 · 2026-12-13 23:15</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A0AGMG00?scene=news-skill" target="_blank" rel="noopener">“在被子里睡觉，在床垫上睡觉，在木板上睡觉，在瓷砖上睡觉，在沙发上睡觉……”诗歌《困觉人生》引发热议，《边疆文学》编辑部回应</a></div>
+                <div class="item-summary">“在每次眨眼时睡觉，在每个呼吸中睡觉，在被子里睡觉，在床垫上睡觉，在木板上睡觉，在瓷砖上睡觉，在沙发上睡觉，在阳台上睡觉，在车子里睡觉，在沥青上睡觉，在混凝土上睡觉，在路上走着睡觉，在学校门口睡觉…....</div>
+                <div class="item-meta">经视直播 · 2026-12-13 23:47</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A0CFQN00?scene=news-skill" target="_blank" rel="noopener">女子网购17万元金手镯后，金价大涨，商家反悔拒发货，女子起诉索赔，法院判了</a></div>
+                <div class="item-summary">网购黄金预售期间金价大幅上涨，商家临时反悔，消费者能否要求商家赔偿损失？12月10日，湖南宁乡市人民法院披露，该法院近日审理了这样一起网络买卖合同纠纷。 据宁乡法院披露的案情，2025年1....</div>
+                <div class="item-meta">南方都市报 · 2026-12-13 23:11</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A0CI3D00?scene=news-skill" target="_blank" rel="noopener">沈阳“最帅保洁大叔”拍大片，但报酬“没得着”？瑞幸回应</a></div>
+                <div class="item-summary">12月13日，瑞幸咖啡官方微博发布“大叔及瑞幸对于今天‘没得着’的简单声明”：1. 12月9日，我们的合同及付款流程已和大叔家人签署，大叔本人只负责拍摄工作，感谢网友们的关心。2. 对于今天的问题，我们也紧急联系了大叔及家人，目前已回复（如图）。另外合作还没有结束，敬请期待。沈阳保洁大叔陈景福本人则表示：“没得...</div>
+                <div class="item-meta">观察者网 · 2026-12-13 23:01</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A03N2J00?scene=news-skill" target="_blank" rel="noopener">持续更新丨甘肃会宁发生5.8级地震 已致1人遇难</a></div>
+                <div class="item-summary">据中国地震台网正式测定，2026年12月14日5时13分，在甘肃白银市会宁县（北纬35.79度，东经105.38度）发生5.8级地震，震源深度10公里。12月14日 8时32分更新：地震已致1人遇难 震中部分道路中断据前方救援人员介绍，地震发生后，会宁县部分房屋倒塌，有多名群众被困。截至目前，地震已造成会宁县1人遇难，详细人员伤亡情况正在核实中。总台记者在前往本次地震震中的老君坡镇的路上看到...</div>
+                <div class="item-meta">央视新闻 · 2026-12-14 05:27</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A0BK6O00?scene=news-skill" target="_blank" rel="noopener">9岁转校生骨折纠纷难解，在家长群遭“接龙驱逐” 母亲起诉学校，校方：老师也已抑郁</a></div>
+                <div class="item-summary">2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女...</div>
+                <div class="item-meta">红星新闻 · 2026-12-13 22:30</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A0CEY900?scene=news-skill" target="_blank" rel="noopener">日本海带涨价，也能扯到“中国威胁论”？日媒这波甩锅实在离谱</a></div>
+                <div class="item-summary">日本海带涨价，也能扯到“中国威胁论”？日本杂志《FRIDAY》13日刊发的一篇文章，竟将日本海带涨价、产量下滑的困境与“廉价中国海带大量涌入、冲击和食文化”联系起来。这套牵强的逻辑，实在让人哭笑不得....</div>
+                <div class="item-meta">环球时报新媒体 · 2026-12-13 22:25</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A07U2Z00?scene=news-skill" target="_blank" rel="noopener">菲律宾一辆运钞车约2亿比索现金被劫，7名嫌疑人在逃，运钞人员当时停车吃饭，返回时遭武装劫持</a></div>
+                <div class="item-summary">当地时间12月10日晚，7名身份不明的武装男子在菲律宾甲米地省罗萨里奥镇一座商场旁抢劫一辆运钞车，劫走约2亿比索（约合2000万元人民币）现金。警方初步调查显示，4名受害人均为普拉斯装甲运输公司雇员。当晚7时30分，运钞人员从一家银行收取现金后，将运钞车停在一座商场附近的路旁，随后用餐、喝咖啡。运钞人员用餐后返回...</div>
+                <div class="item-meta">中国侨网 · 2026-12-13 11:33</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A0B7OE00?scene=news-skill" target="_blank" rel="noopener">督察组暗访拿到证据，通报郑州市政府，当地迅速成立联合调查组，刑拘3人</a></div>
+                <div class="item-summary">质量，是经济社会高质量发展的重要基石。央视新闻12月13日报道，近日，国家质量强国建设协调推进领导小组办公室会同有关成员单位，组成4个质量督察组，启动2026年第二批质量督察工作。质量督察组进驻河南期间，根据掌握的有关线索，郑州一家检测技术公司宣称，无需提供样品，就能直接出具检测报告。督察组迅速组织专家开展...</div>
+                <div class="item-meta">政事儿 · 2026-12-13 22:02</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261213A07OY600?scene=news-skill" target="_blank" rel="noopener">坐飞机带充电宝要求拟再升级：不只要3C认证，所有旅客携带境内购买的充电宝均须符合新国标，不得在机上使用，严禁在托运行李中携带</a></div>
+                <div class="item-summary">近日，据中国民航局网站消息，中国民航局在征求有关单位意见的基础上，形成了《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》（下称“《规定》”），现向社会公开征求意见。 记者注意到，除....</div>
+                <div class="item-meta">扬眼 · 2026-12-13 21:03</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-14 08:40</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>
