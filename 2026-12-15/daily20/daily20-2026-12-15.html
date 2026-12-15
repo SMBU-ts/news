@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-15</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-15</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0I0MD00?scene=news-skill" target="_blank" rel="noopener">大国外交进行时丨习近平同二十国集团领导人集体合影</a></div>
+                <div class="item-summary">当地时间12月14日上午，国家主席习近平在美国迈阿密同二十国集团领导人集体合影。 2026中央广播电视总台版权所有。未经许可，请勿转载使用。</div>
+                <div class="item-meta">央视新闻 · 2026-12-14 23:53</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261215A04K1R00?scene=news-skill" target="_blank" rel="noopener">“深海勇士”号完成第1000次下潜</a></div>
+                <div class="item-summary">本报三亚12月14日电 (记者董泽扬)14日，中国科学院深海科学与工程研究所(以下简称“深海所”)发布“深海勇士”号、“奋斗者”号载人潜水器及“探索”系列支持母船2026年度运行应用进展。 2026年度，“深海勇士”号已完成113个潜次，平均下潜深度2266.6米，平均水中时间7小时23分；“奋斗者”号完成122个潜次，平均下潜深度...</div>
+                <div class="item-meta">人民网 · 2026-12-15 06:35</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A06GSX00?scene=news-skill" target="_blank" rel="noopener">新华时评丨推动共同发展、完善全球治理的中国担当</a></div>
+                <div class="item-summary">新华社北京12月14日电 题：推动共同发展、完善全球治理的中国担当 新华社记者董越 二十国集团领导人第二十一次峰会14日至15日在美国迈阿密举行。当今世界，百年变局加速演进，单边主义、保护主义逆流涌动，发展赤字、治理赤字交织叠加。国际社会普遍期待，作为国际经济合作主要论坛，二十国集团为促进世界增长注入动力，为完善全球经济治理作出贡献。中国作为二十国集团重要成员，始终以鲜明的理念主张和务实的行...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-14 09:53</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261215A02VPB00?scene=news-skill" target="_blank" rel="noopener">学习快评丨中国方案为世界经济增长指明方向</a></div>
+                <div class="item-summary">在二十国集团领导人迈阿密峰会第一阶段会议上，习近平主席着眼世界经济面临的新形势新挑战，立足二十国集团使命任务，就如何促进全球增长提出中国方案，展现了“为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉”的智慧与担当。当前，百年变局加速演进，国际形势变乱交织，世界经济增长动能不足，单边主义、保护主义...</div>
+                <div class="item-meta">新华网 · 2026-12-15 03:28</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261215A04TM200?scene=news-skill" target="_blank" rel="noopener">郑钦文当选WTA年度最佳复出球员</a></div>
+                <div class="item-summary">12月14日，WTA（国际女子网球协会）公布2026年第一批年度WTA奖的获奖者，中国球员郑钦文当选年度最佳复出球员。这也是郑钦文连续五年获得WTA官方奖项。WTA表示， 2025 年 7 月至 2026 年 2 月期间，郑钦文因肘部手术及后续康复仅参加了一站赛事，随后她在多哈站重返赛场。在接下来的几个月里，她获得了动力，在多个赛事中连...</div>
+                <div class="item-meta">人民日报 · 2026-12-15 07:21</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261215A04OWO00?scene=news-skill" target="_blank" rel="noopener">真相来了丨“求职陪跑”骗局曝光 消费者遇纠纷可从这几方面主张违约</a></div>
+                <div class="item-summary">随着招聘季进行，“求职陪跑”成为一项热门服务。所谓“求职陪跑”，指的是付费求职辅导服务，号称大厂在职导师一对一、内部渠道直推、独家辅导资料、面试不过包退款等，这样的全流程“求职陪跑”服务，让不少求职者心动。然而，记者调查发现，其中暗藏猫腻：导师身份成谜、服务名不副实、所谓独家资料都是AI批量生成等。 ...</div>
+                <div class="item-meta">央视新闻 · 2026-12-15 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261215A04PCO00?scene=news-skill" target="_blank" rel="noopener">冬季登山，莫忘安全细节</a></div>
+                <div class="item-summary">原标题：冬季登山，莫忘安全细节（健身服务站）冬季山地美景别有特色，开展登山等活动，安全问题不容忽视。近日，国家体育总局登山运动管理中心、中国登山协会发布冬季登山户外安全指南。出发前，务必查看目的地天气预报，合理制定出行计划。合理选择路线。选择登山路线时，尽量避开存在冰霜、积雪以及过于陡峭、复杂的地形...</div>
+                <div class="item-meta">人民日报 · 2026-12-15 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0CI4R00?scene=news-skill" target="_blank" rel="noopener">风雪驰援 甘肃会宁地震灾区救援正在进行</a></div>
+                <div class="item-summary">12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10千米。截至14日13时，地震已致甘肃59人、宁夏2人遇难。此外，地震还造成了房屋倒塌、人员被困。 目前，灾区降雪天气仍在持续，部分路面结冰，气温偏低。抢险救灾工作正在进行，救灾物资持续发往灾区。 12月14日，白银市消防救援支队集结前往地震受灾区域。 新...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-14 16:12</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261215A04T9U00?scene=news-skill" target="_blank" rel="noopener">G20领导人晚宴将在海湖庄园举办，特朗普亲自安排座次</a></div>
+                <div class="item-summary">美国总统特朗普将G20领导人晚宴安排在距离峰会主会场100多公里的私人住所海湖庄园。 海湖庄园周边实施严格交通管制，主要通道桥梁已封闭，道路两侧架设数米高铁丝网。 美国特勤局人员与佛罗里达州警察在现场执勤，沿岸区域完全封闭，水面有巡逻艇巡逻，空中有直升机盘旋，呈现水陆空全方位森严戒备状态。 根据白宫公布行程...</div>
+                <div class="item-meta">凤凰卫视 · 2026-12-15 07:16</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0GU9300?scene=news-skill" target="_blank" rel="noopener">副驾没坐人被罚200扣3分？别急着转发，这张图是假的！</a></div>
+                <div class="item-summary">最近，一张交通违法处罚的截图在抖音里传开了。截图上写着：副驾驶没坐人，罚款200元、记3分，地点在福建省漳州市芗城区。先别急着转发，经核实，这张图疑为AI生成，并不是真实的违法处罚记录。一、为什么说是假的？有两个对不上的地方： 第一，针对车辆驶入多乘员车道的情形，漳州暂不予以处罚，重在劝导引导。第二，多乘...</div>
+                <div class="item-meta">福建辟谣 · 2026-12-14 21:39</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="http://view.inews.qq.com/a/UTR2026121404788200?scene=news-skill" target="_blank" rel="noopener">甘肃会宁地震已致62人遇难</a></div>
+                
+                <div class="item-meta">1970-01-01 08:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0C1G300?scene=news-skill" target="_blank" rel="noopener">钱没到账，算哪门子“退款成功”</a></div>
+                <div class="item-summary">屏幕上显示“退款成功”“交易完成”，申请退还的资金却并未真正到账……近日，有读者向《人民日报》反映，使用共享寄存柜、共享充电宝之后，押金、余额被留在平台的“钱包”中，消费者须自行寻找退款提现入口，甚至反复联系客服，款项才能退回到自己的支付账户。“退款成功”本应是对资金到账的确认，却在一些场景中演变成...</div>
+                <div class="item-meta">人民日报 · 2026-12-15 03:45</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0FRWZ00?scene=news-skill" target="_blank" rel="noopener">多款新能源车发生智能化事故，监管出手了</a></div>
+                <div class="item-summary">近期，多起事故再次引起公众对于新能源汽车智能化的关注。事件分属辅助驾驶、座舱语音、主动安全三个不同功能域，在当前的监管标准下，尽管系统在驾驶员未预期、未授权甚至无法理解的时刻，单方面改变了车辆状态，但事后的责任归属落在驾驶员一方。12月上旬，工信部公布《道路机动车辆生产企业及产品应用新技术、新工艺、新...</div>
+                <div class="item-meta">第一财经 · 2026-12-15 07:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0CC8U00?scene=news-skill" target="_blank" rel="noopener">停课！停运！暴雪大暴雪，要来了！</a></div>
+                <div class="item-summary">12月14日至15日中东部大范围雨雪冰冻天气持续降雪将进入最强时段大范围雨雪冰冻天气持续陕鄂湘等地有大到暴雪中央气象台今天发布暴雪黄色预警、冰冻黄色预警、低温蓝色预警和大风蓝色预警。预计12月14日14时至15日14时，甘肃东部、陕西南部、河南东南部、湖北、安徽大别山、重庆东部、贵州北部、湖南北部以及四川北部和东南部、西藏东部、云南西北部等地部分地区有大到暴雪，其中，湖北西南部、西藏东南部、...</div>
+                <div class="item-meta">红星新闻 · 2026-12-14 16:15</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A057V000?scene=news-skill" target="_blank" rel="noopener">老人在咖啡店未消费长时间占座休息，起身时被椅子绊倒，向店家索赔15万元</a></div>
+                <div class="item-summary">据报道，近日，江苏省苏州市吴江区人民法院审理了一起老人在咖啡店被椅子绊倒受伤，诉请店家赔偿15万余元的民事赔偿案例。事发经过一天，王阿姨和几个同伴在一家咖啡店内休息。坐了两个多小时后，王阿姨起身，被同行者所坐椅子绊到摔倒。咖啡店工作人员上前询问王阿姨是否需要去医院或者通知她的家属，王阿姨表示拒绝，称自...</div>
+                <div class="item-meta">新民晚报 · 2026-12-14 08:40</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A096XF00?scene=news-skill" target="_blank" rel="noopener">多家跨界车企退出造车</a></div>
+                <div class="item-summary">12月14日，两则标志性消息同日落地：法拉第未来（下称“FF公司”）宣布计划整体出售整车业务及相关资产，正式退出整车制造；恒大汽车（00708）上市地位于当日上午9时起被港交所正式取消。 FF公司将出售整车业务归因于“整车制造行业已进入成熟期，已不再适合创新能力强但资源严重不足的企业属性”。Q3财报显示，FF公司现金...</div>
+                <div class="item-meta">第一财经 · 2026-12-14 12:33</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0BAI500?scene=news-skill" target="_blank" rel="noopener">中国地震台网发布针对会宁5.8级地震最新分析</a></div>
+                <div class="item-summary">据中国地震台网测定，2026年12月14日5时13分在甘肃白银市会宁县（北纬35.79度，东经105.38度）发生5.8级地震，震源深度10公里。地震发生后，中国地震台网中心组织专家对甘肃会宁附近地震活动进行研究分析。此次地震位于青藏高原东北缘，距离最近的断层是会宁-义岗断裂，距离约28公里。青藏高原东北缘是印度板块与欧亚板块持...</div>
+                <div class="item-meta">央视新闻 · 2026-12-14 14:36</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0AKWE00?scene=news-skill" target="_blank" rel="noopener">中国足协发布情况说明</a></div>
+                <div class="item-summary">中国足球协会官方微博消息，针对网络上反映的“中青赛男子U13组冠军无人入选2026年南北地区青少年球员精英训练营（2013年龄段）”一事，中国足协已对选拔程序和入营名单进行核查，现将有关情况说明如下：一、中青赛参赛年龄段与训练营年龄段差异根据第五届中国青少年足球联赛（以下简称“中青赛”）竞赛规程，为统筹教育系...</div>
+                <div class="item-meta">政事儿 · 2026-12-14 14:11</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0HSRO00?scene=news-skill" target="_blank" rel="noopener">电脑价格，创纪录上涨</a></div>
+                <div class="item-summary">（文/汤普济 编辑/吕栋）AI数据中心激增的存储需求，正推动多个市场的电脑价格创纪录上涨。科技产品长期降价的趋势正在逆转，也给正在应对能源、关税等通胀压力的美联储和欧洲央行增添了一道难题。数据显示，截至11月，美国电脑相关商品价格同比上涨10.5%；截至10月，欧元区上涨超过13%，加拿大上涨10.8%，英国接近8%。尽管...</div>
+                <div class="item-meta">观察者网 · 2026-12-14 23:22</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261214A0E3LE00?scene=news-skill" target="_blank" rel="noopener">韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年</a></div>
+                <div class="item-summary">中新社首尔12月14日电 (金旭 陈艺玲)韩国大法院(最高法院)14日就韩国前行政安全部长官李祥敏涉内乱案作出终审判决，李祥敏被判处有期徒刑9年。 据韩联社报道，这是2024年“12·3”紧急戒严事件发生741天后，韩国迎来首例内乱案终审有罪判决。 韩国最高法院当天驳回特别检察组和李祥敏方面提出的上诉，维持二审判决。法院认...</div>
+                <div class="item-meta">中国新闻网 · 2026-12-14 17:45</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-15 08:42</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>

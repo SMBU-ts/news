@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI HOT 日报 · 2026-12-15</title>
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --ink:#0f172a; --muted:#64748b;
+    --line:#e7e9f0; --brand:#6366f1;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",
+      system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6;
+  }
+  a { color:inherit; text-decoration:none; }
+
+  /* Hero */
+  .hero {
+    background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 45%,#ec4899 100%);
+    color:#fff; padding:46px 24px 40px;
+  }
+  .hero-inner { max-width:1080px; margin:0 auto; }
+  .kicker {
+    font-size:13px; letter-spacing:2px; opacity:.85; text-transform:uppercase;
+    font-weight:600;
+  }
+  .hero h1 {
+    margin:6px 0 4px; font-size:clamp(28px,5vw,42px); font-weight:800; line-height:1.2;
+  }
+  .hero .sub { opacity:.92; font-size:15px; }
+  .stats { display:flex; flex-wrap:wrap; gap:14px; margin-top:24px; }
+  .stat {
+    background:rgba(255,255,255,.15); backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.25); border-radius:14px;
+    padding:14px 18px; min-width:120px;
+  }
+  .stat .n { font-size:30px; font-weight:800; line-height:1; }
+  .stat .l { font-size:12.5px; opacity:.9; margin-top:6px; }
+  .pills { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .pill {
+    display:inline-flex; align-items:center; gap:8px;
+    background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:7px 14px; font-size:13.5px; font-weight:600;
+  }
+  .pill i { width:9px; height:9px; border-radius:50%; display:inline-block; }
+
+  .fallback {
+    max-width:1080px; margin:14px auto 0; background:#fef3c7; color:#92400e;
+    border:1px solid #fde68a; border-radius:10px; padding:10px 14px; font-size:13.5px;
+  }
+
+  /* Nav */
+  nav {
+    position:sticky; top:0; z-index:20; background:rgba(246,247,251,.92);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+    padding:10px 16px;
+  }
+  nav .nav-inner { max-width:1080px; margin:0 auto; display:flex; flex-wrap:wrap; gap:8px; }
+  .nav-link {
+    display:inline-flex; align-items:center; gap:7px; font-size:13.5px; font-weight:600;
+    color:var(--ink); background:var(--card); border:1px solid var(--line);
+    border-radius:999px; padding:7px 13px; transition:.15s;
+  }
+  .nav-link:hover { border-color:var(--c); color:var(--c); }
+  .nav-count {
+    background:var(--c); color:#fff; font-size:11.5px; font-weight:700;
+    border-radius:999px; padding:1px 8px;
+  }
+
+  /* Body */
+  main { max-width:1080px; margin:0 auto; padding:28px 16px 60px; }
+  .section { margin-bottom:38px; scroll-margin-top:64px; }
+  .section-title {
+    display:flex; align-items:center; gap:10px; font-size:20px; font-weight:800;
+    margin:0 0 16px; padding-bottom:10px; border-bottom:2px solid var(--line);
+  }
+  .section-title .dot { width:12px; height:12px; border-radius:4px; }
+  .section-count {
+    margin-left:auto; font-size:14px; font-weight:700; color:var(--muted);
+    background:#eef0f6; border-radius:999px; padding:2px 12px;
+  }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:18px; display:flex; flex-direction:column; gap:10px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04); transition:.18s;
+    border-top:3px solid var(--c);
+  }
+  .card:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(15,23,42,.10); }
+  .card-top { display:flex; align-items:center; gap:10px; }
+  .num {
+    color:#fff; font-weight:800; font-size:14px; min-width:26px; height:26px;
+    border-radius:8px; display:inline-flex; align-items:center; justify-content:center; padding:0 6px;
+  }
+  .chip {
+    font-size:12px; font-weight:600; color:var(--c); background:color-mix(in srgb,var(--c) 12%,#fff);
+    border:1px solid color-mix(in srgb,var(--c) 30%,#fff);
+    border-radius:999px; padding:3px 10px; overflow:hidden; text-overflow:ellipsis;
+    white-space:nowrap; max-width:100%;
+  }
+  .card-title { margin:0; font-size:16.5px; font-weight:700; line-height:1.4; }
+  .card-title a:hover { color:var(--c); text-decoration:underline; }
+  .card-sum { margin:0; color:var(--muted); font-size:14px; flex:1; }
+  .read {
+    align-self:flex-start; font-size:13.5px; font-weight:700; color:var(--c);
+    border:1px solid color-mix(in srgb,var(--c) 35%,#fff); border-radius:10px;
+    padding:6px 12px; transition:.15s;
+  }
+  .read:hover { background:var(--c); color:#fff; }
+  .card-actions { display:flex; gap:8px; flex-wrap:wrap; align-self:flex-start; margin-top:2px; }
+  .summary-btn { font-family:inherit; line-height:inherit; background:transparent; cursor:pointer; margin:0; appearance:none; -webkit-appearance:none; }
+  .summary-btn:focus-visible { outline:2px solid var(--c); outline-offset:2px; }
+  .summary { margin-top:10px; padding:12px 14px; background:#f8fafc;
+      border-left:3px solid var(--c); border-radius:0 10px 10px 0;
+      font-size:13.5px; color:var(--ink); line-height:1.7; }
+  .empty {
+    background:var(--card); border:1px dashed var(--line); border-radius:16px;
+    padding:28px; text-align:center; color:var(--muted); font-size:14px;
+  }
+  /* 「安静日」：上游日报 sections 为空时展示 lead 概览 */
+  .quiet {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:34px 30px; text-align:center;
+  }
+  .quiet-title { font-size:20px; margin:0 0 12px; color:var(--ink); }
+  .quiet-body { font-size:14.5px; color:var(--ink); line-height:1.85; margin:0 0 10px; }
+  .quiet-meta { font-size:13px; color:var(--muted); margin:0; }
+
+  /* Footer */
+  footer {
+    max-width:1080px; margin:0 auto; padding:22px 16px 50px; color:var(--muted);
+    font-size:13px; border-top:1px solid var(--line); text-align:center;
+  }
+  footer a { color:var(--brand); font-weight:600; }
+  @media (max-width:560px) {
+    .stat { min-width:calc(50% - 7px); }
+    .grid { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="kicker">AI HOT 日报</div>
+      <h1>2026 年 12 月 15 日 · 星期二</h1>
+      <div class="sub">共 12 条 · 生成于 北京时间 2026 年 12 月 15 日 08:00 · 数据覆盖 2026-12-14 ~ 2026-12-15</div>
+      <div class="stats">
+        <div class="stat"><div class="n">12</div><div class="l">今日总条数</div></div><div class="stat"><div class="n">5</div><div class="l">固定版块</div></div><div class="stat"><div class="n">2</div><div class="l">模型发布/更新</div></div><div class="stat"><div class="n">6</div><div class="l">产品发布/更新</div></div><div class="stat"><div class="n">3</div><div class="l">行业动态</div></div><div class="stat"><div class="n">0</div><div class="l">论文研究</div></div><div class="stat"><div class="n">1</div><div class="l">技巧与观点</div></div>
+      </div>
+      <div class="pills">
+        <span class="pill" style="--c:#3b82f6"><i style="background:#3b82f6"></i>模型发布/更新 · 2</span><span class="pill" style="--c:#10b981"><i style="background:#10b981"></i>产品发布/更新 · 6</span><span class="pill" style="--c:#f59e0b"><i style="background:#f59e0b"></i>行业动态 · 3</span><span class="pill" style="--c:#8b5cf6"><i style="background:#8b5cf6"></i>论文研究 · 0</span><span class="pill" style="--c:#ec4899"><i style="background:#ec4899"></i>技巧与观点 · 1</span>
+      </div>
+    </div>
+  </header>
+  
+  <nav>
+    <div class="nav-inner"><a class="nav-link" href="#sec-0" style="--c:#3b82f6">模型发布/更新<span class="nav-count">2</span></a><a class="nav-link" href="#sec-1" style="--c:#10b981">产品发布/更新<span class="nav-count">6</span></a><a class="nav-link" href="#sec-2" style="--c:#f59e0b">行业动态<span class="nav-count">3</span></a><a class="nav-link" href="#sec-3" style="--c:#8b5cf6">论文研究<span class="nav-count">0</span></a><a class="nav-link" href="#sec-4" style="--c:#ec4899">技巧与观点<span class="nav-count">1</span></a></div>
+  </nav>
+  <main>
+    <section id="sec-0" class="section">
+      <h2 class="section-title" style="--c:#3b82f6">
+        <span class="dot" style="background:#3b82f6"></span>模型发布/更新
+        <span class="section-count">2</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">1</span>
+            <span class="chip" style="--c:#3b82f6">DeepSeek：API 更新日志</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新" target="_blank" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用</a>
+          </h3>
+          <p class="card-sum">DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，AP…</p>
+          <div class="card-actions">
+            <a class="read" href="https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-1" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-1" hidden>DeepSeek 将 V4.1 Flash 迭代至 V4.1-Flash-1214，网页端、App 与 API 同步更新，价格与调用方式不变。新模型由英伟达 GPU 与昇腾 950DT 联合训练，重点强化自动电脑操作与并行工具调用，并适配 Claude Code、Codex 等框架。官方基准：Terminal Bench 4.1 61.1、OSWorld V2.1 83.3。</div>
+        </article>
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">2</span>
+            <span class="chip" style="--c:#3b82f6">X：可灵 Kling AI (@Kling_ai)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/Kling_ai/status/2132491106470564172" target="_blank" rel="noopener noreferrer">可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频</a>
+          </h3>
+          <p class="card-sum">可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/Kling_ai/status/2132491106470564172" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-2" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-2" hidden>可灵发布视频模型 Kling 4.5 Preview，向订阅会员及部分企业客户和开发者开放，后者可用 API 与 MCP、CLI。单次可生成最长 45 秒视频，提示词上限升至 16,000 token，新增 480p 草稿模式，可先验证创意再出 1080p 正片；对白、音乐和人声随剧情演进，新增 18 种语言。会员优惠价 480p 最低 0.11 元/秒、1080p 最低 0.57 元/秒。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-1" class="section">
+      <h2 class="section-title" style="--c:#10b981">
+        <span class="dot" style="background:#10b981"></span>产品发布/更新
+        <span class="section-count">6</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">3</span>
+            <span class="chip" style="--c:#10b981">OpenAI 官网动态</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面</a>
+          </h3>
+          <p class="card-sum">OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字…</p>
+          <div class="card-actions">
+            <a class="read" href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-3" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-3" hidden>OpenAI 推出 Skydive，内置于 macOS ChatGPT 应用。用户语音或文字下达指令，即可实时看它点击、输入、导航桌面应用，随时可打断改向，还能叠加屏幕图形。官方称速度比现有 computer use 快 10 倍以上，默认档响应比 GPT-6.1 Terra Fast 快 17 倍。即日起向欧洲经济区、英国、瑞士以外 Pro 及全球 Business Premium 用户推出。</div>
+        </article>
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">4</span>
+            <span class="chip" style="--c:#10b981">X：Gemini (@GeminiApp)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/GeminiApp/status/2132522045238051174" target="_blank" rel="noopener noreferrer">Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新</a>
+          </h3>
+          <p class="card-sum">Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/GeminiApp/status/2132522045238051174" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-4" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-4" hidden>Google 在 Gemini 应用上线新智能体体验：单一持续会话，可在同一线程交接多项任务并继续聊天，主动推送定制晨间简报与紧急提醒。连接 Gmail 与日历后，它结合个人上下文工作，实时展示进度，行动前征求确认。免费开放，英语版首发美国、加拿大、澳大利亚，加拿大法语及韩国韩语同步上线，面向 18 岁以上个人账号，覆盖网页与移动端；美国用户还可让它致电本地商家、用 Google Pay 结账。</div>
+        </article>
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">5</span>
+            <span class="chip" style="--c:#10b981">X：ChatGPT (@ChatGPT)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/ChatGPT/status/2132537083780825269" target="_blank" rel="noopener noreferrer">ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理</a>
+          </h3>
+          <p class="card-sum">ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/ChatGPT/status/2132537083780825269" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-5" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-5" hidden>OpenAI 将 ChatGPT 的 Chat 与 Work 合并为统一对话体验，可在同一对话从快速提问直接转入建站、做幻灯片或网页任务。Instant 模式遇到复杂任务会自动启用更高推理，可用滑块调整思考深度；开启更高推理后，任意模型均可使用内置浏览器，在云端创建编辑文件。12 月 14 日起先推 Pro 用户，本周稍晚覆盖 Plus 与 Business；聊天与 Codex 的额度也合并共用。</div>
+        </article>
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">6</span>
+            <span class="chip" style="--c:#10b981">X：Google (@Google)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/Google/status/2132523568323870951" target="_blank" rel="noopener noreferrer">Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言</a>
+          </h3>
+          <p class="card-sum">Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/Google/status/2132523568323870951" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-6" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-6" hidden>Google 在 Android 与 iOS 的 Gemini Live 推出新一代智能体，由 Gemini 4 Live 驱动，面向 70 多种语言和方言免费开放。可在不中断语音对话时并行交代多项任务；可开摄像头或共享屏幕，把所见内容整理为 Docs 或 Sheets；挂断后任务仍在 Gmail、日历、Drive 继续执行。谷歌称过去半年 Gemini Live 日活翻倍、语音提速超 30%。</div>
+        </article>
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">7</span>
+            <span class="chip" style="--c:#10b981">Claude：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://claude.com/blog/make-widgets" target="_blank" rel="noopener noreferrer">Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件</a>
+          </h3>
+          <p class="card-sum">Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等…</p>
+          <div class="card-actions">
+            <a class="read" href="https://claude.com/blog/make-widgets" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-7" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-7" hidden>Anthropic 为 Claude 推出测试版主屏小组件，支持 iPhone、iPad 与 Android，Pro、Max、Ultra 可用。用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接已授权应用或网站。应用关闭时组件每 15 至 60 分钟刷新，七天未打开应用则暂停；创建组件计入套餐用量，需 iOS 26.4 或 Android 12 以上，暂不能分享。</div>
+        </article>
+        <article class="card" style="--c:#10b981">
+          <div class="card-top">
+            <span class="num" style="background:#10b981">8</span>
+            <span class="chip" style="--c:#10b981">X：Logan Kilpatrick (@OfficialLoganK)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/OfficialLoganK/status/2132529795909259707" target="_blank" rel="noopener noreferrer">Gemini 应用上线 Agent 优先的新体验</a>
+          </h3>
+          <p class="card-sum">Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/OfficialLoganK/status/2132529795909259707" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-8" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-8" hidden>Logan Kilpatrick 宣布 Gemini 应用上线全新 Agent 优先体验：围绕单一连续会话线程展开，一直在同一线程协作，无需反复新建对话；新增 iMessage 集成，可通过短信访问 Gemini 并交办任务，还能基于已连接的个人上下文主动推送提醒。免费开放，美、加、澳英语用户及加拿大法语、韩国韩语用户优先使用。他称已测试数周，体验「像魔法一样」。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-2" class="section">
+      <h2 class="section-title" style="--c:#f59e0b">
+        <span class="dot" style="background:#f59e0b"></span>行业动态
+        <span class="section-count">3</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">9</span>
+            <span class="chip" style="--c:#f59e0b">404 Media（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/" target="_blank" rel="noopener noreferrer">解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练</a>
+          </h3>
+          <p class="card-sum">newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购…</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-9" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-9" hidden>404 Media 据新解封法庭文件报道，Meta 去年曾计划在得克萨斯一处「超级站点」扫描并销毁至少 300 万本书训练 AI，内部代号「Project Vellum」。Anthropic 版权案中法院认定盗版训练违法、买书扫描合法后，Meta 停用盗版数据集，并考虑收购书店与私人藏书、雇承包商拆书扫描。高管文件称停用受影响数据集将损失约 600 万本书及几乎所有高质量 STEM 数据。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">10</span>
+            <span class="chip" style="--c:#f59e0b">IT之家·人工智能</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.ithome.com/1/041/828.htm" target="_blank" rel="noopener noreferrer">微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击</a>
+          </h3>
+          <p class="card-sum">路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 8…</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.ithome.com/1/041/828.htm" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-10" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-10" hidden>路透社报道，微软 IIS 近期曝出漏洞后，NASA、能源部等约 80 个联邦、州和地方机构遭黑客攻击，攻击中使用了 AI 工具。SocRadar 称借助 AI 攻击者速度最高达过去的 100 倍；两名黑客不慎将自身数据暴露在网上，令多家安全公司发现入侵。受害机构还有国家公园管理局、橡树岭国家实验室、橡树岭实验室等；专利商标局称 12 月 10 日发现影响有限的蓄意入侵，无敏感数据泄露证据。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">11</span>
+            <span class="chip" style="--c:#f59e0b">X：Rohan Paul (@rohanpaul_ai)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/rohanpaul_ai/status/2132268402618343702" target="_blank" rel="noopener noreferrer">Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU</a>
+          </h3>
+          <p class="card-sum">Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 A…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/rohanpaul_ai/status/2132268402618343702" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-11" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-11" hidden>研究者 Will DePue 发布 Checkpoint Forensics 更新，将取证的中国 AI 实验室从四家扩至六家，估算中国运营方可获约 12.6 万块 Blackwell GPU，其中 2.7 万至 4 万块在中国境内，其余约 8.5 万块在亚洲离岸。基于 16 个带指纹的开源模型案例，报告推算共享池约需 1.1 万块、独立池中位数 19,576 块，并发现伪装硬件与网络瓶颈迹象。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-3" class="section">
+      <h2 class="section-title" style="--c:#8b5cf6">
+        <span class="dot" style="background:#8b5cf6"></span>论文研究
+        <span class="section-count">0</span>
+      </h2>
+      <div class="empty">本版块今日暂无条目</div>
+    </section>
+    <section id="sec-4" class="section">
+      <h2 class="section-title" style="--c:#ec4899">
+        <span class="dot" style="background:#ec4899"></span>技巧与观点
+        <span class="section-count">1</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">12</span>
+            <span class="chip" style="--c:#ec4899">Apple：Newsroom（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/" target="_blank" rel="noopener noreferrer">Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持</a>
+          </h3>
+          <p class="card-sum">Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改…</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-12" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-12" hidden>苹果随 27.3 软件更新发布 Siri AI 的 10 项用法，覆盖 iPhone、iPad 与 Mac。含邮件批量整理（单次最多 1000 封）、照片整理、日历冲突时提出新时间、Safari 标签管理并问答网页、健康数据查询、回溯历史对话、Mac 桌面整理或清理一月未开文件、iPad 相机识别课表批量建日程、Apple Pencil 双击圈选比价等。新增繁体中文、挪威语、土耳其语、越南语</div>
+        </article>
+        </div>
+    </section>
+  </main>
+  <footer>
+    本日报共 <strong>12</strong> 条 · 数据来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener noreferrer">aihot.virxact.com</a>
+    
+  </footer>
+  <script>
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.summary-btn'); if(!b) return;
+    var el = document.getElementById(b.getAttribute('data-target')); if(!el) return;
+    var open = el.hasAttribute('hidden');
+    if(open){ el.removeAttribute('hidden'); } else { el.setAttribute('hidden',''); }
+    b.setAttribute('aria-expanded', String(open));
+  });
+  </script>
+</body>
+</html>
