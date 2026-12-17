@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日热搜 · 2026-12-17</title>
+<meta name="description" content="2026-12-17 每日热搜汇总：分 5 个平台各取 24 小时内综合排名前 10，共 50 条热点，含热度指数、来源与原文链接。">
+<style>
+  :root { --bg:#f6f7fb; --card:#ffffff; --ink:#0f172a; --muted:#64748b;
+    --line:#e7e9f0; --brand:#f43f5e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",
+      system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg);
+      color:var(--ink); line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+
+  .hero { position:relative; overflow:hidden; color:#fff; padding:48px 24px 42px;
+      background:linear-gradient(125deg,#f43f5e 0%,#fb7185 45%,#f59e0b 120%); }
+  .hero::after { content:"🔥"; position:absolute; right:20px; top:-6px; font-size:150px;
+      opacity:.14; transform:rotate(8deg); }
+  .hero-inner { position:relative; z-index:1; max-width:1080px; margin:0 auto; }
+  .kicker { display:inline-flex; align-items:center; gap:8px; font-size:12.5px;
+      letter-spacing:2px; font-weight:700; text-transform:uppercase;
+      background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.32);
+      padding:6px 14px; border-radius:999px; }
+  .hero h1 { margin:14px 0 6px; font-size:clamp(26px,5vw,42px); font-weight:850; line-height:1.15; }
+  .hero .sub { opacity:.95; font-size:14.5px; }
+  .hero .sub b { font-weight:700; }
+  .pstats { display:flex; flex-wrap:wrap; gap:9px; margin-top:20px; }
+  .pstat { display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600;
+      background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.3);
+      border-radius:999px; padding:6px 13px; }
+  .pstat i { width:8px; height:8px; border-radius:50%; background:var(--pc); display:inline-block;
+      box-shadow:0 0 0 2px rgba(255,255,255,.5); }
+
+  main { max-width:1080px; margin:0 auto; padding:24px 16px 60px; }
+  .toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-bottom:20px; }
+  .sortgroup { display:inline-flex; background:var(--card); border:1px solid var(--line);
+      border-radius:999px; padding:3px; }
+  .sort-btn { font:inherit; cursor:pointer; border:0; background:transparent; color:var(--muted);
+      font-size:13.5px; font-weight:700; padding:7px 15px; border-radius:999px; transition:.15s; }
+  .sort-btn.active { background:var(--brand); color:#fff; }
+  .expand-all { margin-left:auto; font:inherit; cursor:pointer; font-size:13.5px; font-weight:700;
+      color:var(--brand); background:var(--card); border:1px solid color-mix(in srgb,var(--brand) 35%,#fff);
+      border-radius:11px; padding:8px 15px; transition:.15s; }
+  .expand-all:hover { background:var(--brand); color:#fff; }
+
+  .psec { margin-bottom:28px; }
+  .psec-h { display:flex; align-items:center; gap:10px; font-size:17px; font-weight:800;
+      color:var(--ink); margin:0 0 14px; padding-left:12px; border-left:5px solid var(--c); }
+  .psec-h .dot { width:10px; height:10px; border-radius:50%; background:var(--c); display:inline-block; }
+  .psec-count { font-size:12.5px; font-weight:700; color:var(--muted);
+      background:#eef0f6; border-radius:999px; padding:2px 10px; }
+  #wrap.flat .psec { margin-bottom:0; }
+  #wrap.flat .psec-h { display:none; }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .card { position:relative; background:var(--card); border:1px solid var(--line);
+      border-radius:16px; padding:18px; display:flex; flex-direction:column; gap:11px;
+      box-shadow:0 1px 2px rgba(15,23,42,.04); border-top:3px solid var(--c); transition:.18s; }
+  .card:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(15,23,42,.10); }
+  .card-top { display:flex; align-items:center; gap:9px; flex-wrap:wrap; }
+  .num { color:#fff; font-weight:850; font-size:14px; min-width:26px; height:26px; border-radius:8px;
+      display:inline-flex; align-items:center; justify-content:center; padding:0 6px;
+      background:linear-gradient(135deg,var(--brand),#fb7185); }
+  .card:nth-child(1) .num, .card:nth-child(2) .num, .card:nth-child(3) .num {
+      background:linear-gradient(135deg,#f59e0b,#f43f5e); box-shadow:0 3px 10px rgba(244,63,94,.4); }
+  .chip { font-size:12px; font-weight:700; color:var(--c);
+      background:color-mix(in srgb,var(--c) 12%,#fff); border:1px solid color-mix(in srgb,var(--c) 30%,#fff);
+      border-radius:999px; padding:3px 10px; }
+  .hot { margin-left:auto; font-size:12.5px; font-weight:800; color:#c2410c;
+      background:#fff7ed; border:1px solid #fed7aa; border-radius:999px; padding:3px 10px; white-space:nowrap; }
+  .card-title { margin:0; font-size:16.5px; font-weight:750; line-height:1.42; }
+  .card-title a:hover { color:var(--c); text-decoration:underline; }
+  .card-actions { display:flex; gap:8px; flex-wrap:wrap; align-self:flex-start; margin-top:auto; }
+  .read { font-size:13.5px; font-weight:700; color:var(--c);
+      border:1px solid color-mix(in srgb,var(--c) 35%,#fff); border-radius:10px; padding:6px 12px; transition:.15s; }
+  .read:hover { background:var(--c); color:#fff; }
+  .sum-btn { font-family:inherit; line-height:inherit; background:transparent; cursor:pointer;
+      margin:0; appearance:none; -webkit-appearance:none; }
+  .sum-btn:focus-visible { outline:2px solid var(--c); outline-offset:2px; }
+  .summary { padding:12px 14px; background:#fff7f8; border-left:3px solid var(--brand);
+      border-radius:0 10px 10px 0; font-size:13.5px; color:var(--ink); line-height:1.7; }
+  .empty { background:var(--card); border:1px dashed var(--line); border-radius:16px;
+      padding:30px; text-align:center; color:var(--muted); font-size:14px; }
+
+  .backline { max-width:1080px; margin:16px auto 0; padding:0 16px; }
+  .backline a { font-size:13.5px; font-weight:600; color:var(--brand); }
+  footer { max-width:1080px; margin:0 auto; padding:22px 16px 50px; color:var(--muted);
+      font-size:13px; border-top:1px solid var(--line); text-align:center; }
+  @media (max-width:560px) { .grid { grid-template-columns:1fr; }
+      .expand-all { margin-left:0; } .hot { margin-left:0; } }
+</style>
+</head>
+<body>
+  <header class="hero"><div class="hero-inner">
+    <div class="kicker">🔥 每日热搜汇总</div>
+    <h1>2026 年 12 月 17 日 · 共 50 条热点</h1>
+    <div class="sub">统计范围 <b>12-16 09:41 ~ 12-17 09:41</b> · 更新于北京时间 <b>2026-12-17 09:41</b> · 聚合 5 个平台，每平台各取综合排名前 10</div>
+    <div class="pstats"><span class="pstat" style="--pc:#2932e1"><i></i>百度 · 10</span><span class="pstat" style="--pc:#0084ff"><i></i>知乎 · 10</span><span class="pstat" style="--pc:#ff8200"><i></i>微博 · 10</span><span class="pstat" style="--pc:#f04142"><i></i>今日头条 · 10</span><span class="pstat" style="--pc:#fb7299"><i></i>哔哩哔哩 · 10</span></div>
+  </div></header>
+  <div class="backline"><a href="../index.html">← 返回当日汇总</a></div>
+  <main>
+    <div class="toolbar">
+      <div class="sortgroup">
+        <button type="button" class="sort-btn active" data-view="section">分栏查看</button>
+        <button type="button" class="sort-btn" data-view="flat">平铺全部</button>
+      </div>
+      <button type="button" class="expand-all" data-state="collapsed">展开全部摘要</button>
+    </div>
+    <div id="wrap">
+        <section class="psec" data-platform="百度" style="--c:#2932e1">
+          <div class="psec-h">
+            <span class="dot"></span>百度 热榜
+            <span class="psec-count">TOP 10</span>
+          </div>
+          <div class="grid">
+          <article class="card" data-hot="0.0" data-rank="1" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">1</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%86%E6%BB%A1%E7%BB%93%E6%9D%9F%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">习近平圆满结束出席G20峰会</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%86%E6%BB%A1%E7%BB%93%E6%9D%9F%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-1" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-1" hidden>当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。前往机场途中，华侨华人和留学生代表挥舞中美两国国旗，祝贺习近平主席出席峰会圆满成功。峰会期间，习近平同美国总统特朗普举行会晤并出席其晚宴。</div>
+          </article>
+          <article class="card" data-hot="0.0" data-rank="2" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">2</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">个人养老金1.2万元额度将清零</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-2" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-2" hidden>2026年进入最后两周，个人养老金每年1.2万元的缴存额度即将清零。按现行规则，额度按自然年度计算，当年未用不能补缴。工行、建行、中信、浦发等十余家银行上线缴存激励，叠加最高可达500元。专家提醒先算节税账、流动性账、产品账，并警惕灰色返现陷阱。</div>
+          </article>
+          <article class="card" data-hot="0.0" data-rank="3" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">3</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%EF%BC%81%E5%85%A8%E5%9B%BD%E5%B0%86%E8%BF%9B%E5%85%A5%E5%86%B7%E5%86%BB%E6%9C%9F&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">史上最强厄尔尼诺！全国将进入冷冻期</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%EF%BC%81%E5%85%A8%E5%9B%BD%E5%B0%86%E8%BF%9B%E5%85%A5%E5%86%B7%E5%86%BB%E6%9C%9F&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-3" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-3" hidden>国家气候中心监测显示，今年9月超强厄尔尼诺事件正式形成，是1950年有监测记录以来最强一次。专家称其带来暖背景下的强寒潮，今冬冷暖起伏大、寒潮频次偏多，12月上旬后期至1月上旬总体偏冷。中央经济工作会议已提出做好超强厄尔尼诺应对。</div>
+          </article>
+          <article class="card" data-hot="0.0" data-rank="4" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">4</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">数读消费市场新动向</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-4" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-4" hidden>12月15日国新办发布会介绍，前11个月旅游类、信息类服务零售额增长超过10%，服务零售额同比增长4.9%，快于商品零售额4.1个百分点；社会消费品零售总额同比增长2.5%。消费正从以商品消费为主向商品和服务消费并重转变，文旅、体育、健康等服务消费成为增长支撑。</div>
+          </article>
+          <article class="card" data-hot="0.0" data-rank="5" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">5</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%8F%91%E5%9E%8B%E4%B8%89%E4%BB%B6%E5%A5%97%E6%9D%80%E7%96%AF%E4%BA%86&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">千禧年发型三件套杀疯了</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%8F%91%E5%9E%8B%E4%B8%89%E4%BB%B6%E5%A5%97%E6%9D%80%E7%96%AF%E4%BA%86&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-5" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-5" hidden>12月中旬，抖音话题“千禧年发型独家改造中”走红，创作者用AI模板把照片改成斜刘海、刺头、彩色发夹等造型。小红书上爸爸给女儿扎非主流发型的笔记获42万赞，发型师也以“古早发型”为题拆解技术。业内提醒，AI渲染的发量与蓬松度超出真实剪发效果。</div>
+          </article>
+          <article class="card" data-hot="0.0" data-rank="6" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">6</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E5%90%B4%E5%85%8B%E7%BE%A4%E3%80%81%E6%98%8E%E9%81%93%E7%AD%89%E9%81%AD%E5%A8%81%E8%83%81+%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">吴克群、明道等遭威胁 国台办回应</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E5%90%B4%E5%85%8B%E7%BE%A4%E3%80%81%E6%98%8E%E9%81%93%E7%AD%89%E9%81%AD%E5%A8%81%E8%83%81+%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-6" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-6" hidden>吴克群、明道等台湾艺人以正式代表身份参加中国文联十二大、中国作协十一大，台陆委会扬言开罚，吴克群回应“罚再多我都愿意”。12月16日国台办发言人陈斌华表示，民进党当局对应邀参会的台湾同胞进行威胁、阻挠两岸正常文化交流，不得人心，欢迎更多台湾文艺工作者参与中华文艺事业。</div>
+          </article>
+          <article class="card" data-hot="0.0" data-rank="7" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">7</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85+%E9%97%A8%E5%BA%97%E8%A2%AB%E6%B0%B8%E4%B9%85%E5%85%B3%E5%81%9C&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">女子带狗吃自助火锅 门店被永久关停</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85+%E9%97%A8%E5%BA%97%E8%A2%AB%E6%B0%B8%E4%B9%85%E5%85%B3%E5%81%9C&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-7" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-7" hidden>12月15日，网友反映南京十尾鲜自助小火锅门店有顾客让宠物狗趴坐座位陪同就餐。品牌方致歉并宣布永久关停涉事万谷慧店，对店长及管理组通报处理，同时段顾客可退款。辖区派出所16日表示，将依据《南京市养犬管理条例》调查取证后依法处理，该条例规定不得携犬进入饭店等公共场所。</div>
+          </article>
+          <article class="card" data-hot="0.0" data-rank="8" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">8</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E6%9D%A5%E4%B8%AD%E5%9B%BD15%E5%A4%A9+%E5%8D%B0%E5%BA%A6%E5%A5%B3%E5%AD%A9%E7%A0%B4%E9%98%B2%E4%BA%86&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">来中国15天 印度女孩破防了</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E6%9D%A5%E4%B8%AD%E5%9B%BD15%E5%A4%A9+%E5%8D%B0%E5%BA%A6%E5%A5%B3%E5%AD%A9%E7%A0%B4%E9%98%B2%E4%BA%86&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-8" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-8" hidden>印度女演员米拉·乔普拉在社交平台分享来华15天见闻，称凌晨1点还能看到女孩骑车、购物时物品放一小时仍在原地、街道几乎无垃圾、所到城市空气质量指数不超过50。帖文阅读量超70万，引发印度网友热议。她称中国像“另一个宇宙”，发展已超越欧美。</div>
+          </article>
+          <article class="card" data-hot="0.0" data-rank="9" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">9</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%B6%A8%E8%B6%853%25+%E5%8D%8A%E5%AF%BC%E4%BD%93%E3%80%81%E5%AD%98%E5%82%A8%E8%82%A1%E5%A4%A7%E7%88%86%E5%8F%91&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">英伟达涨超3% 半导体、存储股大爆发</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%B6%A8%E8%B6%853%25+%E5%8D%8A%E5%AF%BC%E4%BD%93%E3%80%81%E5%AD%98%E5%82%A8%E8%82%A1%E5%A4%A7%E7%88%86%E5%8F%91&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-9" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-9" hidden>当地时间12月16日，美股三大指数集体收涨，纳指涨1.48%，费城半导体指数大涨5.99%。存储与芯片股集体走强，闪迪、希捷科技、西部数据均涨超11%，ARM涨超9%，英伟达涨超3%。热门中概股多数下跌，纳斯达克中国金龙指数跌0.55%，理想汽车跌4%。</div>
+          </article>
+          <article class="card" data-hot="0.0" data-rank="10" data-platform="百度" style="--c:#2932e1">
+            <div class="card-top">
+              <span class="num">10</span>
+              <span class="chip">百度</span>
+              <span class="hot" title="热度指数">🔥 —</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://m.baidu.com/s?word=%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E5%85%AD%E5%BC%A0%E7%BD%91+%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">看不见的六张网 托起热气腾腾的日子</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://m.baidu.com/s?word=%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E5%85%AD%E5%BC%A0%E7%BD%91+%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90&amp;sa=fyb_news" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-10" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-10" hidden>人民日报客户端报道，“六张网”即水网、新型电网、算力网、新一代通信网、城市地下管网和物流网，既是现代化基础设施，也是民生网。今年相关建设投资规模超过7万亿元。“十五五”时期将建设改造燃气、供排水、供热等管网约77万公里，国家水网建设投资将超6万亿元。</div>
+          </article>
+          </div>
+        </section>
+        <section class="psec" data-platform="知乎" style="--c:#0084ff">
+          <div class="psec-h">
+            <span class="dot"></span>知乎 热榜
+            <span class="psec-count">TOP 10</span>
+          </div>
+          <div class="grid">
+          <article class="card" data-hot="26860000.0" data-rank="1" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">1</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 2686 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/2116561077471286361" target="_blank" rel="noopener noreferrer">特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/2116561077471286361" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-11" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-11" hidden>据中新社报道，当地时间12月15日晚，习近平在迈阿密多拉尔庄园出席特朗普举行的晚宴。特朗普表示，美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，实现互利共赢。习近平阐述了关于台湾问题的立场，特朗普称美方对台政策不变。两国元首还就日本、朝鲜半岛问题交换意见。</div>
+          </article>
+          <article class="card" data-hot="15120000.0" data-rank="2" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">2</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 1512 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/2116576005494137742" target="_blank" rel="noopener noreferrer">网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/2116576005494137742" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-12" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-12" hidden>12月16日，千万粉丝网红博主“宫百万”回应所养孟加拉白虎被带走一事。 该博主称，目前正与乌克兰当地动保组织协商“乐捐”金额；并称此前多次遭动保举报证件和扰民，均因“证件合法、邻居签字同意”未获认定。本次指控涉及让白虎舔玩具刀、把手放进虎口等情节。 她表示，后续最优解是把虎带回中国，迪拜为次选，目前已接洽一家大型动物园准备入股，具体安排将另行公示。 据了解，“宫百万”是B站、抖音等平台动物类博主…</div>
+          </article>
+          <article class="card" data-hot="5200000.0" data-rank="3" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">3</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 520 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/2116285932609594302" target="_blank" rel="noopener noreferrer">怎样看待一年多内充电宝已迎三次标准变化，成了「年抛」，消费者只能被迫反复买单？商家该负责售后吗？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/2116285932609594302" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-13" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-13" hidden>一个几百元的充电宝，正常能用三年以上。但一年多时间内，有人已经换了三种：第一种，无3C认证；去年6月换了第二种，有3C认证；今年3月换了第三种，有3C认证、有追溯二维码。 如今，民航局就充电宝新规征求意见，要求“3C+新国标”双达标。也就是说，拿认证编号一查，不符合新国标（GB 47372-2026）的充电宝，明年可能就上不了飞机。 ▲手机充电宝、磁吸无线充电宝、3C充电宝。图据视觉中国 不到一…</div>
+          </article>
+          <article class="card" data-hot="3530000.0" data-rank="4" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">4</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 353 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/2116707029028958220" target="_blank" rel="noopener noreferrer">胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/2116707029028958220" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-14" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-14" hidden>胖东来发布“卡蓓诺洗发水”阶段性调查报告，回应品牌来源、品质及价格等质疑：经核查，卡蓓诺洗发水是日本株式会社科思美碧优蒂生产，国内注册人为广州市平辰贸易有限公司，该商品原液在日本生产，洗发水原产地为日本，另已委托三方专业检测机构对该产品进行防脱发人体功效评价、委托三方专业调研机构进行顾客实际使用情况及市场调研。关于该品牌及行业商品的成本分析验证需进一步调研核实，在此期间，会对该品牌商品进行暂时下…</div>
+          </article>
+          <article class="card" data-hot="2710000.0" data-rank="5" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">5</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 271 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/2116605824663556729" target="_blank" rel="noopener noreferrer">如何看待《复仇者联盟5》开分6.3，系列最低，高了还是低了？实至名归吗？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/2116605824663556729" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-15" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-15" hidden>12月16日《复仇者联盟5：毁灭之日》在中国内地上映，豆瓣开分6.3，超2.5万人评价，三星占比近四成。对比《复联4》8.5分、《复联1》8.3分、《复联3》8.1分、《复联2》7.5分，创系列最低。影片首日票房2.6亿元，排片占比74.8%，烂番茄新鲜度51%。</div>
+          </article>
+          <article class="card" data-hot="2310000.0" data-rank="6" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">6</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 231 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/2116464003002152082" target="_blank" rel="noopener noreferrer">英伟达一度跌破每股 120 美元， 股价较历史高点腰斩，市值蒸发 2.9 万亿美元，哪些信息值得关注？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/2116464003002152082" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-16" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-16" hidden>英伟达股价从历史高位腰斩，仅用了不到50个交易日。 美东时间12月15日，英伟达股价下跌3.56%，跌破每股120美元，原因是该公司正面临日益加剧的国会审查、内部控制问题，以及投资者对AI行业健康状况的担忧。 据道琼斯市场数据，截至周二收盘，英伟达股价已较10月6日创下的收盘高点下跌50%，仅仅历时49个交易日，在此期间，公司市值累计蒸发2.9万亿美元（约合人民币19.43万亿元）。（财联社，希…</div>
+          </article>
+          <article class="card" data-hot="2110000.0" data-rank="7" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">7</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 211 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/2116304763230876242" target="_blank" rel="noopener noreferrer">如何看待比亚迪与巴西工厂建筑公司取消合同？可能是受哪些因素影响？对比亚迪出海业务有何影响？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/2116304763230876242" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-17" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-17" hidden>比亚迪12月15日宣布终止与巴西巴伊亚州卡马萨里工厂扩建承包商Falcão Engenharia e Soluções的合同。此前12月11日，三名受雇于该承包商的中国工人爬上厂房屋顶抗议欠薪，称部分人三个月未领到工资、每周工作达81小时。比亚迪称抗议者非其直接员工，要求承包商妥善处理。</div>
+          </article>
+          <article class="card" data-hot="2010000.0" data-rank="8" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">8</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 201 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/2116551503343382643" target="_blank" rel="noopener noreferrer">百度文心智能体平台宣布 12 月 31 日停运，背后有何考量？目前各大厂的智能体业务布局有何变化？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/2116551503343382643" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-18" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-18" hidden>百度文心智能体平台日前发布停服公告：平台将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用，用户如有需要请提前做好备份及迁移。 ​ 百度文心智能体平台发布停服公告：平台将于12月31日0点停止运营，用户如有需要请提前做好备份及迁移</div>
+          </article>
+          <article class="card" data-hot="1960000.0" data-rank="9" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">9</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 196 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/533556864" target="_blank" rel="noopener noreferrer">张无忌身怀两大神功都无法打败少林三位神僧，为什么阳顶天可以？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/533556864" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-19" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-19" hidden>原著中渡厄曾说，若非识得阳顶天，自己不致成为独眼之人，师兄弟三人也不必枯坐三十余年禅。阳顶天击败的是三十多年前金刚伏魔圈尚未大成的三渡；张无忌三闯伏魔圈时，三渡已心意相通、阵法浑若一体，且张无忌先后携杨逍、殷天正和周芷若助阵，仍未能破阵。</div>
+          </article>
+          <article class="card" data-hot="1940000.0" data-rank="10" data-platform="知乎" style="--c:#0084ff">
+            <div class="card-top">
+              <span class="num">10</span>
+              <span class="chip">知乎</span>
+              <span class="hot" title="热度指数">🔥 194 万热度</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.zhihu.com/question/2116446911280501135" target="_blank" rel="noopener noreferrer">全球变暖正在让毛乌素沙漠消失，为啥大家还认为变暖是坏事？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.zhihu.com/question/2116446911280501135" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-20" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-20" hidden>毛乌素沙地由黄变绿主因并非全球变暖，而是数十年治沙：草方格固沙、飞播造林、禁牧休牧与“三北”工程。目前毛乌素沙地约80%实现覆绿，陕西榆林沙化土地治理率达93.24%。气温升高虽让部分区域降水略有增加，但同时带来极端高温、干旱与冰川退缩等风险。</div>
+          </article>
+          </div>
+        </section>
+        <section class="psec" data-platform="微博" style="--c:#ff8200">
+          <div class="psec-h">
+            <span class="dot"></span>微博 热榜
+            <span class="psec-count">TOP 10</span>
+          </div>
+          <div class="grid">
+          <article class="card" data-hot="1100000.0" data-rank="1" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">1</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 110.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%A2%AB35%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E6%B3%BC%E5%86%B7%E6%B0%B4%23" target="_blank" rel="noopener noreferrer">高市早苗被35分钟日美会谈泼冷水</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%A2%AB35%E5%88%86%E9%92%9F%E6%97%A5%E7%BE%8E%E4%BC%9A%E8%B0%88%E6%B3%BC%E5%86%B7%E6%B0%B4%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-21" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-21" hidden>当地时间12月15日，日本首相高市早苗在迈阿密与特朗普会谈约35分钟，美方当天未发布消息，双方也未公布新的经贸成果。高市此行带去为期5年、总额66.3万亿日元的防卫预算方案，抵美时机场无高级官员迎接、未铺红毯。特朗普在G20公开场合仅称其为“日本的领导人”。</div>
+          </article>
+          <article class="card" data-hot="770000.0" data-rank="2" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">2</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 77.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%23" target="_blank" rel="noopener noreferrer">民航局回应充电宝新规</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-22" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-22" hidden>12月16日民航局回应充电宝乘机新规：征求意见稿施行日期尚未确定，将广泛听取意见，为生产企业和旅客预留合理过渡期；现阶段执行政策不变，CCC标识清晰、非召回型号、额定能量合规的充电宝仍可随身携带。新规拟要求境内购买充电宝符合新国标，意见反馈12月24日截止。</div>
+          </article>
+          <article class="card" data-hot="640000.0" data-rank="3" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">3</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 64.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80%23" target="_blank" rel="noopener noreferrer">两场峰会中国主张如一</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-23" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-23" hidden>从11月深圳APEC会议到12月迈阿密G20峰会，不到一个月内两场多边会议相继举行。中方在APEC倡导开放、创新、合作，在G20提出筑牢稳健强韧增长基础、营造开放包容增长环境、拓展合作共赢增长路径三点主张。学者认为两场会议功能不同，中国坚持多边贸易体制的立场一贯。</div>
+          </article>
+          <article class="card" data-hot="630000.0" data-rank="4" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">4</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 63.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82%23" target="_blank" rel="noopener noreferrer">圆明园出现罕见冰蝴蝶景观</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-24" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-24" hidden>近日圆明园出现罕见“冰蝴蝶”景观：枯枝上附着一簇簇薄如蝉翼的白色冰晶。园方工程师介绍，这是该现象首次在圆明园大量出现，出现区域种植的是引种的蓝萼香茶菜，尚处培育阶段且不对外开放。冰蝴蝶需低温、较大湿度与合适风力共同作用，多在12月至次年2月形成。</div>
+          </article>
+          <article class="card" data-hot="290000.0" data-rank="5" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">5</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 29.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23C%E7%BD%97%E7%94%9F%E6%B6%AF991%E7%90%83%23" target="_blank" rel="noopener noreferrer">C罗生涯991球</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23C%E7%BD%97%E7%94%9F%E6%B6%AF991%E7%90%83%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-25" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-25" hidden>沙特联第16轮，利雅得胜利客场4比2击败费哈。41岁的C罗第66分钟头球破门，经VAR改判有效，第83分钟再补射得手完成梅开二度，职业生涯正式比赛进球达到991球，距千球仅差9球。他赛后发文称“停不下来，也不会停下来”。</div>
+          </article>
+          <article class="card" data-hot="290000.0" data-rank="6" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">6</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 29.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3%23" target="_blank" rel="noopener noreferrer">中国首次迈入极高人类发展水平</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-26" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-26" hidden>联合国开发计划署12月1日发布的《2026年人类发展报告》显示，2025年中国人类发展指数达0.813，列全球第74位，首次迈入“极高人类发展水平”。在1990年处于低人类发展水平的国家中，中国是首个实现这一跨越的国家，背后是健康、教育和生活水平数十年持续改善。</div>
+          </article>
+          <article class="card" data-hot="290000.0" data-rank="7" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">7</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 29.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23%E5%A4%8D%E8%81%945%20%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1%23" target="_blank" rel="noopener noreferrer">复联5 滥用死亡</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23%E5%A4%8D%E8%81%945%20%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-27" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-27" hidden>《复仇者联盟5》上映后，“滥用死亡”成为争议焦点。观众认为影片把复仇者联盟、神奇四侠、X战警三个宇宙的角色塞进同一部，数十人扎堆出场，不少人物只露个面就过去；加上多元宇宙设定下角色倒下不等于消失，牺牲难以成为情感重心，情怀停留在“他出现了”。</div>
+          </article>
+          <article class="card" data-hot="290000.0" data-rank="8" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">8</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 29.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23%E4%BB%A5%E5%86%9B%E8%AF%AF%E5%87%BB%E8%87%B4%E8%81%94%E5%90%88%E5%9B%BD%E7%BB%B4%E5%92%8C%E4%BA%BA%E5%91%98%E6%AD%BB%E4%BA%A1%23" target="_blank" rel="noopener noreferrer">以军误击致联合国维和人员死亡</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23%E4%BB%A5%E5%86%9B%E8%AF%AF%E5%87%BB%E8%87%B4%E8%81%94%E5%90%88%E5%9B%BD%E7%BB%B4%E5%92%8C%E4%BA%BA%E5%91%98%E6%AD%BB%E4%BA%A1%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-28" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-28" hidden>以色列国防军12月16日承认，当天在叙利亚南部发射的一枚炮弹偏离目标，击中联合国脱离接触观察员部队一处哨所，造成4名尼泊尔籍维和人员死亡、多人受伤。以方称“深表遗憾”并成立调查委员会，总理埃森科特下令调查；联合国秘书长古特雷斯表示哀悼，叙利亚方面强烈谴责。</div>
+          </article>
+          <article class="card" data-hot="290000.0" data-rank="9" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">9</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 29.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%BC%9F%E5%BC%9F%E6%B2%89%E8%BF%B7%E4%B8%AD%E5%BC%8F%E9%9B%B6%E9%A3%9F%E5%90%83%E4%B8%8D%E5%81%9C%23" target="_blank" rel="noopener noreferrer">甲亢哥弟弟沉迷中式零食吃不停</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%BC%9F%E5%BC%9F%E6%B2%89%E8%BF%B7%E4%B8%AD%E5%BC%8F%E9%9B%B6%E9%A3%9F%E5%90%83%E4%B8%8D%E5%81%9C%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-29" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-29" hidden>12月16日，外国网红“甲亢哥”再次打卡重庆，现场学习川江号子，练得口干舌燥。同行的弟弟却被中式零食吸引，埋头吃个不停。甲亢哥忍不住催促“兄弟，你可别吃了，快来学”，此前还曾没收零食、要求做五个俯卧撑。网友称兄弟俩一个体验文化、一个探索味道，反差有趣。</div>
+          </article>
+          <article class="card" data-hot="290000.0" data-rank="10" data-platform="微博" style="--c:#ff8200">
+            <div class="card-top">
+              <span class="num">10</span>
+              <span class="chip">微博</span>
+              <span class="hot" title="热度指数">🔥 29.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E7%B2%BE%E5%93%81%E5%9B%BD%E5%89%A7%23" target="_blank" rel="noopener noreferrer">年度精品国剧</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E7%B2%BE%E5%93%81%E5%9B%BD%E5%89%A7%23" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-30" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-30" hidden>12月16日，2026国剧盛典在安徽合肥举行，揭晓多项年度荣誉。《伟大的长征》《骄阳似我》《种墨园》《家业》《主角》《太平年》《小城良方》《生逢其时》《早春晴朗》《重器》《逐玉》等11部剧获“年度精品国剧”，任嘉伦获“年度国剧人”。</div>
+          </article>
+          </div>
+        </section>
+        <section class="psec" data-platform="今日头条" style="--c:#f04142">
+          <div class="psec-h">
+            <span class="dot"></span>今日头条 热榜
+            <span class="psec-count">TOP 10</span>
+          </div>
+          <div class="grid">
+          <article class="card" data-hot="28036294.0" data-rank="1" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">1</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 2803.6万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/trending/7720053576671694390/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720053576671694390%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%A4%AE%E5%A4%9A%E9%83%A8%E9%97%A8%E9%9B%86%E4%B8%AD%E5%A2%9E%E8%AE%BE%E7%9C%81%E9%83%A8%E7%BA%A7%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720053576671694390" target="_blank" rel="noopener noreferrer">中央多部门集中增设省部级新闻发言人</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/trending/7720053576671694390/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720053576671694390%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%A4%AE%E5%A4%9A%E9%83%A8%E9%97%A8%E9%9B%86%E4%B8%AD%E5%A2%9E%E8%AE%BE%E7%9C%81%E9%83%A8%E7%BA%A7%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720053576671694390" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-31" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-31" hidden>12月16日晚，国新办公布中央国家机关和地方2027年新闻发言人名录，共400位，较2026年增加92人。与往年多由司局级干部担任不同，今年多部门普遍增设省部级新闻发言人，多由分管新闻宣传的副部长出任。外交部副部长华春莹重回名录，最高法、最高检也首次公布省部级发言人。</div>
+          </article>
+          <article class="card" data-hot="25368288.0" data-rank="2" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">2</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 2536.8万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/trending/7720048793315446313/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720048793315446313%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%88%E6%B2%A1%E5%8F%AB%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%90%8D%E5%AD%97%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720048793315446313" target="_blank" rel="noopener noreferrer">特朗普又没叫高市早苗名字</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/trending/7720048793315446313/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720048793315446313%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%88%E6%B2%A1%E5%8F%AB%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%90%8D%E5%AD%97%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720048793315446313" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-32" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-32" hidden>12月15日G20峰会第二天，特朗普提议各国领导人共进午餐，并向墨西哥总统辛鲍姆、日本首相高市早苗征询意见。日本网民注意到，特朗普直呼辛鲍姆的名字，提及高市时却只用“首相”代称；此前邀请高市发言时同样只称“首相”，因而推测他并未记住高市的名字。</div>
+          </article>
+          <article class="card" data-hot="22954176.0" data-rank="3" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">3</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 2295.4万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/article/7719794223658140210" target="_blank" rel="noopener noreferrer">“六张网”托起热气腾腾的日子</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/article/7719794223658140210" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-33" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-33" hidden>“六张网”是水网、新型电网、算力网、新一代通信网、城市地下管网和物流网的统称。中央经济工作会议两次提及“六张网”，提出加快推进“十五五”规划109项重大工程和“六张网”规划建设。今年相关建设投资规模超过7万亿元；8月印发的物流网方案提出，到2030年社会物流总费用与GDP比率降至13.1%。</div>
+          </article>
+          <article class="card" data-hot="20769798.0" data-rank="4" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">4</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 2077.0万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/trending/7720051992692788778/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720051992692788778%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%83%96%E4%B8%9C%E6%9D%A5%E5%85%AC%E5%B8%8368%E9%A1%B5%E6%B4%97%E5%8F%91%E6%B0%B4%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720051992692788778" target="_blank" rel="noopener noreferrer">胖东来公布68页洗发水调查报告</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/trending/7720051992692788778/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720051992692788778%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%83%96%E4%B8%9C%E6%9D%A5%E5%85%AC%E5%B8%8368%E9%A1%B5%E6%B4%97%E5%8F%91%E6%B0%B4%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720051992692788778" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-34" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-34" hidden>12月17日凌晨，胖东来发布68页“卡蓓诺洗发水阶段性调查报告”。报告称该品牌为中国主体注册的日本商标，委托日本有资质工厂生产，主要出口中国市场，在日本本土亦有销售，送检项目全部合格。因品牌及行业商品成本分析仍待核实，胖东来决定暂时下架该商品。</div>
+          </article>
+          <article class="card" data-hot="18793290.0" data-rank="5" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">5</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 1879.3万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/trending/7719441049550179894/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719441049550179894%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E8%AE%B0%E8%80%85%E4%BC%9A%E9%81%BF%E8%B0%88%E6%97%A0%E6%A0%B8%E4%B8%89%E5%8E%9F%E5%88%99%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7719441049550179894" target="_blank" rel="noopener noreferrer">高市早苗G20记者会避谈无核三原则</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/trending/7719441049550179894/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719441049550179894%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E8%AE%B0%E8%80%85%E4%BC%9A%E9%81%BF%E8%B0%88%E6%97%A0%E6%A0%B8%E4%B8%89%E5%8E%9F%E5%88%99%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7719441049550179894" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-35" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-35" hidden>当地时间12月15日，G20峰会结束后高市早苗在迈阿密举行记者会。被问及“无核三原则”时，她拒绝正面回答，称“请允许我在此暂不作答”。据报道，日本政府《国家安全保障战略》草案已写入紧急情况下允许核武器运进日本的例外规定。长崎包括核爆受害者团体在内的71个组织发表联合声明反对。</div>
+          </article>
+          <article class="card" data-hot="17004872.0" data-rank="6" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">6</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 1700.5万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/trending/7719508739581624841/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719508739581624841%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2290%E5%B2%81%E7%84%A6%E6%99%83%E5%86%8D%E6%BC%94%E4%B9%BE%E9%9A%86%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7719508739581624841" target="_blank" rel="noopener noreferrer">90岁焦晃再演乾隆</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/trending/7719508739581624841/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719508739581624841%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2290%E5%B2%81%E7%84%A6%E6%99%83%E5%86%8D%E6%BC%94%E4%B9%BE%E9%9A%86%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7719508739581624841" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-36" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-36" hidden>12月16日晚，古装剧《广州风云》登陆CCTV-8和爱奇艺，90岁的焦晃再度饰演乾隆成为热议话题。该剧原名《广州十三行》，故事从1793年广州口岸展开，当时乾隆虚岁八十三。焦晃曾在《乾隆王朝》《进京城》中饰演乾隆，观众评价其扮相与郎世宁画作中的晚年乾隆相像。</div>
+          </article>
+          <article class="card" data-hot="15386644.0" data-rank="7" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">7</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 1538.7万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/trending/7719881406322639411/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719881406322639411%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%8E%E8%BF%9E%E6%9D%B0AI%E6%96%B0%E7%89%87%E9%A6%96%E6%98%A0%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7719881406322639411" target="_blank" rel="noopener noreferrer">李连杰AI新片首映</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/trending/7719881406322639411/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719881406322639411%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%8E%E8%BF%9E%E6%9D%B0AI%E6%96%B0%E7%89%87%E9%A6%96%E6%98%A0%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7719881406322639411" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-37" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-37" hidden>12月16日，火山引擎发布视频生成模型Seedance 2.6系列，并与李连杰合作推出功夫短片《寻找李连杰》。短片由Seedance 2.6生成，让陈真、方世玉、张三丰、许正阳与李连杰跨时空同框。李连杰成为该模型首位客户，称想做“功夫宇宙”已久。火山引擎同步上线AI版权商业化平台。</div>
+          </article>
+          <article class="card" data-hot="13922412.0" data-rank="8" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">8</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 1392.2万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/trending/7720070311592332850/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720070311592332850%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22GPT-6.3%E6%BB%A1%E5%88%86%E9%80%9A%E5%85%B3ARC-AGI-3%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720070311592332850" target="_blank" rel="noopener noreferrer">GPT-6.3满分通关ARC-AGI-3</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/trending/7720070311592332850/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720070311592332850%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22GPT-6.3%E6%BB%A1%E5%88%86%E9%80%9A%E5%85%B3ARC-AGI-3%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720070311592332850" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-38" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-38" hidden>12月17日凌晨，ARC Prize公布核验数据：GPT-6.3 Astra在厂商适配接法下以100%满分通关ARC-AGI-3，算力成本1.29万美元；退回官方标准框架仍得83.0%，刷新榜首。同日，该模型还辅助数学家完成丘成桐四极小球面猜想的关键证明步骤。ARC-AGI-3要求模型在未知的回合制交互环境中现学规则。</div>
+          </article>
+          <article class="card" data-hot="12597519.0" data-rank="9" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">9</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 1259.8万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/article/7719818280248099366" target="_blank" rel="noopener noreferrer">“中原粮仓”韧性足</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/article/7719818280248099366" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-39" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-39" hidden>国家统计局河南调查总队12月14日核定，2026年河南粮食总产量1359.95亿斤，比上年增加8.97亿斤，连续10年稳定在1300亿斤以上，其中夏粮755.29亿斤，增量居全国首位。河南耕地不足全国6%，贡献全国约十分之一粮食、四分之一以上小麦，粮食年产量居全国第二。</div>
+          </article>
+          <article class="card" data-hot="11398706.0" data-rank="10" data-platform="今日头条" style="--c:#f04142">
+            <div class="card-top">
+              <span class="num">10</span>
+              <span class="chip">今日头条</span>
+              <span class="hot" title="热度指数">🔥 1139.9万</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.toutiao.com/trending/7720044409944804873/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720044409944804873%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B6%8A%E5%8D%97%E7%BB%8F%E6%B5%8E%E8%B5%B7%E9%A3%9E+%E4%B8%AD%E5%9B%BD%E6%9C%BA%E4%BC%9A%E4%BC%9A%E8%A2%AB%E6%8A%A2%E8%B5%B0%E5%90%97%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720044409944804873" target="_blank" rel="noopener noreferrer">越南经济起飞 中国机会会被抢走吗</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.toutiao.com/trending/7720044409944804873/?category_name=topic_innerflow&amp;event_type=hot_board&amp;log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720044409944804873%22%2C%22hot_board_impr_id%22%3A%22202612170938306D399F82E9B5997A2C5F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B6%8A%E5%8D%97%E7%BB%8F%E6%B5%8E%E8%B5%B7%E9%A3%9E+%E4%B8%AD%E5%9B%BD%E6%9C%BA%E4%BC%9A%E4%BC%9A%E8%A2%AB%E6%8A%A2%E8%B5%B0%E5%90%97%22%7D&amp;rank=&amp;style_id=40132&amp;topic_id=7720044409944804873" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-40" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-40" hidden>亚洲开发银行最新《亚洲发展展望》预测越南2026年经济增速9%，居主要经济体首位，印度7.1%。越南前10个月进出口突破1万亿美元，但出口九成由制造业贡献、八成由外资企业完成。分析指出，越南大量原材料与零部件仍从中国进口，更多是全球供应链上的组装环节，而非替代中国制造。</div>
+          </article>
+          </div>
+        </section>
+        <section class="psec" data-platform="哔哩哔哩" style="--c:#fb7299">
+          <div class="psec-h">
+            <span class="dot"></span>哔哩哔哩 热榜
+            <span class="psec-count">TOP 10</span>
+          </div>
+          <div class="grid">
+          <article class="card" data-hot="907595.0" data-rank="1" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">1</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 90.8万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV1R9mSzKET1" target="_blank" rel="noopener noreferrer">大牙 || 27考研政治——分析题抄材料教程！</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV1R9mSzKET1" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-41" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-41" hidden>「大牙考研」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          <article class="card" data-hot="721858.0" data-rank="2" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">2</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 72.2万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV16EmUz3EH1" target="_blank" rel="noopener noreferrer">毁灭博士喝大了！非得跟他们打</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV16EmUz3EH1" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-42" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-42" hidden>「特效小哥studio」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          <article class="card" data-hot="1284836.0" data-rank="3" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">3</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 128.5万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV1FgyAzuER3" target="_blank" rel="noopener noreferrer">造一块好电池不难，那一百块呢？我们进厂看看</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV1FgyAzuER3" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-43" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-43" hidden>「所长Wy」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          <article class="card" data-hot="1609552.0" data-rank="4" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">4</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 161.0万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV1cCUAzHEua" target="_blank" rel="noopener noreferrer">精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV1cCUAzHEua" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-44" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-44" hidden>「综艺哔哔机」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          <article class="card" data-hot="941788.0" data-rank="5" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">5</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 94.2万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV1E5UTzoEoC" target="_blank" rel="noopener noreferrer">齐 天 大 圣【astra6.3＋kling4.5】</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV1E5UTzoEoC" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-45" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-45" hidden>「鹿幸lu」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          <article class="card" data-hot="871793.0" data-rank="6" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">6</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 87.2万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV1MkmUzREtw" target="_blank" rel="noopener noreferrer">穷人写爽文 VS 穷人写落魄</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV1MkmUzREtw" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-46" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-46" hidden>「进击的金厂长」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          <article class="card" data-hot="1186833.0" data-rank="7" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">7</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 118.7万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV1nJmUz6EvR" target="_blank" rel="noopener noreferrer">我超威！《复联5》49分拉胯开局！真的那么烂？</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV1nJmUz6EvR" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-47" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-47" hidden>「努力的Lorre」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          <article class="card" data-hot="1102510.0" data-rank="8" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">8</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 110.3万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV1QQUKzrEwM" target="_blank" rel="noopener noreferrer">毁灭博士准备征服宇宙，灭霸却让他的军团写作业了【复联5平行宇宙】</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV1QQUKzrEwM" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-48" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-48" hidden>「头条号1960765322160」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          <article class="card" data-hot="611698.0" data-rank="9" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">9</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 61.2万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV16VUTz4E5g" target="_blank" rel="noopener noreferrer">须鲸：独属此生此世的奇观</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV16VUTz4E5g" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-49" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-49" hidden>「芳斯塔芙」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          <article class="card" data-hot="460933.0" data-rank="10" data-platform="哔哩哔哩" style="--c:#fb7299">
+            <div class="card-top">
+              <span class="num">10</span>
+              <span class="chip">哔哩哔哩</span>
+              <span class="hot" title="热度指数">🔥 46.1万播放</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://www.bilibili.com/video/BV16nU3zME8q" target="_blank" rel="noopener noreferrer">完美的时间线</a>
+            </h3>
+            <div class="card-actions">
+              <a class="read" href="https://www.bilibili.com/video/BV16nU3zME8q" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+              <button type="button" class="read sum-btn" data-target="hs-50" aria-expanded="false">展开摘要</button>
+            </div>
+            <div class="summary" id="hs-50" hidden>「爱维Q」相关话题，正在哔哩哔哩热榜引发热议，点击查看详情</div>
+          </article>
+          </div>
+        </section>
+        </div>
+  </main>
+  <footer>
+    数据来源：微博 / 百度 / 今日头条 / 知乎 / 哔哩哔哩 公开热榜 · 每平台展示其 24 小时内综合排名前 10 条 ·
+    点击「阅读原文」跳转对应平台
+  </footer>
+  <script>
+  (function(){
+    // 单条摘要展开/收起
+    document.addEventListener('click', function(e){
+      var b = e.target.closest('.sum-btn'); if(!b) return;
+      var el = document.getElementById(b.getAttribute('data-target')); if(!el) return;
+      var open = el.hasAttribute('hidden');
+      if(open){ el.removeAttribute('hidden'); b.textContent='收起摘要'; }
+      else { el.setAttribute('hidden',''); b.textContent='展开摘要'; }
+      b.setAttribute('aria-expanded', String(open));
+    });
+    // 一键展开/收起全部
+    var ea = document.querySelector('.expand-all');
+    if(ea){ ea.addEventListener('click', function(){
+      var collapsed = ea.getAttribute('data-state') === 'collapsed';
+      document.querySelectorAll('.summary').forEach(function(s){
+        if(collapsed) s.removeAttribute('hidden'); else s.setAttribute('hidden','');
+      });
+      document.querySelectorAll('.sum-btn').forEach(function(b){
+        b.textContent = collapsed ? '收起摘要' : '展开摘要';
+        b.setAttribute('aria-expanded', String(collapsed));
+      });
+      ea.setAttribute('data-state', collapsed ? 'expanded' : 'collapsed');
+      ea.textContent = collapsed ? '收起全部摘要' : '展开全部摘要';
+    }); }
+    // 分栏 / 平铺 切换
+    var wrap = document.getElementById('wrap');
+    document.querySelectorAll('.sort-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        document.querySelectorAll('.sort-btn').forEach(function(x){ x.classList.remove('active'); });
+        btn.classList.add('active');
+        if(wrap) wrap.classList.toggle('flat', btn.getAttribute('data-view') === 'flat');
+      });
+    });
+  })();
+  </script>
+</body></html>

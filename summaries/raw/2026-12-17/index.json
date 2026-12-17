@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+    "source": "Google Blog：AI（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "001.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+    "source": "Google DeepMind：Blog（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "002.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+    "source": "Meta AI：Research Blog（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+    "source": "Hacker News：AI 热帖",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "004.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://x.com/joshwoodward/status/2133035614996185445",
+    "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+    "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://x.com/joshwoodward/status/2133262953063534669",
+    "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
+    "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+    "source": "TechCrunch：AI（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "007.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://www.ithome.com/1/043/192.htm",
+    "title": "谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具",
+    "source": "IT之家·人工智能",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "008.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
+    "title": "Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击",
+    "source": "Wiz：Research（安全研究）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "009.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://cognition.com/blog/zellic-joining-cognition",
+    "title": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12",
+    "source": "Cognition 模型 / Devin 博客（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "010.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://x.com/aiwarts/status/2133205921606275227",
+    "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
+    "source": "X：卡尔的 AI 沃茨 (@aiwarts)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+    "title": "Vercel 详解 WebMCP：让网页把功能以工具形式暴露给 AI Agent 的浏览器 API",
+    "source": "Vercel AI 动态",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "012.txt",
+    "ok": true,
+    "round": 1
+  }
+]

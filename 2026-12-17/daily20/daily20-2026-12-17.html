@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-17</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-17</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261217A04CUB00?scene=news-skill" target="_blank" rel="noopener">从“向新向优向好”读懂中国经济前行方向</a></div>
+                <div class="item-summary">原标题：学习进行时丨从“向新向优向好”读懂中国经济前行方向【学习进行时】“当前，中国经济向新向优向好发展，‘十五五’实现良好开局，正在为世界提供越来越多投资机遇、市场机遇、合作机遇。”在二十国集团领导人迈阿密峰会第一阶段会议上，习近平主席发表重要讲话，向世界传递共享机遇、共同发展的鲜明信号。在近期召...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-17 06:41</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261217V00DP400?scene=news-skill" target="_blank" rel="noopener">生态环境部回应极端天气多发</a></div>
+                <div class="item-summary">生态环境部回应极端天气多发</div>
+                <div class="item-meta">北京日报客户端 · 2026-12-17 00:14</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A0C5KW00?scene=news-skill" target="_blank" rel="noopener">海外侨胞关注G20峰会：中国方案为全球经济增长添动力</a></div>
+                <div class="item-summary">中新社北京12月16日电 (记者 吴侃 门睿)当地时间12月14日至15日，中国国家主席习近平在美国迈阿密出席二十国集团(G20)领导人第二十一次峰会并发表重要讲话。多位海外侨胞接受中新社记者采访时表示，期待中国智慧、中国方案进一步凝聚开放合作共识，为世界经济持续增长和各国共同繁荣增添动力。 “习近平主席在峰会第一阶段...</div>
+                <div class="item-meta">中国新闻网 · 2026-12-16 16:57</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261217A03RP300?scene=news-skill" target="_blank" rel="noopener">视频丨山东舰入列七周年！我国首艘国产航母的“含金量”有多高</a></div>
+                <div class="item-summary">2026年12月17日我国首艘国产航空母舰山东舰迎来入列七周年七年前的今天这艘舷号“17”的巨舰在海南三亚某军港正式交付海军标志着人民海军正式迈入双航母时代自主设计、自主配套、自主建造山东舰承载着中国航母建设的自主探索之路一组海报回顾大国巨舰的硬核成长印记从入列之初开展海上试验训练舰载机起降考核到逐步夯实基...</div>
+                <div class="item-meta">央视新闻 · 2026-12-17 05:30</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261217A0264100?scene=news-skill" target="_blank" rel="noopener">三大政策性银行 集体发声</a></div>
+                <div class="item-summary">近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。 国开行：积极对接和支持重点领域重大项目国家开发银行相关会议部署——要全力配合积极有为的宏观政策，大力服务实体经济高质量发展。认真落实适度宽松的货币政策，增强信贷投放的稳定性，统筹做好行内政...</div>
+                <div class="item-meta">央视新闻 · 2026-12-17 02:30</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261217A002VO00?scene=news-skill" target="_blank" rel="noopener">我国科研团队发现光合生物“能量调度”机制</a></div>
+                <div class="item-summary">记者12月17日从中国科学院植物研究所获悉，中国科学院植物研究所韩广业研究团队与合作者利用冷冻电镜技术，成功解析了嗜热蓝藻、莱茵衣藻和挪威云杉三种代表性光合生物中光系统I-光系统II（PSI-PSII）超大复合体的精细结构，首次系统揭示了从原核蓝藻到真核绿藻及陆生植物两个光系统的多样性组装机制，并阐明了两个光系统之...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-17 00:05</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261217V04UBO00?scene=news-skill" target="_blank" rel="noopener">冬天的黄河究竟有多美？</a></div>
+                <div class="item-summary">戳视频，来看黄河冬日限定——黄河流凌。（人民日报原创新闻作品）</div>
+                <div class="item-meta">人民日报 · 2026-12-17 07:36</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A05XY800?scene=news-skill" target="_blank" rel="noopener">11月份经济运行总体平稳</a></div>
+                <div class="item-summary">新华社北京12月16日电 《经济参考报》12月16日刊发文章《11月份经济运行总体平稳》。文章称，国家统计局12月15日公布的数据显示，今年11月份，我国经济运行总体平稳，向新向优发展。其中，新动能领域增速加快，服务消费需求持续释放。“从全年看，我国经济发展基础稳、韧性强、后劲足的综合优势突出，宏观政策效应继续显现...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-16 08:59</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261217A032H300?scene=news-skill" target="_blank" rel="noopener">雨雪冰冻来袭，这些风险需警惕！</a></div>
+                <div class="item-summary">据气象预报17日夜间起至19日黄河以南大部地区将再次出现大范围雨雪冰冻天气过程哪些风险需警惕一图了解（来源：中国气象局）</div>
+                <div class="item-meta">央视新闻 · 2026-12-17 04:15</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261215A06IX200?scene=news-skill" target="_blank" rel="noopener">保健品可以放心吃，甚至代替药物治疗？</a></div>
+                <div class="item-summary">这是一个常见的误区。图库版权图片，转载使用可能引发版权纠纷有些老年人认为保健品是“营养品”，想用它们来替代需要长期服用的药物——这个想法潜藏着巨大的风险。很多保健品（如银杏叶提取物、灵芝提取物、深海鱼油）与患者服用的药物之间可能存在复杂的相互作用，或增强药物毒性，或减弱药物疗效。因此，如果慢性病患者...</div>
+                <div class="item-meta">科学辟谣 · 2026-12-15 10:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A0EOHK00?scene=news-skill" target="_blank" rel="noopener">转折点来了？闪存价格突然加速下跌</a></div>
+                <div class="item-summary">（文/王一 编辑/吕栋）在人工智能（AI）数据中心需求的拉动下，存储芯片价格过去一年持续上涨，存储厂商赚得盆满钵满。但近期NAND闪存现货价格突然加速下跌，令市场开始担忧，存储芯片的景气周期是否已经接近转折。TrendForce集邦咨询发布的数据显示，截至12月7日当周，512Gb TLC NAND晶圆现货均价降至10.069美元，单周下跌...</div>
+                <div class="item-meta">观察者网 · 2026-12-16 23:54</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A093G800?scene=news-skill" target="_blank" rel="noopener">一年倒闭14万家，年轻人喝不动了</a></div>
+                <div class="item-summary">年轻人喝不动奶茶了？这背后，是茶饮品牌们越来越窘迫的生存境遇。一组扎心数据显示：据窄门餐眼数据，截至2026年11月，全国茶饮门店约36.35万家，近一年新开不足9万家，闭店却超过14万家，净减少5.2万家。换句话说，在今年的前11个月里，大大小小的奶茶店倒闭了超14万家。餐宝典数据显示，2025年全国茶饮闭店率为16.2%，相...</div>
+                <div class="item-meta">首席商业评论 · 2026-12-16 12:50</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A0EYVP00?scene=news-skill" target="_blank" rel="noopener">特大暴雪要来了！多地列车可能晚点停运</a></div>
+                <div class="item-summary">记者在中国气象局今天（16日）举行的媒体通气会上了解到，预计明天（17日）夜间至19日，黄河以南地区将出现一次大范围雨雪冰冻和降温过程。甘肃东南部、陕西南部、河南西部和南部、安徽、湖北、湖南北部、重庆东部、贵州北部等地有大到暴雪，局地大暴雪甚至特大暴雪；湖北南部、湖南、贵州中北部等地的部分地区还会出现冻雨...</div>
+                <div class="item-meta">光明日报 · 2026-12-16 20:41</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A0CEWN00?scene=news-skill" target="_blank" rel="noopener">广西一男子支付时误将1200元付成12000元，当事人：被店主拉黑，已报警</a></div>
+                <div class="item-summary">近日，广西南宁一网友发帖称，自己因生意需要购买了两台二手冰柜，跟卖家谈好价格，转账时却误操作将1200元付成12000元，之后多次联系对方却被拉黑。 12月16日，律师表示，卖家行为可能构成不当得利，若另有事实证据证明，卖家知道或者应当知道10800元不属于自己，仍拒绝返还，可以认定其至少存在恶意占有款项、逃避返还的...</div>
+                <div class="item-meta">九派新闻 · 2026-12-16 17:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A0ASYD00?scene=news-skill" target="_blank" rel="noopener">中日领导人在G20期间简短交谈，外交部：中方对中日关系立场是明确的</a></div>
+                <div class="item-summary">12月16日，外交部发言人郭嘉昆主持例行记者会。日本共同社记者提问，我们看到中方领导人在美国与日本首相进行了简短交谈。请问中方向高市早苗传递了什么信息？另据报道，中美元首在会晤中就日本和朝鲜半岛问题交换了意见，能否进一步介绍具体内容？郭嘉昆表示，“中方关于中日关系的立场是明确的。关于中美元首互动，中方已...</div>
+                <div class="item-meta">澎湃新闻 · 2026-12-16 21:12</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A0DIWM00?scene=news-skill" target="_blank" rel="noopener">百亿富豪，突然被立案</a></div>
+                <div class="item-summary">百亿富豪突被立案调查，直接影响了多家上市公司。 12月15日晚间，协鑫集成公告，公司、控股股东协鑫集团、实控人朱共山收到中国证监会立案告知书，案由为涉嫌信息披露违法违规，协鑫能科同步披露间....</div>
+                <div class="item-meta">中国新闻周刊 · 2026-12-16 18:25</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A06ISF00?scene=news-skill" target="_blank" rel="noopener">刷新历史：武汉这场雪为65年来同期最大！全市普降暴雪，除江夏外，均突破1961年以来12月历史极值</a></div>
+                <div class="item-summary">一场大雪过后，武汉多地积雪明显。12月16日，武汉市气象台发布的天气实况通报显示，这轮降雪以来（14日20时至16日7时），全市大部出现暴雪到大暴雪，江夏雨夹雪转大暴雪，局地有短时冻雨。累计雨雪量21.9～36.2毫米，最大积雪深度10～16厘米。除江夏外均突破1961年以来12月历史极值，江夏排历史第二位。武汉的国家基本气象站共有5个，分别是武汉站、黄陂站、新洲站、蔡甸站和江夏站，承担全市...</div>
+                <div class="item-meta">红星新闻 · 2026-12-16 09:39</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A0AKRR00?scene=news-skill" target="_blank" rel="noopener">上交所：全力维护市场稳定运行，加强IPO、再融资等逆周期调节</a></div>
+                <div class="item-summary">据上交所消息，近日，上海证券交易所党委书记、理事长邱勇主持召开党委会议，深入学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，传达学习证监会党委工作部署，研究贯彻落实举措。会议认为，习近平总书记在中央经济工作会议上的重要讲话，高屋建瓴、思想深邃、内涵丰富，系统阐述了抓好经济工作...</div>
+                <div class="item-meta">界面新闻 · 2026-12-16 15:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261217A02SW300?scene=news-skill" target="_blank" rel="noopener">好几百块的羊毛衫，洗一次就成了童装！到底还有救吗？</a></div>
+                <div class="item-summary">冬天，各种保暖衣物五花八门，其中羊毛衫成了很多人的“保暖装备”。可人还没冻明白，羊毛衫先崩溃了——每到这个时候，“羊毛衫怎么打理”都会成为一个热点问题，特别是羊毛缩水很让人头疼。△图源：@小熊睡不饱、胖胖不胖与此同时，网上“让缩水羊毛恢复”的偏方也开始大行其道，让人不知道该怎么办。请欣赏网友贡献的民...</div>
+                <div class="item-meta">央视新闻 · 2026-12-17 03:47</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261216A0B83F00?scene=news-skill" target="_blank" rel="noopener">“饭圈文化”救不了中国足球</a></div>
+                <div class="item-summary">2026年12月14日，中国足协官方社媒账号发文，表示坚决抵制“饭圈文化”侵入足球领域。 网络截图2026年12月14日，中国足协发表声明，表示坚决抵制“饭圈文化”对足球领域的侵入，反对网络造谣与恶意炒作行为，引发舆论关注。中国足协在声明稿里提到，近期有自媒体账号对中国男足运动员选拔进行恶意造谣，声称选拔过程存在“...</div>
+                <div class="item-meta">南方周末 · 2026-12-16 16:00</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-17 08:42</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>
