@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-20</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-20</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220V07FST00?scene=news-skill" target="_blank" rel="noopener">首次！中式步操亮相澳门回归祖国纪念日升旗仪式</a></div>
+                <div class="item-summary">澳门回归祖国27周年，中式步操首次亮相澳门回归祖国纪念日升旗仪式。监制/宋雪主编/张蓓编辑/李制强</div>
+                <div class="item-meta">央视新闻 · 2026-12-20 10:53</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220V06JXI00?scene=news-skill" target="_blank" rel="noopener">C919首飞澳门 国产大飞机实现港澳全覆盖</a></div>
+                <div class="item-summary">C919首飞澳门 国产大飞机实现港澳全覆盖</div>
+                <div class="item-meta">央视网 · 2026-12-20 10:01</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A0012K00?scene=news-skill" target="_blank" rel="noopener">视频丨低温雨雪冰冻天气来袭 南方各地多举措应对</a></div>
+                <div class="item-summary">据中央气象台消息，今天，强降雪范围略有东移，安徽、湖北、湖南、江西、浙江等地的部分地区有大到暴雪，其中，安徽、浙江等地部分地区有大暴雪。中央气象台今天18时继续发布低温黄色和大风蓝色预警。注意防范对交通运输、城市运行、能源供应、农业生产、人体健康等的不利影响。随着低温雨雪冰冻天气持续南压，这两天，各地...</div>
+                <div class="item-meta">央视新闻 · 2026-12-19 23:40</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A02I4Q00?scene=news-skill" target="_blank" rel="noopener">视频丨勇踏前人未至之境 他把“雪豹”开进南极</a></div>
+                <div class="item-summary">日前，我国自主研制的第三代“雪豹”6×6轮式载具首次在南极大陆投入应用验证。而把“雪豹”开进南极的人，就是中国南极考察队员，孙鹏。2022年起，他四次奔赴南极，和团队测试、验证、改进国产极地载具：在天地一色的白化天里测试车辆，在零下四十多度的极寒中维修车辆。从履带到轮式，一次次失败，一次次重启，他们日积跬...</div>
+                <div class="item-meta">央视新闻 · 2026-12-20 03:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A075AB00?scene=news-skill" target="_blank" rel="noopener">既是“超级卖家”也是“超级买家” 我国中间品出口比重达到约50%</a></div>
+                <div class="item-summary">第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，我国中间品出口比重达到约50%，在全球产业链供应链中的枢纽地位进一步上升。韩文秀表示，改革开放不断深化，全国统一大市场建设取得积极进展，要素市场化改革逐步深入，入境免签政策效应明显，中国游、中...</div>
+                <div class="item-meta">央视新闻 · 2026-12-20 10:35</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A00KJK00?scene=news-skill" target="_blank" rel="noopener">新闻周刊丨学生奶首选本地、企业外迁要担责……统一大市场卡在哪？</a></div>
+                <div class="item-summary">本周，市场监管总局又发布了一批新的典型案件，都和全国统一大市场的建设有关。比如，有的地方去年还在发布文件，建议学生牛奶要首选省内大型龙头企业的产品，未被确定为定点的企业禁止入校。有的地方发布工业品目录，引导企业优先采购本地产品，有地方的林业局，甚至督促当地林场，在同等条件下将林业产品，交给本地一家公...</div>
+                <div class="item-meta">央视新闻 · 2026-12-20 07:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220V06VB300?scene=news-skill" target="_blank" rel="noopener">神二十四乘组在轨已近四周 他们的状态如何？</a></div>
+                <div class="item-summary">神二十四乘组在轨工作生活已近四周，他们的状态如何？上周都开展了哪些工作？（来源：中国载人航天工程办公室）</div>
+                <div class="item-meta">央视新闻 · 2026-12-20 10:24</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A021UF00?scene=news-skill" target="_blank" rel="noopener">视频丨雨雪冰冻天气来袭 各地多举措护航考研路</a></div>
+                <div class="item-summary">2027年全国硕士研究生招生考试19日开考。多地同步遭遇低温雨雪冰冻天气，路面湿滑、出行不便。各地迅速行动，通过车辆接送、交通疏导、设置爱心候考区等举措，保障考生安全顺畅赴考。 湖北：考研遇风雪 送考车辆直达考点连日雨雪天气造成湖北黄冈市黄州区路面湿滑，当地教育、交通部门提前制定应急送考预案，摸排考生集中住...</div>
+                <div class="item-meta">央视新闻 · 2026-12-20 02:18</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A04SZ400?scene=news-skill" target="_blank" rel="noopener">全球首架！C919，可以免费上网了</a></div>
+                <div class="item-summary">12月19日，中国东航新开国产大飞机C919“上海浦东—澳门”定期航线。首航航班MU2007由全球首架空地互联版C919客机执飞，这也标志着C919飞向澳门的第一条定期客运航线正式开通，国产大飞机C919实现港澳航点全覆盖。此次澳门首航选用了具备空地互联功能的C919客机执飞，该架编号为B-65CS的飞机12月11日正式入列东航。飞机搭载的国产“相控阵机载卫星通信系统”，由中国东航、中国商飞...</div>
+                <div class="item-meta">红星新闻 · 2026-12-20 07:08</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261219A0EM4300?scene=news-skill" target="_blank" rel="noopener">这些都是假的，5个辐射谣言，别信！</a></div>
+                <div class="item-summary">来源：中国疾病预防控制中心辐射防护与核安全医学所 专家审核：国家健康科普专家库成员、中国疾病预防控制中心辐射防护与核安全医学所所长 刘青杰 编辑：杨紫萱 张林林 杨滢 ....</div>
+                <div class="item-meta">健康中国 · 2026-12-19 19:06</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A04UPK00?scene=news-skill" target="_blank" rel="noopener">男子嚼槟榔20多年患癌“割脸”毁容后成立公益组织：每年有很多病友去世；网约车司机、外卖员等是消费主力，“一天挣200块花100块嚼槟榔”</a></div>
+                <div class="item-summary">12月19日报道，湖南长沙。长沙信雅口腔康友会的志愿者天城哥曾是一名口腔癌患者，他告诉红星新闻记者，自己曾经因工作交际需要嚼槟榔20多年，2018年戒掉槟榔后确诊口腔癌，不得不“割脸”救命。2024年9月他和其他公益人士成立了信雅康友会，旨在帮助和他一样因槟榔患癌的病友，并通过自己的亲身经历宣传槟榔危害，呼吁大家戒掉咀嚼槟榔的习惯。根据《2021-2026年槟榔行业深度分析及投资价值研究咨询...</div>
+                <div class="item-meta">红星新闻 · 2026-12-20 07:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261219A0EO8N00?scene=news-skill" target="_blank" rel="noopener">美国政府被曝批准向以色列出售60亿美元武器</a></div>
+                <div class="item-summary">当地时间18日，美国民主党籍参议员沙欣发布声明称，当天，美国政府批准向以色列出售价值约60亿美元的武器装备。声明中批评称，美国政府在国会议员即将开启假期之际提交军售清单，是意图绕过国会，强行推进对以....</div>
+                <div class="item-meta">政知见 · 2026-12-19 19:07</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261219A0GX4900?scene=news-skill" target="_blank" rel="noopener">女子捡8900元十余年后寻失主：常常做梦都在愧疚，一旦想起来，就觉得对不起人家，愿按记忆中金额偿还</a></div>
+                <div class="item-summary">“8900元，不是仨瓜俩枣，我心里可亏欠人家了。”近日，陕西省西安市周至县41岁的王女士求助记者，称十几年前在西安一餐厅打工时，在地下车库垃圾桶附近捡到一沓现金，现在想找到失主。大概2011年前后，20多岁的王女士在西安新城区一家中餐馆做服务员。“这些年忙着管娃，很多事儿都忘了，当时捡钱的细节很多都记不清了，只...</div>
+                <div class="item-meta">潮新闻 · 2026-12-20 07:43</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A06G0N00?scene=news-skill" target="_blank" rel="noopener">99%的人还活在过去！硅谷大佬长文刷屏：2027，AI 10倍加速</a></div>
+                <div class="item-summary">一篇预测2027年AI能力将再次跃升十倍的长文，正在硅谷科技圈快速扩散。近日，硅谷知名投资人、连续创业者Elad Gil近日发布博文《AI 10X in 2027》。他判断，AI能力在指数增长，但人类对AI的认知和应用还停留在线性速度，这道落差到2027年只会更宽。按他的估计，前沿AI实验室领先旧金山湾区其他AI公司约半年，旧金山湾区AI公...</div>
+                <div class="item-meta">华尔街见闻 · 2026-12-20 09:51</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261219A0CYRP00?scene=news-skill" target="_blank" rel="noopener">苏林：永远铭记中国对越南抗法战争的宝贵支持</a></div>
+                <div class="item-summary">新华社河内12月19日电（记者胡佳丽 邹学冕）据越南通讯社19日报道，越共中央总书记、国家主席苏林当天在首都河内举行的“全国抗战日”80周年纪念典礼上发表讲话表示，越南永远铭记中国等国家和国际友人给予的宝贵支持。苏林在讲话中回顾抗法历史，表示越南永远铭记中国等社会主义兄弟国家和国际友人给予的宝贵支持和巨大帮...</div>
+                <div class="item-meta">新华网 · 2026-12-19 17:05</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261219V0D3FE00?scene=news-skill" target="_blank" rel="noopener">杭州西湖下雪，断桥人山人海，游客们赶到断桥欣赏“断桥残雪”</a></div>
+                <div class="item-summary">杭州西湖下雪，断桥人山人海，游客们赶到断桥欣赏“断桥残雪” #断桥残雪 #媒体原创</div>
+                <div class="item-meta">都市快报橙柿互动 · 2026-12-19 17:13</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A05CIO00?scene=news-skill" target="_blank" rel="noopener">正牌官网也会藏“毒”？178家机构中招，你的浏览器也许早被盯上了</a></div>
+                <div class="item-summary">近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少银行卡号和登录凭据流向攻击者的服务器，...</div>
+                <div class="item-meta">北京日报客户端 · 2026-12-20 08:14</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A048J700?scene=news-skill" target="_blank" rel="noopener">美军在东太平洋打击一艘所谓“贩毒船”</a></div>
+                <div class="item-summary">总台记者获悉，美军当地时间18日晚在东太平洋打击一艘所谓“贩毒船”，船上三名幸存者被附近一艘商船救起。美军南方司令部19日在社交媒体发布消息称，美军“西半球联合特遣部队”18日对一艘在东太平洋“既定贩毒路线上”的船只实施打击，三名“毒品恐怖分子”在打击中幸存。美军南方司令部随后通知美国海岸警卫队搜救幸存者...</div>
+                <div class="item-meta">央视新闻 · 2026-12-20 07:49</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261219A0D7EY00?scene=news-skill" target="_blank" rel="noopener">谷歌“下饺子”式发模型：起名太随意、胡说率飙升，内斗是根源</a></div>
+                <div class="item-summary">摘要： Hacker News上有条热帖，吐槽最集中的是命名，有用户直言这是最蠢的命名方案，有人光看名字完全分不清Helium在Neon和Carbon之间到底算哪一档，还有人把这种隔几天切....</div>
+                <div class="item-meta">凤凰网 · 2026-12-20 07:20</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A06S2G00?scene=news-skill" target="_blank" rel="noopener">山西、甘肃加入提前偿债队伍，六地探索专项债“减负”新路径</a></div>
+                <div class="item-summary">本报（chinatimes.net.cn）记者李明会 北京报道地方政府提前偿债队伍再度扩围。日前，山西省财政厅、甘肃省财政厅相继披露地方政府专项债券提前偿还安排。其中，山西涉及1.7667亿元的5只专项债券已于12月17日完成招标；甘肃计划于12月22日通过竞争性招标，提前偿还3只专项债券，合计0.8亿元。至此，开展地方政府债券提前偿...</div>
+                <div class="item-meta">华夏时报 · 2026-12-20 10:18</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-20 12:32</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>

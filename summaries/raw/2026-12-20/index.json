@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
+    "source": "Anthropic：Newsroom（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "001.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://x.com/OpenAI/status/2134053666172940345",
+    "title": "OpenAI 模型 28 小时优化 Etched 芯片 kernel",
+    "source": "X：OpenAI (@OpenAI)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+    "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
+    "source": "METR：Notes（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "003.txt",
+    "ok": true,
+    "round": 1
+  }
+]

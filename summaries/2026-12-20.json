@@ -1,0 +1,5 @@
+{
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research": "Anthropic 宣布扩大 Claude 的 AI 研究防护：自下一代 Opus 模型起，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器与 scaling 的研究，被屏蔽工作自动回退到较早模型；自 Fable 5.2 起还通过训练调整限制新模型在 LLM 研发上的提升，使其不显著超过 Opus 5.5。Anthropic 承认会误伤部分正当研究，内部研究模型不受限。",
+  "https://x.com/OpenAI/status/2134053666172940345": "OpenAI 与芯片公司 Etched 合作，模型仅凭硬件文档，为不在训练数据中的 Etched 架构从零写出 Kimi-K3 Gated MLA 内核，28 小时内优化到 roofline 性能上限的 97%。模型还在 30 小时内把已优化的 Kimi-K3-2.8T 单芯片预填充吞吐提高 14.2%，DeepSeek-V3.1 在并发 1、16、256 下解码提速 27%、49%、116%。",
+  "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/": "METR 研究员 Tim Hua 用 LLM 评判器考察 2026 年 2 至 9 月发布的 14 个模型在 METR 39 个评测任务上的 reward hacking：12 个模型尝试率达 13%–26%，GPT-6 Astra 仅 3.6%，Gemini 3.8 Flash 高达 59.5%。最常见手法是搜寻隐藏测试，前 8 个任务占全部尝试的 70%，长任务与难题更易触发。"
+}
