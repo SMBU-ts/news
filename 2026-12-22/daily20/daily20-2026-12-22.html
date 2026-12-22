@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-22</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-22</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A0EVGZ00?scene=news-skill" target="_blank" rel="noopener">我国建立新药首发价格形成机制 新规将于明年1月1日起实施</a></div>
+                <div class="item-summary">国家医保局今天印发通知，建立创新药等新上市药品首发价格形成机制，引导企业合理定价，简化新药挂网流程，让好药更快走到患者身边。新规将于2027年1月1日起实施。按照新规，除麻醉药品和第一类精神药品外，其余新上市药品实行市场调节价，由企业自主确定在省级医药采购平台的首发挂网价格。定价不是企业随意决定，而是配套...</div>
+                <div class="item-meta">央视财经 · 2026-12-21 18:27</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261222A030AK00?scene=news-skill" target="_blank" rel="noopener">我国成功发射微厘空间低轨卫星系统07组01星02星</a></div>
+                <div class="item-summary">12月22日2时37分，我国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。新华社发（汪江波 摄）新华社发（汪江波 摄）新华社发（汪江波 摄）新华社发（汪江波 摄）新华社发（汪江波 摄）新华社发（汪江波 摄）新华社发（房高森...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-22 04:18</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A0A0ZB00?scene=news-skill" target="_blank" rel="noopener">新华视点｜冬管农事正当时 特色产业助增收</a></div>
+                <div class="item-summary">面对寒潮与气温起伏，各地抢抓农时开展各项冬管工作。多地农技下沉护航作物安全越冬，特色种养同步发力，带动群众稳定增收。■甘肃古浪：设施农业拓宽农民致富路 寒冬时节，在甘肃省武威市古浪县西靖镇感恩新村的设施农业种植基地，人参果、香瓜、辣椒等特色果蔬挂满枝头。近年来，古浪立足沿山、沿川、沿沙三大区域特征，...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-21 13:24</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261222A04PTB00?scene=news-skill" target="_blank" rel="noopener">视频丨港珠澳大桥珠海公路口岸今年以来进出境客车突破600万辆次</a></div>
+                <div class="item-summary">据拱北海关统计，今年以来，经港珠澳大桥珠海公路口岸进出境客车达600万辆次，创历史同期新高。其中，“港车北上”车辆突破248.2万辆次，同比增长22.9%，已超2025年全年总量。大桥口岸客车通行量呈稳步攀升态势，日均通行量超1.7万辆次，稳居全国口岸第一。跨境通勤、旅游、消费热度持续攀升，粤港澳大湾区融合发展持续加速...</div>
+                <div class="item-meta">央视新闻 · 2026-12-22 07:39</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261222A0408R00?scene=news-skill" target="_blank" rel="noopener">今日冬至 南方实用保暖指南请收好</a></div>
+                <div class="item-summary">中央气象台研判，近日中东部地区大范围低温雨雪冰冻天气过程，为2024年11月以来最强。昨天，我国多地气温更是创下半年以来新低，南方多地寒意明显。过去一周湖北、湖南、安徽等地出现暴雪天气△安徽池州出现暴雪天气△湖北武汉全市出现暴雪到大暴雪天气低温叠加高湿度月初还温暖如夏瞬间转入速冻模式南方网友直呼“冻...</div>
+                <div class="item-meta">央视新闻 · 2026-12-22 06:10</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A0BG3000?scene=news-skill" target="_blank" rel="noopener">辽宁舰编队完成远海实战化训练</a></div>
+                <div class="item-summary">海军辽宁舰编队圆满完成远海实战化训练，图为舰载战斗机在甲板列阵（冷雪松 摄）12月21日，海军辽宁舰编队圆满完成远海实战化训练，顺利返回青岛母港。2个多月的训练中，编队坚持立足复杂条件实战实训、拿敌练兵，圆满完成30项既定演练科目，创造长周期海上部署纪录，航母编队远海持续作战、广域机动、远海保障能力实现新跃...</div>
+                <div class="item-meta">人民日报 · 2026-12-21 15:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261222A04A7600?scene=news-skill" target="_blank" rel="noopener">新能源汽车，增量从哪来？</a></div>
+                <div class="item-summary">原标题：到2030年保有量占比力争达到30%新能源汽车，增量从哪来（解码“十五五”专项规划）《“十五五”碳达峰行动方案》明确提出：到2030年，新能源汽车保有量占比力争达到30%，新能源营运交通工具保有量占比达到25%。截至2025年底，全国新能源汽车保有量占比约12%。目标如何实现？有哪些困难，又该怎样发力？记者进行了采...</div>
+                <div class="item-meta">人民日报 · 2026-12-22 06:49</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A0IC8Y00?scene=news-skill" target="_blank" rel="noopener">花5000元刷恶意差评 就能逼一家店关门！黑灰产链条如何掐断</a></div>
+                <div class="item-summary">点外卖、挑餐厅，先看一眼评价，是很多人的习惯。可如果那条让你退避三舍的“吃了拉肚子”“食材不干净”，其实是被人花钱写出来的呢？一条差评只需要几块钱，花5000块钱批量刷差评，就能让一家投入60万的新店，在短短四个月内，从日入过万走到关门停业。最近，河南郑州某烧烤店的遭遇，戳中了很多经营者的焦虑。当差评不再...</div>
+                <div class="item-meta">央视新闻 · 2026-12-21 23:53</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261222A0138A00?scene=news-skill" target="_blank" rel="noopener">视频丨流感高发季久咳不愈？医生推荐这3个穴位</a></div>
+                <div class="item-summary">流感季咳嗽痰多、痰堵在胸口咳不出，中国中医科学院西苑医院肺病科主任医师王冰表示，可以在医生指导下尝试按揉以下穴位，作为辅助调理方式。天突穴定位：在颈部正中、胸骨上窝的凹陷处。△图片来源：中国中医作用：宣肺利咽、降气化痰。用于咽喉有阻塞感、咳嗽的患者。手法：用指腹轻轻按揉1～2分钟。膻中穴定位：在胸骨正中线上。男性取两个乳头连线的中点，女性取两个乳头连线中点偏上。△图片来源：中国中医作用：宽胸...</div>
+                <div class="item-meta">央视新闻 · 2026-12-22 01:14</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A06LF700?scene=news-skill" target="_blank" rel="noopener">“一次性浴帽”来罩菜，这种保鲜膜真的能用吗？</a></div>
+                <div class="item-summary">居家生活，基本每天都在使用保鲜膜。近些年来，我们经常能看到一款新型的浴帽式保鲜膜，区别于传统的筒式保鲜膜使用时需要撕扯，还可能会黏连在一起，这种新型的浴帽式保鲜膜能够直接套在各种盘子上，使用时一次取一只，非常方便。但网传这种保鲜膜其实就是一次性浴帽、鞋套，增塑剂超标，根本不能用来罩菜。那还能用吗？图...</div>
+                <div class="item-meta">科学辟谣 · 2026-12-20 10:02</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261222A04NG200?scene=news-skill" target="_blank" rel="noopener">塞尔维亚，山雨欲来风满楼</a></div>
+                <div class="item-summary">（一） 俾斯麦在1888年说过一句话：“总有一天，一场伟大的欧洲战争会因巴尔干半岛上某件该死的蠢事而爆发。” 26年后，萨拉热窝的一声枪响，验证了这句预言。 又一百多年....</div>
+                <div class="item-meta">牛弹琴 · 2026-12-22 07:32</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A0ENQ600?scene=news-skill" target="_blank" rel="noopener">传5系起售价不足23万元，宝马回应</a></div>
+                <div class="item-summary">【文/观察者网 潘昱辰 编辑/高莘】日前，网传营销海报显示，宝马5系不足23万元起售，其中2026款525Li豪华套装国补后裸车价格仅22.98万元，比官方指导价下降了13.82万元。对此传言，观察者网从宝马中国获悉，官方建议零售价没有调整。图示价格是叠加指定金融分期、国家以旧换新补贴等多项条件后的价格。网传宝马5系促销海报...</div>
+                <div class="item-meta">观察者网 · 2026-12-21 18:12</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A04VML00?scene=news-skill" target="_blank" rel="noopener">以色列上演罕见一幕</a></div>
+                <div class="item-summary">这个周末，以色列上演了罕见一幕。权力退场时，最容易露出的不是风度，是底色。 12月19日深夜至20日凌晨，在特拉维夫等多个地方，数千人游行抗议，焚烧轮胎，封锁道路，警方出动骑警和水炮，双方....</div>
+                <div class="item-meta">牛弹琴 · 2026-12-21 09:31</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A0B19B00?scene=news-skill" target="_blank" rel="noopener">越南哑女打工时买两张彩票，送哥哥一张，兄妹双双中头奖</a></div>
+                <div class="item-summary">近日，一名越南女子在家境困难的情况下，把自己买的两张彩票中的一张送给了哥哥，结果和哥哥双双中得彩票头奖，共获得40亿越南盾（约合102.8万元人民币）。给这对兄妹带来意外之喜的，是妹妹在打工所在公司门口买的两张彩票。报道称，据当地彩票销售点人士说，妹妹有残疾，是哑女，经济上很吃力。上班后，她在公司门前的流...</div>
+                <div class="item-meta">红星新闻 · 2026-12-21 14:32</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A0FTEW00?scene=news-skill" target="_blank" rel="noopener">12月22日22时开抢！羊年贺岁纪念币、纪念钞来了</a></div>
+                <div class="item-summary">羊年贺岁纪念币、纪念钞来了，自2026年12月22日起接受预约。贝壳财经记者了解到，工商银行、建设银行等多家银行已在手机App上开通了预约通道。根据人民银行公告，此次人民银行定于2027年1月5日发行2027年贺岁普通纪念币和纪念钞，其中普通纪念币1枚，纪念钞1张。2027年贺岁普通纪念币和纪念钞发行数量分别为1亿枚、1亿张，...</div>
+                <div class="item-meta">新京报 · 2026-12-21 19:49</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A0733U00?scene=news-skill" target="_blank" rel="noopener">中消协等倡议：养宠人携宠进店，喂食宠物不得触碰公用餐具</a></div>
+                <div class="item-summary">近年来，为满足消费者携宠消费需求，部分商场、酒店、餐厅等经营场所与交通运输经营者提供携宠服务，允许消费者携带宠物进入。与此同时，宠物触碰公用餐具、个别消费者违规携宠进入食品生鲜区等不文明行为也引发了社会热议和其他消费者质疑。为营造和谐消费环境，中国消费者协会、中国连锁经营协会、中国饭店协会、中国交通运输协会、中国市场监管学会联合倡议，养宠人携宠进店后，应在户外或经营者划出的特定区域内活动，并...</div>
+                <div class="item-meta">北京日报客户端 · 2026-12-21 17:53</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221V07MZD00?scene=news-skill" target="_blank" rel="noopener">男子花3万元铺地砖翻车</a></div>
+                
+                <div class="item-meta">创闻视频 · 2026-12-21 10:57</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A08Z9C00?scene=news-skill" target="_blank" rel="noopener">日本彻底不演了！“出云”号改造现场曝光，自称已成多用途航母</a></div>
+                <div class="item-summary">12月21日，据央视网，法国海军新闻网站近期报道了日本海上自卫队“出云”号航母化改造的最新进展。画面显示，“出云”号飞行甲板面积大幅度增加，为搭载F-35B战斗机做准备。据媒体此前报道，“出云”号于2020年3月至2021年6月进行了第一阶段改造，期间在其飞行甲板施加了标识和耐热涂层。在2021年10月和F-35B进行飞行测试后...</div>
+                <div class="item-meta">九派新闻 · 2026-12-21 12:08</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261221A0EXUU00?scene=news-skill" target="_blank" rel="noopener">玛莎拉蒂跌破35万元，济南一门店限时一口价34.98万元销售5辆格雷嘉，门店工作人员：为了清库存，仅剩2辆</a></div>
+                <div class="item-summary">极目新闻记者 李淑仪不到35万元就能购买一辆玛莎拉蒂？近日，有博主发帖称，山东济南玛莎拉蒂门店限时销售5辆玛莎拉蒂Grecale（格雷嘉），售价34.98万元，接近官方指导价65.08万元的五折。12月21日，该门店相关工作人员告诉极目新闻记者，售价便宜是为了清库存，且车辆均为未上牌新车，目前仅剩2辆。网络截图多位网友发帖晒...</div>
+                <div class="item-meta">极目新闻 · 2026-12-21 18:33</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261220A0FBWL00?scene=news-skill" target="_blank" rel="noopener">网吧，中年人的新精神家园</a></div>
+                <div class="item-summary">“暂时处在人生低谷和社会边缘的中年人，依靠网吧获得缓冲；而被家庭责任和社会压力裹挟的中年人，则在这里买下一段安静独处的喘息时间。” 文 /巴九灵 在山东济宁汶上县康驿镇，王忠凯经....</div>
+                <div class="item-meta">吴晓波频道 · 2026-12-21 10:00</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-22 08:42</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>
