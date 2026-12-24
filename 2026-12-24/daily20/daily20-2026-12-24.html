@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-24</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-24</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A0533800?scene=news-skill" target="_blank" rel="noopener">今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请</a></div>
+                <div class="item-summary">记者今天从国家卫生健康委了解到，截至目前，全国31个省（自治区、直辖市）和新疆生产建设兵团发放2026年育儿补贴已超过2900万人。2026年育儿补贴申请将于2026年12月31日24时截止，请2022—2025年出生、符合申请条件的婴幼儿家长及时提交申请。2026年出生的婴幼儿可在2026年或2027年提交首次申请。根据安排，育儿补贴信息管理系统将于2027年1月1日至3日进行升级测试，1...</div>
+                <div class="item-meta">央视新闻 · 2026-12-24 08:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A04AC800?scene=news-skill" target="_blank" rel="noopener">事关你的钱袋子！快到年底了，这些事没做的抓紧</a></div>
+                <div class="item-summary">快到年底了送你一份待办清单️个税专项附加扣除确认、医保缴费个人养老金缴存、年假折算等这些事关乎你的钱袋子再不抓紧处理，可能错过哦快来查收吧️个税专项附加扣除确认快截止了年底前抓紧办 12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息，这直接关系明年1月起你的到手工资。个人所得税专项附加扣除项目包括子女教育、继续教育、大病医疗、住房贷款利息、住房租金、赡养老...</div>
+                <div class="item-meta">央视新闻 · 2026-12-24 06:30</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261223A0C2GO00?scene=news-skill" target="_blank" rel="noopener">发票数据显示：前11个月全国省际贸易持续向好</a></div>
+                <div class="item-summary">新华社北京12月23日电（记者刘开雄）记者12月23日从国家税务总局获悉，最新发票数据显示，前11个月，全国统一大市场建设稳步推进，全国省际贸易持续向好，跨省异地销售经营主体户数较快增长，交通物流省际运输稳步增长。 省际贸易方面，前11个月，全国省际贸易销售额占全部销售额的比重为41.4%，同比提高0.3个百分点。全国...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-23 14:51</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A04IX300?scene=news-skill" target="_blank" rel="noopener">看中国大工程，够“硬核”也够“暖”</a></div>
+                <div class="item-summary">图为船舶行驶在平陆运河旧州特大桥附近。 樊绍光摄(人民视觉) 近年来，重庆市北碚区持续推进老旧小区“微改造”，更新排水管网、内部道路、停车场，打造文体、老年儿童活动空间并优化绿化配套，社区服务供给持续丰富。图为儿童在北碚区一户外活动空间游玩。 秦廷富摄(人民视觉) 近期，三峡水运新通道首个500千伏线路迁改工...</div>
+                <div class="item-meta">人民网 · 2026-12-24 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A011PB00?scene=news-skill" target="_blank" rel="noopener">冬季农事不打烊 各地特色产业迎来丰收时刻</a></div>
+                <div class="item-summary">寒冬时节，各地农事不停歇。农技管护、智能大棚、林下经济、特色水产养殖同步发力，冬闲变冬忙，夯实来年丰收根基，拓宽群众增收路子。 贵州桐梓：科技赋能种养 冬闲田棚增收忙贵州抢抓冬种管护与食用菌生产窗口期，依托科技助力粮油、特色菌菇稳产增收。桐梓县狮溪镇黄坪坝区做好油菜、小麦田间管护，依托高标准农田、全程...</div>
+                <div class="item-meta">央视新闻 · 2026-12-24 01:09</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A00CQ800?scene=news-skill" target="_blank" rel="noopener">视频丨小巧灵活、数量庞大！看训练场上“蜂群”如何作战</a></div>
+                <div class="item-summary">训练场上蓝军试图对空射击但对于小巧灵活数量庞大的“蜂群”来说毫无用处蓝军只能缩回室内防守戳视频⬇️见证“蜂群”的厉害！（来源：中国军号）</div>
+                <div class="item-meta">央视新闻 · 2026-12-24 00:18</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A000TJ00?scene=news-skill" target="_blank" rel="noopener">天宫“菜篮子”品种持续扩容！从樱桃番茄到两代太空小麦，航天员这次带回的“土特产”不一般</a></div>
+                <div class="item-summary">每经记者：张怀水 每经编辑：杜宇国务院新闻办公室于2026年12月23日下午3时举行中外记者见面会，航天员和有关航天领域专家代表围绕“同圆飞天梦、携手叩苍穹”与中外记者见面交流。今年11月25日，神舟二十四号载人飞船成功发射，并与中国空间站顺利对接。中外航天员实现首次握手，在中国航天事业发展史上书写了浓墨重彩的一...</div>
+                <div class="item-meta">每日经济新闻 · 2026-12-24 00:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224V054GU00?scene=news-skill" target="_blank" rel="noopener">细节超震撼 15米“齐天大圣”雪雕亮相哈尔滨</a></div>
+                <div class="item-summary">眼下，冰城哈尔滨迎来客流高峰，23日太阳岛雪博会试开园。第39届太阳岛雪博会占地约150万平方米，总用雪量约15万立方米，规模创历届之最。园区内大大小小的雪雕超过260个，其中，15米“齐天大圣”雪雕重磅亮相，鬃毛似烈焰翻卷，细节超震撼！2026中央广播电视总台版权所有。未经许可，请勿转载使用。</div>
+                <div class="item-meta">央视新闻 · 2026-12-24 08:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A03K6800?scene=news-skill" target="_blank" rel="noopener">视频丨感冒药和退烧药别盲目同服 流感出现这3个信号快就医</a></div>
+                <div class="item-summary">眼下正值流感季，身体不舒服别硬扛，出现这3个信号快就医。第一看发热。如果体温39℃以上，持续三天不退，或是退热后体温再次升高，要警惕是否有继发疾病，包括肺炎等。第二看呼吸。出现气短、呼吸困难、胸闷，要立刻就医。第三看是否属于高风险人群。老人、孕妇、基础病患者要及时就医，抗流感的药物发病48小时内使用效果...</div>
+                <div class="item-meta">央视新闻 · 2026-12-24 04:56</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261223A0CON900?scene=news-skill" target="_blank" rel="noopener">半岛照谣镜｜警惕冬季天气不实信息！多地辟谣降雪、降温传言</a></div>
+                <div class="item-summary">进入12月，全国多地先后迎来降雪、降温天气，相关信息在短视频平台、社交群组广泛传播。其中，移花接木拼接素材、翻炒旧视频、夸大预报等不实信息层出不穷，一些流传已久的气象认知误区也再次扩散，容易误导公众。近期，各地气象、网信部门陆续对多条涉天气传言开展核查澄清。降雪相关不实信息是近期谣言高发类型，主要手段...</div>
+                <div class="item-meta">半岛都市报 · 2026-12-23 15:30</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261223A0H4H100?scene=news-skill" target="_blank" rel="noopener">官方回应“4架无人机抬棺上山”：系民间商业行为 飞手证件齐全，因人力抬棺困难主家雇无人机吊运</a></div>
+                <div class="item-summary">近日，陕西镇巴县有村民送葬采用4架无人机抬棺上山，视频在网上引发关注。视频显示，4架无人机合力同时飞行，将一口棺材从山下吊运到山上。 ▲无人机抬棺上山视频截图12月23日下午，镇巴县委宣传部工作人员告诉红星新闻记者，该事件确实发生在该县某乡镇，飞手证件齐全，不存在违反相关规定。另有当地无人机飞手向红星新闻...</div>
+                <div class="item-meta">红星新闻 · 2026-12-23 23:55</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A01P7L00?scene=news-skill" target="_blank" rel="noopener">乌拉圭宣布明年1月1日起对中国公民实施免签政策</a></div>
+                <div class="item-summary">△乌拉圭（资料图）当地时间12月22日，乌拉圭政府发布行政决定，宣布自2027年1月1日起，对持有带电子芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。根据声明，从乌拉圭的卡拉斯科国际机场、拉古纳-德尔绍斯国际机场、蒙得维的亚港、科洛尼亚-德尔萨克拉门托港和卡梅洛港入境、持有带电子芯片普通护照的中国公民，可免签入境停留最长90天，并可申请延长停留90天。声明还说，该机制不适...</div>
+                <div class="item-meta">央视新闻 · 2026-12-24 00:14</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A04FYR00?scene=news-skill" target="_blank" rel="noopener">视频丨山西新绛一化工厂发生爆炸 造成5人失联、1人轻伤</a></div>
+                <div class="item-summary">记者从现场救援指挥部了解到，2026年12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。目前现场救援、医疗救治有序进行，事故原因正在进一步调查中。（总台记者 张说地 宋云屹 董琪琪 刘屿） 相关阅读山西运城新绛县一厂区发生爆炸 已致2人死亡官方通报山西新绛爆炸：事故原因正在进一步核查 2026中央广播电视总台版权所有。未经许可，请...</div>
+                <div class="item-meta">央视新闻 · 2026-12-24 06:39</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261223A0HHXL00?scene=news-skill" target="_blank" rel="noopener">没有精致布景、没有高清画质，女子11年前农村结婚照走红，当事人回应：没想到会火，翻看旧照感慨生活，就发出来了</a></div>
+                <div class="item-summary">一张11年前的农村结婚照，最近在网上火了。没有精致的布景，也没有高清的画质，但评论区都在夸新娘好看。12月23日，潇湘晨报 ·晨视频记者采访了照片中的新娘倩倩。结婚照原图，受访者供图倩倩说，照片是2015年拍的，那年她22岁。两人初中就是同学，2012年恋爱，2015年结婚。爱人看到她穿婚纱时，很惊喜也很激动。聊起为什么把老照片发到网上，倩倩告诉记者，是在翻QQ空间时看到旧照，对生活有些感慨...</div>
+                <div class="item-meta">红星新闻 · 2026-12-23 21:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A04IDN00?scene=news-skill" target="_blank" rel="noopener">警惕！日本想把硫磺岛变成新军事支点</a></div>
+                <div class="item-summary">【环球时报特约记者 晨阳 环球时报记者 马俊】二战期间曾以发生惨烈战斗而闻名一时的太平洋偏远岛屿硫磺岛，在二战结束后一直较少被关注。但日本《读卖新闻》日前透露，日本防卫省已着手在硫磺岛大兴土木，建设战斗机和无人机机库等基地设施。值得警惕的是，硫磺岛的相关军事化建设，是自卫队近期强化太平洋方向军事部署的...</div>
+                <div class="item-meta">环球网 · 2026-12-24 06:58</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A04E6G00?scene=news-skill" target="_blank" rel="noopener">大赞中国五年规划，英国首相要“抄作业”</a></div>
+                <div class="item-summary">【环球时报报道 记者 郑璇 张向阳】称赞中国五年规划让“全国都知道在做什么”，批评英国过去十年在缺乏方向的情况下踉跄前行，并希望向中国学习——在当地时间12月22日播出的一档播客节目中，英国首相伯纳姆发出上述感慨。他表示希望自己不久前提出的十年蓝图，能为英国提供一些类似的方向感。英国首相伯纳姆 资料图 图源...</div>
+                <div class="item-meta">环球网 · 2026-12-24 06:43</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261223A0F79Y00?scene=news-skill" target="_blank" rel="noopener">沪深北交易所发布2027年部分节假日休市安排</a></div>
+                <div class="item-summary">A股2027年休市安排出炉。12月23日，上海证券交易所、深圳证券交易所和北京证券交易所同步发布2027年部分节假日休市安排。（一）元旦期间，1月1日（星期五）至1月3日（星期日）休市，1月4日（星期一）起照常开市。（二）春节期间，2月5日（星期五）至2月13日（星期六）休市，2月15日（星期一）起照常开市。另外，1月31日（星...</div>
+                <div class="item-meta">澎湃新闻 · 2026-12-23 17:57</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261223A0HEKG00?scene=news-skill" target="_blank" rel="noopener">高空抛下的垃圾袋，致路人十级伤残、损失超16万元，找不到肇事者！路人起诉物业及55户业主；法院：每户都需赔偿，物业担责30%</a></div>
+                <div class="item-summary">每经编辑：梁露月,向江林 日前， 男子吴某骑着电动车经过江苏淮安市淮阴区某小区时，祸从天降，楼上抛下的一袋黑色垃圾直接砸中他。巨大冲击力让他连人带车重重摔倒在地，当场受伤。经鉴定，吴某腰椎骨折构成十级伤残，各项损失合计16万余元。 事发后公安立案调查，但小区公共视频不全、生物物证提取失败，真正的抛物人一直...</div>
+                <div class="item-meta">每日经济新闻 · 2026-12-23 20:53</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261223A0H7DX00?scene=news-skill" target="_blank" rel="noopener">乒乓全锦赛：蒯曼全胜不败斩获4金！女单决赛4-3逆转首次夺冠</a></div>
+                <div class="item-summary">2026年12月23日，全国乒乓球锦标赛落下帷幕，在最后一战——女单决赛的较量中，两位江苏选手展开强强对话，结果头号种子蒯曼在0-2、2-3落后的情况下上演大逆转，最终以4-3险胜队友石洵瑶首次加冕....</div>
+                <div class="item-meta">全言 · 2026-12-23 23:58</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261224A04JYY00?scene=news-skill" target="_blank" rel="noopener">排名第一，中国基建“实至名归”</a></div>
+                <div class="item-summary">【环球时报特约记者 甄翔】临近年末，国际知名建筑行业媒体《伦敦建筑杂志》发布报告，盘点今年以来包括机场、河道、能源、住房和数字基础设施等领域的全球主要建设项目。在报告列出的今年全球十大建设项目中，中国独占三席，数量位居全球第一，美国以两席排名第二，其他上榜国家包括印度、阿联酋、加拿大、英国和南非。中...</div>
+                <div class="item-meta">环球网 · 2026-12-24 07:03</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-24 09:33</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>
