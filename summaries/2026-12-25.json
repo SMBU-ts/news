@@ -1,0 +1,9 @@
+{
+  "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "腾讯混元开源 Hy4.1 flash，总参数 220B（含 63.5B Engram），每 token 激活约 12B，支持文本与图像输入，上下文 1M。相较 Hy4 新增稀疏与滑动窗口注意力 1:3 交替、LatentMoE 与 Engram 三项改动，内置 0.85B 投机解码器 DFly2.1。OSWorld 2.1 达 74.9%，较 Hy4 flash 高 6.8 个百分点，定价相同。",
+  "https://x.com/Kling_ai/status/2135928273834295543": "可灵转发 Artificial Analysis 评测：Kling 4.5 Preview 在文生、图生视频两榜均列第一，图生视频大幅领先 PixVerse V7，文生视频 Muse Video 2 紧随。每分钟 14.76 美元，不到 Dreamina Seedance 2.5（34.12 美元）的一半。单次最长可生成 45 秒视频，含对白、音乐与立体声，已向订阅用户及第三方 API 开放。",
+  "https://x.com/OpenAIDevs/status/2135893530501685493": "OpenAI Developers 宣布改进 ChatGPT 和 Codex 的声音生成能力：可生成并叠加逼真的音效、环境声、器乐音乐与语音，输出高保真立体声，面向游戏、视频与虚拟世界等创作场景。该消息以推文形式发布，官方未披露底层模型、可用范围与定价细节，并建议佩戴耳机体验立体声效果。",
+  "https://github.com/inclusionAI/Ling-Harness": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness，定位长时程工作：CLI 可读写文件、执行命令并管理会话，跨越多次上下文压缩。它沿用 pi 的 agent 循环，并默认开启护栏插件：修复退化输出、保证压缩不丢失任务事实、确定化超时与目录语义，还可委派并行子代理。项目以 MIT 许可发布，提供三平台 x64/arm64 免 Node.js 二进制。",
+  "https://x.com/adocomplete/status/2136175075129012321": "Anthropic 开发者关系团队的 Ado Kukic 在 Advent of Claude 2026 第 24 天演示 Claude Code 的 /batch 命令：给定大型任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划；确认后每部分由独立 agent 和 worktree 并行处理，多数以 PR 形式返回。",
+  "https://www.ithome.com/1/047/138.htm": "JFrog 披露 Hugging Face 上假冒阿里 Qwen4 的仓库在聊天模板与 Modelfile 植入提示词注入，诱导模型调用 Shell 下载约 11.5 MB 的 Windows 程序。程序伪装为 Crashpad.exe，内置门罗币挖矿、远控、键盘记录与窃密。仓库获 2226 次下载，现已被禁用；其认为 OpenCode 是主要目标，建议 Shell 执行加人工审批。",
+  "https://pydantic.dev/articles/ai-agent-quality-gates": "Pydantic 发文介绍如何为 AI 智能体设发布质量门禁：用 Pydantic Evals 把评测数据集写成 pytest 测试，在 GitHub Actions 运行并设为必需检查，失败即阻止发布。作者以虚构户外店客服智能体为例（16 封邮件各答 3 次），两个看似可放行的提示词改动都违反退款政策，90% 通过率门槛却让 16 次运行全过——曾漏过 1% 答案回归达 5/8 次。"
+}

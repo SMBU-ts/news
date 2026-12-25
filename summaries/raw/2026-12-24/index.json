@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://x.com/Zai_org/status/2135764857261838341",
+    "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
+    "source": "X：智谱 Z.ai (@Zai_org)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://x.com/arena/status/2135758678267666803",
+    "title": "https://x.com/arena/status/2135240297693266172",
+    "source": "X：Arena (@arena)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+    "title": "蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B",
+    "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://x.com/rohanpaul_ai/status/2135854397049750001",
+    "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+    "source": "X：Rohan Paul (@rohanpaul_ai)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://www.ithome.com/1/046/558.htm",
+    "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
+    "source": "IT之家·人工智能",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "005.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "title": "Cloudflare 前线复盘：如何防御 AI 驱动的网络攻击",
+    "source": "Cloudflare AI 博客",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "006.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://rdi.berkeley.edu/blog/wirebench",
+    "title": "Berkeley RDI 发布 WiREBench 评测 AI 智能体逆向工程 Android 应用能力",
+    "source": "Berkeley RDI：Blog（AI 安全与评测）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "007.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "title": "Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准",
+    "source": "Thinking Machines Lab：官方博客",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "008.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
+    "source": "TechCrunch：AI（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "009.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+    "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
+    "source": "SemiAnalysis",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "010.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://x.com/elonmusk/status/2135562065960137127",
+    "title": "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制",
+    "source": "X：Elon Musk (@elonmusk, xAI)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents",
+    "title": "Pydantic AI 如何为智能体选择合适的大语言模型",
+    "source": "Pydantic AI 官方文章",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "012.txt",
+    "ok": true,
+    "round": 1
+  }
+]
