@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg",
+    "title": "阿里快乐虾米2.0发布：AI音乐从抽卡走向精编",
+    "source": "公众号：通义实验室（千问）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "001.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://x.com/OpenRouter/status/2136474367517507698",
+    "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+    "source": "X：OpenRouter (@OpenRouter)",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://www.ithome.com/1/047/774.htm",
+    "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+    "source": "IT之家·人工智能",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "003.txt",
+    "ok": true,
+    "round": 1
+  }
+]

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日20条 · 时政精要 — 2026-12-26</title>
+<style>
+:root {
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --ink: #1e1e2e;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --brand: #8b5cf6;
+    --brand-light: #ede9fe;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, var(--brand) 0%, #7c3aed 50%, #6d28d9 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,255,.05) 0%, transparent 50%);
+}
+.hero-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    position: relative;
+}
+.hero .sub {
+    font-size: 14px;
+    opacity: .8;
+    margin-top: 6px;
+    position: relative;
+}
+.hero .date-tag {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 16px;
+    background: rgba(255,255,255,.15);
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: .03em;
+    position: relative;
+}
+
+/* ── Layout ── */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ── Backline ── */
+.backline {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+.backline a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+.backline a:hover { color: var(--brand); }
+
+/* ── List ── */
+.list {
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.03);
+    margin: 8px 0 40px;
+    overflow: hidden;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: #fafbff; }
+
+.num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-light);
+    border-radius: 10px;
+    margin-top: 2px;
+}
+
+/* 前三名特殊样式 */
+.item:nth-child(1) .num { background: var(--brand); color: #fff; }
+.item:nth-child(2) .num { background: #c4b5fd; color: #5b21b6; }
+.item:nth-child(3) .num { background: #ddd6fe; color: #6d28d9; }
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+.item-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .15s;
+}
+.item-title a:hover { color: var(--brand); }
+
+.item-summary {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.item-meta {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ── Footer ── */
+.footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+.footer a { color: var(--muted); text-decoration: none; }
+.footer a:hover { color: var(--brand); }
+
+/* ── Empty State ── */
+.empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--muted);
+}
+.empty .icon { font-size: 48px; margin-bottom: 12px; }
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+    .hero { padding: 36px 16px 30px; }
+    .hero h1 { font-size: 22px; }
+    .item { padding: 14px 16px; gap: 12px; }
+    .item-title { font-size: 15px; }
+    .num { width: 30px; height: 30px; font-size: 13px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>每日20条 · 时政精要</h1>
+    <div class="sub">一天大事，二十条尽览</div>
+    <div class="date-tag">2026-12-26</div>
+</header>
+
+<div class="backline">
+    <a href="../../archive.html">← 返回汇总</a>
+</div>
+
+<div class="container">
+    <div class="list">
+        <div class="item">
+            <span class="num">01</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261226A047B800?scene=news-skill" target="_blank" rel="noopener">2026这些突破振奋人心！一组海报骄傲回顾</a></div>
+                <div class="item-summary">2026年是“十五五”开局之年这一年“世界第一”“历史新高”频现一桩桩突破、一份份荣光汇聚成向前生长的磅礴力量一组海报骄傲回顾我国2026年高光时刻2027年新的征程即将开启让我们向着新的目标，出发！ 监制丨郑弘制片人丨刘峻廷策划丨王丹妮编辑丨巩丽慧视觉丨李承章 2026中央广播电视总台版权所有。未经许可，请勿转载...</div>
+                <div class="item-meta">央视新闻 · 2026-12-26 06:30</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">02</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261226A04FV300?scene=news-skill" target="_blank" rel="noopener">时政微观察丨“老百姓的事就是大事”</a></div>
+                <div class="item-summary">“柴米油盐、三餐四季，每个‘小家’热气腾腾，中国这个‘大家’就蒸蒸日上。”在2026年新年贺词中，习近平总书记温暖朴素的话语，直抵人心。中国式现代化，民生为大。一年来，无论是赴地方考察调研，还是主持召开重要会议，总书记始终心系人民群众的安居乐业、安危冷暖。他深情地说：“‘一枝一叶总关情’，老百姓的生活是...</div>
+                <div class="item-meta">央视新闻 · 2026-12-26 07:00</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">03</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0CMBE00?scene=news-skill" target="_blank" rel="noopener">财经老王丨明年，国家的钱要怎么花？</a></div>
+                <div class="item-summary">全国财政工作会议今天闭幕，2027年，我国将实施更加积极有效的财政政策。老王在会上注意到，明年国家的钱怎么花，一头连着大家挣钱的机会，一头连着家庭的生活开支。先说大家最关心的工作。中央经济工作会议明确，要把实施扩大内需战略和就业优先战略摆在突出位置。怎么落实呢？财政部提出，明年要聚焦高校毕业生、农民工、就业困难人员等重点人群，实施好稳岗扩容提质行动，用好就业补助、失业保险等政策。这几年，我国...</div>
+                <div class="item-meta">央视新闻 · 2026-12-25 15:48</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">04</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261226A04R2I00?scene=news-skill" target="_blank" rel="noopener">年终购物车，有啥新变化？</a></div>
+                <div class="item-summary">各地陆续推出跨年迎新消费季活动——年终购物车，有啥新变化？“跨年迎新消费季来了！”“灯光秀、冰雪季、消费券，统统安排上。”元旦、春节将近，各地陆续推出迎新消费季活动，为消费市场增添喜庆氛围和澎湃活力。作为经济增长的主要引擎，消费一头连着宏观经济大盘，一头连着千家万户的生活，在国民经济中发挥着基础性作...</div>
+                <div class="item-meta">新华网 · 2026-12-26 07:36</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">05</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261226A00N0W00?scene=news-skill" target="_blank" rel="noopener">视频丨2026，看见冲锋的力量</a></div>
+                <div class="item-summary">2026年，人民军队一路奋进、制胜向强。战舰犁波远海，战鹰巡弋长空，铁甲砺刃演训场，长剑倚天向战行……冲锋，始终是人民军队不变的姿态。2027，让我们继续向前冲锋！（来源 国防部发布）...</div>
+                <div class="item-meta">央视新闻 · 2026-12-26 00:46</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">06</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261226A03O3Q00?scene=news-skill" target="_blank" rel="noopener">新华社权威快报|京冀首条跨省域地铁正式通车</a></div>
+                <div class="item-summary">12月26日首班车起，京冀首条跨省域地铁北京地铁22号线（红庙—平谷）正式通车运营。线路全长约78公里，共设车站20座，有效串联北京CBD核心区、北京城市副中心、河北燕郊及北京平谷新城等重点功能区。 北京地铁22号线采用市域D型列车，最高时速160公里，满载可容纳乘客2600余人。乘客从河北燕郊至北京城市副中心约11分钟，至...</div>
+                <div class="item-meta">新华社新闻 · 2026-12-26 05:30</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">07</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261226A00MUY00?scene=news-skill" target="_blank" rel="noopener">这件事每周做一次 痴呆风险或可降低67%！</a></div>
+                <div class="item-summary">如今越来越多人习惯点外卖、外出就餐，在家做饭的频率明显降低。英国《流行病学与社区健康杂志》刊登的日本一项新研究表明，居家烹饪或能保护大脑，老人每周做一顿饭，痴呆症风险就能减三成。日本东京科学研究所与千叶大学团队对1万余名65岁以上的老年人展开了为期6年的随访。研究人员通过问卷评估了参试者的下厨频率，将每...</div>
+                <div class="item-meta">央视新闻 · 2026-12-26 00:45</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">08</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261226A00GPA00?scene=news-skill" target="_blank" rel="noopener">视频丨628.6亿元！“中国妆”，火爆海外</a></div>
+                <div class="item-summary">今年以来，国货美妆有两个热词：国内，“轻约妆”悄然走红；海外，“中国妆”成了热门词条。一边消费者不再只满足于买标准化成品，而是追求“独一份”的参与感和体验感；另一边，中式风格外壳、雕花膏体的化妆品让海外消费者惊叹，并带火入境游消费。 35分钟上门体验“场景妆”记者最近体验了一次“轻约妆”。记者介绍，化...</div>
+                <div class="item-meta">央视新闻 · 2026-12-26 00:27</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">09</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261226A01A7900?scene=news-skill" target="_blank" rel="noopener">寒冬泡汤去！全国泡温泉地图来了</a></div>
+                <div class="item-summary">眼下北方严寒、南方湿冷，各地温泉度假区迎来客流高峰。小汤山温泉、古尔沟温泉、聚龙火山温泉⋯⋯你最喜欢哪一处泡汤胜地？一起来看全国泡温泉地图。 我国天然温泉资源丰富南北温泉各有特色我国天然温泉资源丰富，集中分布在西藏、云南、台湾、广东、福建等地，占全国温泉总数的一半以上。温泉分类方式多样，国际上尚未形成统一标准，一般来说，可按水温、酸碱度、化学成分划分不同类型。根据水温，可分为冷泉、温泉、热泉...</div>
+                <div class="item-meta">央视新闻 · 2026-12-26 01:31</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">10</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A06UIT00?scene=news-skill" target="_blank" rel="noopener">淡水鱼也能做成刺身吃？剩饭剩菜加热后可以放心吃？丨每周食安辟谣</a></div>
+                <div class="item-summary">策划制作出品丨科学辟谣 X 食安中国 审核丨阮光锋 科信食品与健康信息交流中心副主任 中华预防医学会健康传播分会委员责编丨丁崝本文封面图片及文内图片来自版权图库转载使用可能引发版权纠纷原创图文转载请后台回复“转载”点亮“推荐”一起涨知识！...</div>
+                <div class="item-meta">科学辟谣 · 2026-12-25 10:03</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">11</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0IK4K00?scene=news-skill" target="_blank" rel="noopener">武汉一女子带1公斤金元宝和1公斤金条变现155万，检测的十几分钟时间内金价下跌，1公斤少赚2000元；6天前刚变现156万，店员：她操作很专业</a></div>
+                <div class="item-summary">“金价震荡上演‘分钟级’波动，武汉女子提2公斤金元宝变现156万”登上热搜的当事人，时隔6天再度现身武商MALL・世贸黄金回收专柜。12月24日，该市民携1公斤金元宝与1公斤投资金条办理回收，在检测的十余分钟里，回收价每克下调2元，“分钟级”行情波动的戏剧性场景再度上演。至此，该市民一周内累计变现4公斤黄金，虽较年...</div>
+                <div class="item-meta">极目新闻 · 2026-12-25 22:38</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">12</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0AX4M00?scene=news-skill" target="_blank" rel="noopener">马克龙发声：“停止敌对行动”</a></div>
+                <div class="item-summary">参考消息网12月25日报道 据法新社12月24日报道，法国总统马克龙24日要求伊朗总统佩泽希齐扬“停止”针对法国的“敌对行动”。巴黎尤其指责德黑兰10月对联网制冷系统的大规模网络攻击，而德黑兰再次予以否认。马克龙在与伊朗总统通电话之后在社交平台X上发文称：“我告知了对方我们对伊朗针对法国的敌对行动的最坚定要求，这...</div>
+                <div class="item-meta">参考消息 · 2026-12-25 21:51</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">13</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0H7S500?scene=news-skill" target="_blank" rel="noopener">豪华车品牌不断降价，消费者：买得起却修不起，买车时需计算用车成本</a></div>
+                <div class="item-summary">本报（chinatimes.net.cn）记者田野 于建平 北京报道日前，《华夏时报》记者在走访北京汽车市场中了解到，奥迪A4L裸车价格已经下探至20万元以内，老款奥迪A6L在部分经销商处出现26万元左右的清库报价，宝马5系等传统豪华车型的终端优惠也在持续扩大。曾经需要三四十万元甚至更高预算才能考虑的豪华品牌，如今正在进入更多普...</div>
+                <div class="item-meta">华夏时报 · 2026-12-25 20:43</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">14</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0DTZY00?scene=news-skill" target="_blank" rel="noopener">天津市委原常委、天津警备区原司令员滑兵来将军逝世</a></div>
+                <div class="item-summary">澎湃新闻记者从相关方面获悉，天津市委原常委、天津警备区原司令员，河北省委原常委、河北省军区原司令员滑兵来将军，于2026年12月22日逝世，享年84岁。公开资料显示，滑兵来曾任河北石家庄军分区司令员，河北省军区参谋长，河北省军区司令员，河北省委常委、省军区司令员，天津市委常委、天津警备区司令员，少将军衔。此后...</div>
+                <div class="item-meta">澎湃新闻 · 2026-12-25 22:05</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">15</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0FBD900?scene=news-skill" target="_blank" rel="noopener">冻冻冻冻！本轮寒潮还将持续多久？最新研判</a></div>
+                <div class="item-summary">寒潮影响已进入最强时段，今明天北方多地迎来今冬最冷一天，真的实~在~太~冻~人~了！来看看今天有多冷就今早（25日4～10时最低气温）来看，沈阳、长春、哈尔滨这温度，室外就是天然大冷冻库。-40℃是什么体验？皮肤露出来就可能冻伤的地步。最可怕的是，这轮寒潮不仅冻人，还附赠大风刮骨刀。都不用零下几十度，哪怕只是...</div>
+                <div class="item-meta">央视新闻 · 2026-12-25 18:52</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">16</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0EVO000?scene=news-skill" target="_blank" rel="noopener">英伟达或于明年1月CES发布RTX 60系列 旗舰6090/6080最快2月上市</a></div>
+                <div class="item-summary">【英伟达或于明年1月CES发布RTX 60系列 旗舰6090/6080最快2月上市】财联社12月25日电，据报道，英伟达可能在明年1月举行的CES展会上，正式公布下一代GeForce RTX 60系列游戏显卡。其中，定位最高端的RTX 6090和RTX 6080最快有望于明年2月上市。...</div>
+                <div class="item-meta">财联社 · 2026-12-25 17:53</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">17</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0E8R900?scene=news-skill" target="_blank" rel="noopener">央企发展，迎来标志性节点</a></div>
+                <div class="item-summary">12月23日，中央企业负责人会议召开。长安街知事（微信ID：Capitalnews）获悉，2026年中央企业资产总额首次突破百万亿元。专家认为，这是央企发展史上一个标志性节点，意味着央企的产业底盘更加坚实。2026年，新一轮国资国企改革起步实施。重组整合有序推进，国家数据集团、中国特化集团正式成立，中国石化重组中国航油，专...</div>
+                <div class="item-meta">长安街知事 · 2026-12-25 21:55</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">18</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0DK0U00?scene=news-skill" target="_blank" rel="noopener">家庭“小账本”调查表要填父母单位、年收入？学校：是课堂实践活动，表格不用交，只是让学生感受父母辛劳</a></div>
+                <div class="item-summary">近日，浙江省嘉兴市有网友发视频称，学校给学生发了一张表格，内容是家庭“小账本”综合实践活动调查表，表格里需要填写父母工作单位、年收入、工作环境、父母爱好、年收入总计和年开支总计等信息。 家....</div>
+                <div class="item-meta">大风新闻 · 2026-12-25 16:41</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">19</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225A0CAXT00?scene=news-skill" target="_blank" rel="noopener">考古学家谈2026：我在三星堆发现了“天外来铁”</a></div>
+                <div class="item-summary">科学圆桌会｜考古学家黎海超谈2026：我在三星堆发现了“天外来铁”电脑屏幕上，一件模拟陨铁器的刃部抵住青铜大面具，沿着预定边缘切入。模拟不断推进，青铜最终被贯穿，面具上留下一个方孔。这是2026年我们与北京理工大学岳裕丰教授团队合作开展的一项数字模拟实验，主角是三星堆七号祭祀坑出土的陨铁器。陨铁，即铁陨石，...</div>
+                <div class="item-meta">北京日报客户端 · 2026-12-25 15:29</div>
+            </div>
+        </div>
+        <div class="item">
+            <span class="num">20</span>
+            <div class="item-body">
+                <div class="item-title"><a href="https://view.inews.qq.com/a/20261225V0G1QW00?scene=news-skill" target="_blank" rel="noopener">超每日推荐摄入量25倍！福州 27岁小伙每天狂补10000单位维生素D ，两个月后，体检查出指标“爆了”！医生 ：摄入过量增加肾结石 风险，日常生活中，可多吃深海鱼 、蛋黄 、动物肝脏 等补充维D</a></div>
+                <div class="item-summary">超每日推荐摄入量25倍！#福州 27岁小伙每天狂补10000单位#维生素D ，两个月后，体检查出指标“爆了”！#医生 ：摄...</div>
+                <div class="item-meta">福建卫生报 · 2026-12-25 19:10</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>数据来源：<a href="https://news.qq.com/" target="_blank" rel="noopener">腾讯新闻</a> · 生成时间 2026-12-26 08:50</p>
+    <p style="margin-top:4px">Powered by <a href="https://github.com/SMBU-ts/news" target="_blank" rel="noopener">每日新闻站</a></p>
+</footer>
+
+</body>
+</html>
