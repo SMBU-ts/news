@@ -1,0 +1,4 @@
+{
+  "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash": "蚂蚁百灵开源多模态模型 Ling-3.3-flash，约 560B 总参、25B 激活，支持原生 1M Token 上下文。AA 智能指数从 30 升至 41，单任务输出 Token 减少约 27%；Terminal-Bench 4.1 完成率 35.4%→61.1%，幻觉率 34.7%→20.8%。架构上 MLA 升级为压缩稀疏注意力（7 层 KDA 配 1 层 CSA），已适配平头哥真武芯片。",
+  "https://x.com/addyosmani/status/2136723307953262903": "Addy Osmani 总结 12 条让 Claude Code 承接更大任务的技巧，附可复制的提示词。要点包括：教 Claude 启动并测试应用；把“修一个 bug”升级为完整目标；开工前让 Claude 采访提问；用独立子智能体反驳结论；用 Stop 钩子收尾前自动跑测试；同一错误纠正两次就写进 CLAUDE.md；长任务搬到云端；重复杂活设为每周任务；用 /ship 备好 PR。"
+}
