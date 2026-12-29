@@ -1,0 +1,12 @@
+{
+  "https://x.com/SandAI_HQ/status/2137579376325886436": "Sand.ai 宣布开源 482B 参数视频生成基座模型 MAGI-2，每 token 约 27B 激活，权重与推理代码已上架 GitHub 和 Hugging Face。模型支持文生视频、参考生成和带首帧控制的图生视频，可结合图像、视频、音频参考实现原生音视频同步生成，仅需 16 步采样、无需 CFG，输出 540p 与 720p、每秒 25 或 12.5 帧。",
+  "https://huggingface.co/inclusionAI/DT-OCR-1.0": "蚂蚁数科基于 Qwen3.5 微调开源 0.8B 文档 OCR 模型 DT-OCR-1.0，支持文本、公式转 LaTeX 与表格重建，Apache-2.0 许可。OmniDocBench v1.6 综合 97.83 排第一，Real5-OmniDocBench 94.07 居第二；配 PP-DocLayoutV4 可整页解析导出 Markdown/JSON，A800 单卡吞吐 4.09 页/秒。",
+  "https://x.com/OpenAIDevs/status/2137619257206976604": "OpenAI 开发者账号宣布，Codex Cloud 现可直接在 iPhone 上构建并预览 iPhone 应用：用户在桌面端或移动端描述想做的 iOS 应用，即可在聊天窗口旁看到实时预览并随时迭代，全程无需配置 Xcode 环境。",
+  "https://x.com/gdb/status/2137635018843603293": "Greg Brockman 转发上述公告并称自己编程近 20 年却从未真正做过 iOS 应用，当天首次用手机在 Codex Cloud 上做出了第一个，感叹开发从未如此触手可及，再次强调桌面与移动端均可使用、无需配置 Xcode。",
+  "https://www.ithome.com/1/048/329.htm": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，定位为人工智能领域基础性、综合性立法。草案明确国家建立人工智能协调机制、覆盖全生命周期的安全风险防治体系，建立分级分类治理机制并对关键人工智能作特别规定，同时就国际合作与不履行安全义务的法律责任作出规定，为各行业应用预留制度空间。",
+  "https://www.ithome.com/1/048/431.htm": "针对社区曝光 Claude Desktop 内置隐藏设备检测模块 Umber Finch，Anthropic 工程师 Addy Osmani 证实这是针对部分账号的反滥用测试，用于识别账号农场和违规转售访问权限，未读取聊天记录，测试已关闭。研究显示该模块在 Windows 端执行 153 次本地查询，检测硬件标识、TPM、代理设置及 Frida 等调试工具，并统计 5 秒内键鼠事件次数。",
+  "https://x.com/Waymo/status/2137665269296406834": "Waymo 宣布已获准在宾夕法尼亚州开展完全自动驾驶，未来数周费城将出现不配备人类驾驶员的车辆，匹兹堡则在为 2027 年的完全自动驾驶运营做准备。公司称距离面向公众提供乘车服务又近一步，预计将在新一年实现，并引导用户关注官网更新与 App 上线通知。",
+  "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes": "Anthropic 强化学习工程师 Michael Graczyk 在 X 上回复学者质疑时称，某些情况下应允许 Claude 杀人，理由同警察与士兵持枪，并称控制权由更聪明的机器接管后精英不必是人类，相关帖文随后删除。争议源于 Anthropic 更新 Claude 宪法，要求其永远不得杀害很大一部分人类；公司重申治理权应交由人类。",
+  "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg": "腾讯混元发布 Hypa（Hunyuan Physical Agent）框架，复用 Claude Code、Codex 等编程智能体脚手架，仅用 /spec、/status、/observe、/act、/finish 五个工具接口连接机器人本体，并开源不含仿真器特权信息的 RUA 运行框架；同时以 AutoRoboTask 合成仿真环境与轨迹，在 Hy4 基础上训出 Hy4-Hypa。",
+  "https://x.com/elonmusk/status/2137530157770404248": "Musk 转发网友 Mikhail Samin 整理的 LeCun 预测反例网站并配文 lol。该站翻查 LeCun 十年演讲、论文与推文，逐条验证其公开判断，反例由 11 条增至 18 条，涵盖 GPT-4 理解物理世界、Toolformer、o1、Gemini 1.5 Pro 图灵完备性、AlphaEvolve 改进矩阵乘法等，每条附出处与实验；作者仍认可 LLM 会产生幻觉等三条判断。"
+}
