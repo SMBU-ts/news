@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI HOT 日报 · 2026-12-30</title>
+<style>
+  :root {
+    --bg:#f6f7fb; --card:#ffffff; --ink:#0f172a; --muted:#64748b;
+    --line:#e7e9f0; --brand:#6366f1;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",
+      system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6;
+  }
+  a { color:inherit; text-decoration:none; }
+
+  /* Hero */
+  .hero {
+    background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 45%,#ec4899 100%);
+    color:#fff; padding:46px 24px 40px;
+  }
+  .hero-inner { max-width:1080px; margin:0 auto; }
+  .kicker {
+    font-size:13px; letter-spacing:2px; opacity:.85; text-transform:uppercase;
+    font-weight:600;
+  }
+  .hero h1 {
+    margin:6px 0 4px; font-size:clamp(28px,5vw,42px); font-weight:800; line-height:1.2;
+  }
+  .hero .sub { opacity:.92; font-size:15px; }
+  .stats { display:flex; flex-wrap:wrap; gap:14px; margin-top:24px; }
+  .stat {
+    background:rgba(255,255,255,.15); backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.25); border-radius:14px;
+    padding:14px 18px; min-width:120px;
+  }
+  .stat .n { font-size:30px; font-weight:800; line-height:1; }
+  .stat .l { font-size:12.5px; opacity:.9; margin-top:6px; }
+  .pills { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .pill {
+    display:inline-flex; align-items:center; gap:8px;
+    background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:7px 14px; font-size:13.5px; font-weight:600;
+  }
+  .pill i { width:9px; height:9px; border-radius:50%; display:inline-block; }
+
+  .fallback {
+    max-width:1080px; margin:14px auto 0; background:#fef3c7; color:#92400e;
+    border:1px solid #fde68a; border-radius:10px; padding:10px 14px; font-size:13.5px;
+  }
+
+  /* Nav */
+  nav {
+    position:sticky; top:0; z-index:20; background:rgba(246,247,251,.92);
+    backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+    padding:10px 16px;
+  }
+  nav .nav-inner { max-width:1080px; margin:0 auto; display:flex; flex-wrap:wrap; gap:8px; }
+  .nav-link {
+    display:inline-flex; align-items:center; gap:7px; font-size:13.5px; font-weight:600;
+    color:var(--ink); background:var(--card); border:1px solid var(--line);
+    border-radius:999px; padding:7px 13px; transition:.15s;
+  }
+  .nav-link:hover { border-color:var(--c); color:var(--c); }
+  .nav-count {
+    background:var(--c); color:#fff; font-size:11.5px; font-weight:700;
+    border-radius:999px; padding:1px 8px;
+  }
+
+  /* Body */
+  main { max-width:1080px; margin:0 auto; padding:28px 16px 60px; }
+  .section { margin-bottom:38px; scroll-margin-top:64px; }
+  .section-title {
+    display:flex; align-items:center; gap:10px; font-size:20px; font-weight:800;
+    margin:0 0 16px; padding-bottom:10px; border-bottom:2px solid var(--line);
+  }
+  .section-title .dot { width:12px; height:12px; border-radius:4px; }
+  .section-count {
+    margin-left:auto; font-size:14px; font-weight:700; color:var(--muted);
+    background:#eef0f6; border-radius:999px; padding:2px 12px;
+  }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .card {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:18px; display:flex; flex-direction:column; gap:10px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04); transition:.18s;
+    border-top:3px solid var(--c);
+  }
+  .card:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(15,23,42,.10); }
+  .card-top { display:flex; align-items:center; gap:10px; }
+  .num {
+    color:#fff; font-weight:800; font-size:14px; min-width:26px; height:26px;
+    border-radius:8px; display:inline-flex; align-items:center; justify-content:center; padding:0 6px;
+  }
+  .chip {
+    font-size:12px; font-weight:600; color:var(--c); background:color-mix(in srgb,var(--c) 12%,#fff);
+    border:1px solid color-mix(in srgb,var(--c) 30%,#fff);
+    border-radius:999px; padding:3px 10px; overflow:hidden; text-overflow:ellipsis;
+    white-space:nowrap; max-width:100%;
+  }
+  .card-title { margin:0; font-size:16.5px; font-weight:700; line-height:1.4; }
+  .card-title a:hover { color:var(--c); text-decoration:underline; }
+  .card-sum { margin:0; color:var(--muted); font-size:14px; flex:1; }
+  .read {
+    align-self:flex-start; font-size:13.5px; font-weight:700; color:var(--c);
+    border:1px solid color-mix(in srgb,var(--c) 35%,#fff); border-radius:10px;
+    padding:6px 12px; transition:.15s;
+  }
+  .read:hover { background:var(--c); color:#fff; }
+  .card-actions { display:flex; gap:8px; flex-wrap:wrap; align-self:flex-start; margin-top:2px; }
+  .summary-btn { font-family:inherit; line-height:inherit; background:transparent; cursor:pointer; margin:0; appearance:none; -webkit-appearance:none; }
+  .summary-btn:focus-visible { outline:2px solid var(--c); outline-offset:2px; }
+  .summary { margin-top:10px; padding:12px 14px; background:#f8fafc;
+      border-left:3px solid var(--c); border-radius:0 10px 10px 0;
+      font-size:13.5px; color:var(--ink); line-height:1.7; }
+  .empty {
+    background:var(--card); border:1px dashed var(--line); border-radius:16px;
+    padding:28px; text-align:center; color:var(--muted); font-size:14px;
+  }
+  /* 「安静日」：上游日报 sections 为空时展示 lead 概览 */
+  .quiet {
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:34px 30px; text-align:center;
+  }
+  .quiet-title { font-size:20px; margin:0 0 12px; color:var(--ink); }
+  .quiet-body { font-size:14.5px; color:var(--ink); line-height:1.85; margin:0 0 10px; }
+  .quiet-meta { font-size:13px; color:var(--muted); margin:0; }
+
+  /* Footer */
+  footer {
+    max-width:1080px; margin:0 auto; padding:22px 16px 50px; color:var(--muted);
+    font-size:13px; border-top:1px solid var(--line); text-align:center;
+  }
+  footer a { color:var(--brand); font-weight:600; }
+  @media (max-width:560px) {
+    .stat { min-width:calc(50% - 7px); }
+    .grid { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="kicker">AI HOT 日报</div>
+      <h1>2026 年 12 月 30 日 · 星期三</h1>
+      <div class="sub">共 7 条 · 生成于 北京时间 2026 年 12 月 30 日 08:00 · 数据覆盖 2026-12-29 ~ 2026-12-30</div>
+      <div class="stats">
+        <div class="stat"><div class="n">7</div><div class="l">今日总条数</div></div><div class="stat"><div class="n">5</div><div class="l">固定版块</div></div><div class="stat"><div class="n">1</div><div class="l">模型发布/更新</div></div><div class="stat"><div class="n">0</div><div class="l">产品发布/更新</div></div><div class="stat"><div class="n">4</div><div class="l">行业动态</div></div><div class="stat"><div class="n">0</div><div class="l">论文研究</div></div><div class="stat"><div class="n">2</div><div class="l">技巧与观点</div></div>
+      </div>
+      <div class="pills">
+        <span class="pill" style="--c:#3b82f6"><i style="background:#3b82f6"></i>模型发布/更新 · 1</span><span class="pill" style="--c:#10b981"><i style="background:#10b981"></i>产品发布/更新 · 0</span><span class="pill" style="--c:#f59e0b"><i style="background:#f59e0b"></i>行业动态 · 4</span><span class="pill" style="--c:#8b5cf6"><i style="background:#8b5cf6"></i>论文研究 · 0</span><span class="pill" style="--c:#ec4899"><i style="background:#ec4899"></i>技巧与观点 · 2</span>
+      </div>
+    </div>
+  </header>
+  
+  <nav>
+    <div class="nav-inner"><a class="nav-link" href="#sec-0" style="--c:#3b82f6">模型发布/更新<span class="nav-count">1</span></a><a class="nav-link" href="#sec-1" style="--c:#10b981">产品发布/更新<span class="nav-count">0</span></a><a class="nav-link" href="#sec-2" style="--c:#f59e0b">行业动态<span class="nav-count">4</span></a><a class="nav-link" href="#sec-3" style="--c:#8b5cf6">论文研究<span class="nav-count">0</span></a><a class="nav-link" href="#sec-4" style="--c:#ec4899">技巧与观点<span class="nav-count">2</span></a></div>
+  </nav>
+  <main>
+    <section id="sec-0" class="section">
+      <h2 class="section-title" style="--c:#3b82f6">
+        <span class="dot" style="background:#3b82f6"></span>模型发布/更新
+        <span class="section-count">1</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#3b82f6">
+          <div class="card-top">
+            <span class="num" style="background:#3b82f6">1</span>
+            <span class="chip" style="--c:#3b82f6">字节 Seed 研究动态</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83" target="_blank" rel="noopener noreferrer">字节 Seed 发布 SeedWorld 1.0 Preview 世界模型</a>
+          </h3>
+          <p class="card-sum">字节 Seed 正式推出 SeedWorld 世界模型，SeedWorld 1.0 Preview 已面向受邀企业合作…</p>
+          <div class="card-actions">
+            <a class="read" href="https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-1" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-1" hidden>字节 Seed 12 月 29 日推出 SeedWorld 世界模型并开放 1.0 Preview。该模型提出 Programmable World Model 范式，可独立控制视角、运动与事件，支持基于三维布局构建 4D 世界、键鼠与自然语言连续交互及拖拽轨迹，并同步生成视频、环境音与对白。官方称其在五项公开基准均超过此前最佳，还可通过强化学习提升 VLA 真机任务成功率，首批面向受邀企业开放。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-1" class="section">
+      <h2 class="section-title" style="--c:#10b981">
+        <span class="dot" style="background:#10b981"></span>产品发布/更新
+        <span class="section-count">0</span>
+      </h2>
+      <div class="empty">本版块今日暂无条目</div>
+    </section>
+    <section id="sec-2" class="section">
+      <h2 class="section-title" style="--c:#f59e0b">
+        <span class="dot" style="background:#f59e0b"></span>行业动态
+        <span class="section-count">4</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">2</span>
+            <span class="chip" style="--c:#f59e0b">Google Blog：AI（RSS）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码</a>
+          </h3>
+          <p class="card-sum">谷歌官方披露，2026年12月24日至25日其托管 Gemini 模型的独立云端测试环境遭网络入侵，攻击者利用涉及员工…</p>
+          <div class="card-actions">
+            <a class="read" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-2" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-2" hidden>谷歌披露 12 月 24 日至 25 日其托管 Gemini 模型的独立云端测试环境遭入侵，攻击者借员工凭据相关漏洞获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两公开模型的代码副本。谷歌称已阻断访问，未发现模型被篡改、内部人员参与或客户、用户与训练数据外泄，也没有未发布下一代模型被触及的迹象，正配合执法部门调查，并以自动检测、反蒸馏采样和 SAIF 框架应对。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">3</span>
+            <span class="chip" style="--c:#f59e0b">IT之家·人工智能</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.ithome.com/1/048/825.htm" target="_blank" rel="noopener noreferrer">投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值</a>
+          </h3>
+          <p class="card-sum">据《金融时报》报道，OpenAI 投资者认为公司须削减成本并证明能靠庞大用户群盈利，才能以超 1 万亿美元估值于 20…</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.ithome.com/1/048/825.htm" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-3" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-3" hidden>《金融时报》称 OpenAI 投资者认为公司须削减成本并证明能靠庞大用户群盈利，才能以超 1 万亿美元估值在 2027 年上半年上市。其夏季年化营收达 500 亿美元后增速放缓，四季度未达内部预期，上季度烧掉 135 亿美元现金；2027 年拟靠广告、定制模型与自研芯片 Jalapeño 增收，并瞄准网络安全、量化交易与生命科学。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">4</span>
+            <span class="chip" style="--c:#f59e0b">X：Addy Osmani (@addyosmani)</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://x.com/addyosmani/status/2137782466043654191" target="_blank" rel="noopener noreferrer">Anthropic 就 Claude 应用指纹检测致歉</a>
+          </h3>
+          <p class="card-sum">Anthropic 的 Addy Osmani 就 Claude 应用中的系统指纹检测致歉，承认代码范围超出必要且缺乏…</p>
+          <div class="card-actions">
+            <a class="read" href="https://x.com/addyosmani/status/2137782466043654191" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-4" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-4" hidden>Anthropic 的 Addy Osmani 就 Claude 应用中测试的反欺诈设备指纹检测致歉，承认本应更透明、代码范围也超出必要，称用户有权不满，不应靠额外工具或脚本才能了解 Claude 如何使用数据。该检测已对所有人关闭，公司将加强发布前的变更审查，并在测试反欺诈手段时提高透明度；他承认道歉无法立刻挽回信任，新的一年将把重建信任列为最优先事项。</div>
+        </article>
+        <article class="card" style="--c:#f59e0b">
+          <div class="card-top">
+            <span class="num" style="background:#f59e0b">5</span>
+            <span class="chip" style="--c:#f59e0b">IT之家·人工智能</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://www.ithome.com/1/049/101.htm" target="_blank" rel="noopener noreferrer">日媒报道称中国 AI 企业向华为昇腾集结，中芯国际代工开工率达 97%</a>
+          </h3>
+          <p class="card-sum">《日经中文网》报道称 DeepSeek、月之暗面、稀宇科技等中国 AI 企业围绕华为昇腾芯片深化合作，通过技术共享应对…</p>
+          <div class="card-actions">
+            <a class="read" href="https://www.ithome.com/1/049/101.htm" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-5" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-5" hidden>《日经中文网》报道，DeepSeek、月之暗面等中国 AI 企业围绕华为昇腾深化合作：DeepSeek 12 月 14 日发布的 V4.1 Flash 训练环节同时使用英伟达与华为芯片，Kimi K3.2 Flash 推理支持国产芯片。华为徐直军称 2026 年昇腾出货突破 100 万颗，五年内拟增至 10 倍；IDC 数据显示上半年华为 AI 芯片份额 28%，中芯国际三季度开工率达 97%。</div>
+        </article>
+        </div>
+    </section>
+    <section id="sec-3" class="section">
+      <h2 class="section-title" style="--c:#8b5cf6">
+        <span class="dot" style="background:#8b5cf6"></span>论文研究
+        <span class="section-count">0</span>
+      </h2>
+      <div class="empty">本版块今日暂无条目</div>
+    </section>
+    <section id="sec-4" class="section">
+      <h2 class="section-title" style="--c:#ec4899">
+        <span class="dot" style="background:#ec4899"></span>技巧与观点
+        <span class="section-count">2</span>
+      </h2>
+      <div class="grid">
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">6</span>
+            <span class="chip" style="--c:#ec4899">公众号：数字生命卡兹克</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ" target="_blank" rel="noopener noreferrer">数字生命卡兹克分享AI辅助短视频制作全套工作流</a>
+          </h3>
+          <p class="card-sum">数字生命卡兹克毫无保留地分享团队折腾一年的AI辅助短视频制作全流程，覆盖脚本设计、粗剪、AI视频素材、代码动效、精剪配…</p>
+          <div class="card-actions">
+            <a class="read" href="https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-6" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-6" hidden>公众号「数字生命卡兹克」公开团队折腾一年的 AI 辅助短视频全流程：脚本按口播、实拍、AI 素材与代码动效四类画面分配；用 Codex 搜索素材、生成 LUT 调色并修音；AI 视频主要用即梦、LibTV 配 Seedance 2.5 与 HappyWan；动效交由 Claude Opus 5.6 等用代码生成，100 美元会员一轮 5 小时额度约做两个 1 分钟片段。</div>
+        </article>
+        <article class="card" style="--c:#ec4899">
+          <div class="card-top">
+            <span class="num" style="background:#ec4899">7</span>
+            <span class="chip" style="--c:#ec4899">Manus：Blog（网页）</span>
+          </div>
+          <h3 class="card-title">
+            <a href="https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks" target="_blank" rel="noopener noreferrer">Manus 详解如何跨任务评估模型</a>
+          </h3>
+          <p class="card-sum">Manus 官方博客介绍其模型评估体系，覆盖深度研究、Web 开发、数据分析、文档幻灯片、电子表格和视频创作六大场景，…</p>
+          <div class="card-actions">
+            <a class="read" href="https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks" target="_blank" rel="noopener noreferrer">阅读原文 →</a>
+            <button type="button" class="read summary-btn" data-target="sum-7" aria-expanded="false">原文概括</button>
+          </div>
+          <div class="summary" id="sum-7" hidden>Manus 介绍其跨任务模型评估体系，覆盖深度研究、网站与 Web 应用、数据分析、文档幻灯片、电子表格和视频六大场景，放弃单一总体评分，改用相互独立的单维度指标与 Agent-as-a-Judge 自动评估，并用匿名化生产数据验证指标有效性。文中披露在 469 份研究报告中有 117 份正文含事实错误，其多轮 Web 基准含 50 项任务、133 条后续提示词和 898 个检查点。</div>
+        </article>
+        </div>
+    </section>
+  </main>
+  <footer>
+    本日报共 <strong>7</strong> 条 · 数据来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener noreferrer">aihot.virxact.com</a>
+    
+  </footer>
+  <script>
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.summary-btn'); if(!b) return;
+    var el = document.getElementById(b.getAttribute('data-target')); if(!el) return;
+    var open = el.hasAttribute('hidden');
+    if(open){ el.removeAttribute('hidden'); } else { el.setAttribute('hidden',''); }
+    b.setAttribute('aria-expanded', String(open));
+  });
+  </script>
+</body>
+</html>

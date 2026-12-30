@@ -1,0 +1,9 @@
+{
+  "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83": "字节 Seed 12 月 29 日推出 SeedWorld 世界模型并开放 1.0 Preview。该模型提出 Programmable World Model 范式，可独立控制视角、运动与事件，支持基于三维布局构建 4D 世界、键鼠与自然语言连续交互及拖拽轨迹，并同步生成视频、环境音与对白。官方称其在五项公开基准均超过此前最佳，还可通过强化学习提升 VLA 真机任务成功率，首批面向受邀企业开放。",
+  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/": "谷歌披露 12 月 24 日至 25 日其托管 Gemini 模型的独立云端测试环境遭入侵，攻击者借员工凭据相关漏洞获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两公开模型的代码副本。谷歌称已阻断访问，未发现模型被篡改、内部人员参与或客户、用户与训练数据外泄，也没有未发布下一代模型被触及的迹象，正配合执法部门调查，并以自动检测、反蒸馏采样和 SAIF 框架应对。",
+  "https://www.ithome.com/1/048/825.htm": "《金融时报》称 OpenAI 投资者认为公司须削减成本并证明能靠庞大用户群盈利，才能以超 1 万亿美元估值在 2027 年上半年上市。其夏季年化营收达 500 亿美元后增速放缓，四季度未达内部预期，上季度烧掉 135 亿美元现金；2027 年拟靠广告、定制模型与自研芯片 Jalapeño 增收，并瞄准网络安全、量化交易与生命科学。",
+  "https://x.com/addyosmani/status/2137782466043654191": "Anthropic 的 Addy Osmani 就 Claude 应用中测试的反欺诈设备指纹检测致歉，承认本应更透明、代码范围也超出必要，称用户有权不满，不应靠额外工具或脚本才能了解 Claude 如何使用数据。该检测已对所有人关闭，公司将加强发布前的变更审查，并在测试反欺诈手段时提高透明度；他承认道歉无法立刻挽回信任，新的一年将把重建信任列为最优先事项。",
+  "https://www.ithome.com/1/049/101.htm": "《日经中文网》报道，DeepSeek、月之暗面等中国 AI 企业围绕华为昇腾深化合作：DeepSeek 12 月 14 日发布的 V4.1 Flash 训练环节同时使用英伟达与华为芯片，Kimi K3.2 Flash 推理支持国产芯片。华为徐直军称 2026 年昇腾出货突破 100 万颗，五年内拟增至 10 倍；IDC 数据显示上半年华为 AI 芯片份额 28%，中芯国际三季度开工率达 97%。",
+  "https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ": "公众号「数字生命卡兹克」公开团队折腾一年的 AI 辅助短视频全流程：脚本按口播、实拍、AI 素材与代码动效四类画面分配；用 Codex 搜索素材、生成 LUT 调色并修音；AI 视频主要用即梦、LibTV 配 Seedance 2.5 与 HappyWan；动效交由 Claude Opus 5.6 等用代码生成，100 美元会员一轮 5 小时额度约做两个 1 分钟片段。",
+  "https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks": "Manus 介绍其跨任务模型评估体系，覆盖深度研究、网站与 Web 应用、数据分析、文档幻灯片、电子表格和视频六大场景，放弃单一总体评分，改用相互独立的单维度指标与 Agent-as-a-Judge 自动评估，并用匿名化生产数据验证指标有效性。文中披露在 469 份研究报告中有 117 份正文含事实错误，其多轮 Web 基准含 50 项任务、133 条后续提示词和 898 个检查点。"
+}
