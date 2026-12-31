@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+    "source": "Qwen 官方博客",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "007.txt",
+    "ok": true,
+    "round": 3
+  },
+  {
+    "url": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw",
+    "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+    "source": "公众号：面壁智能（MiniCPM）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "002.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+    "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/",
+    "title": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一",
+    "source": "Fireworks AI（网页）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "",
+    "ok": false,
+    "round": 3
+  },
+  {
+    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
+    "source": "The Decoder：AI News（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "005.txt",
+    "ok": true,
+    "round": 1
+  },
+  {
+    "url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
+    "title": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响",
+    "source": "Redwood Research：Blog（RSS）",
+    "date": "",
+    "category": "ai-daily",
+    "rawfile": "006.txt",
+    "ok": true,
+    "round": 1
+  }
+]

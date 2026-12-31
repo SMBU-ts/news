@@ -1,0 +1,8 @@
+{
+  "https://qwen.ai/blog?id=qwen-image-3.5": "阿里通义千问团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图与多轮编辑。与前代相比生成更快、指令遵循更准，可将修改限定在指定区域，其余部分保持像素级一致，连续编辑上百轮仍能保住手写字迹、人脸与背景细节，演示中最长做到 500 次换装。单次请求最多接入 10 张参考图，原生输出带 alpha 通道的 RGBA 透明图，并可渲染数十种语言文字以适配不同市场排版。",
+  "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw": "面壁智能发布并开源原生全双工全模态智能体模型 MiniCPM-o 5.5，采用 35B-A3B MoE 架构，将视听流、语音与工具调用放在同一时间线。Omni-StreamingEval 得 76.6 分，高于豆包 Seed-Realtime-1.0 与 Gemini 4 Live；FDB v1.5 均分 86.4；74 项单工评测均分 79.1，与 MiniCPM-V 4.7 持平。",
+  "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview": "蚂蚁 inclusionAI 在 Hugging Face 发布 LLaDA3.0-Air-Preview：基于 124B-A5.5B 的 Ling-3.2-Air MoE 继续训练，千亿级视觉语言模型。其 Self-Spec 自投机解码用块扩散并行起草、单次自回归验证，无需草稿模型，提速 3.27 倍。AIME 2026 得 93.33、GPQA Diamond 86.11，MIT 开源。",
+  "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 上线 Fireworks，支持 1M 上下文、图文同读与工具调用，每百万 token 输入 0.30、缓存 0.006、输出 1.20 美元。在 Harvey 的 LAB: Contracts 榜单列 29 模型第一，单次 1.02 美元，不到 Gemini 4 Carbon 四分之一。",
+  "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/": "《纽约时报》采访十余名 SpaceX 员工及内部备忘录，SpaceX 用一年多比对 Grok 与 Anthropic 的回答，有时直接把 Claude 回复当作 Grok 训练数据，违反 Anthropic 条款。被封后员工转用个人账号与第三方。Anthropic 投诉后，SpaceX 切断访问并关停数百人规模的训练项目。报道称 Anthropic 每月向 SpaceX 付 30 亿美元算力费。",
+  "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the": "Redwood Research 发文评估训练知识产权的泄露风险。文章称美国前沿训练约需 3e26 FLOPs，中国开发者合计可用算力约为最富算力美国开发者的 40%。若中方获得对某家美国实验室的完整网络访问，可带走代码库、内部聊天与小型数据集，数月内即可追平且几乎无稳态滞后；若仅靠内部人员口头描述，追赶时间约增三个月、稳态滞后约一个月。作者认为知识产权防护比权重防护更难，因其依赖人员与物理安全。"
+}
